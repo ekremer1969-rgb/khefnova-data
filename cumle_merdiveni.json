@@ -13615,7 +13615,7 @@
    },
    {
     "en": "The central bank raised interest rates to stabilize the local currency which was losing value, even though this decision could slow economic growth, causing concerns among investors.",
-    "tr": "Bu karar ekonomik büyümeyi yavaşlatabilecek ve yatırımcılar arasında endişelere neden olabilecek olmasına rağmen, merkez bankası değer kaybeden yerel para birimini istikrara kavuşturmak için faiz oranlarını artırdı.",
+    "tr": "Bu karar ekonomik büyümeyi yavaşlatabilecek olmasına rağmen, merkez bankası değer kaybeden yerel para birimini istikrara kavuşturmak için faiz oranlarını artırdı ve bu durum yatırımcılar arasında endişelere yol açtı.",
     "add": ", causing concerns among investors",
     "role": "ortac",
     "label": "ortaç öbeği",
@@ -15662,7 +15662,7 @@
     "tr": "Milyonlarca turist, başka hiçbir yerde bulunamayan egzotik yaban hayatını görmeyi umarak her yaz tropikal adayı ziyaret ediyor; bu da yerel ekonomiyi canlandırıyor.",
     "add": ", which boosts the local economy",
     "role": "ilgi",
-    "label": "ilgi cümlesi",
+    "label": "ilgi cümlesi (virgüllü)",
     "asks": "bu turizm hareketliliği neyi sağlıyor?"
    }
   ]
