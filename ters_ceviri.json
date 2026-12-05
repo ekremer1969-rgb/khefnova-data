@@ -15890,9 +15890,9 @@
    {
     "tr": "Hasta olan kişilerin evde kalması, başkalarını korumaktadır.",
     "hint": "Özneli fiil-ing yapısı: people staying.",
-    "skeleton": "···· ······ ······· at ···· ········ ······.",
-    "model": "Sick people staying at home protects others.",
-    "chunk": "staying at home protects others",
+    "skeleton": "···· ······ ······· at ···· ······· ······.",
+    "model": "Sick people staying at home protect others.",
+    "chunk": "staying at home protect others",
     "link": ""
    },
    {
@@ -24608,8 +24608,8 @@
    {
     "tr": "Bilgisayarın gücü, ne yapabildiğiyle değil neye yetmediğiyle tanımlanır.",
     "hint": "Pasif + not by ... but by ... + iki isim cümleciği.",
-    "skeleton": "The ····· ·· · ········ is ······· ··· ·· what ·· ··· ·· but ·· ···· it ·· ··· ······ ···.",
-    "model": "The power of a computer is defined not by what it can do but by what it is not enough for.",
+    "skeleton": "The ····· ·· · ········ is ······· ··· ·· what ·· ··· ·· but ·· ···· it ····· ····· ··.",
+    "model": "The power of a computer is defined not by what it can do but by what it falls short of.",
     "chunk": "not by what it can do but by",
     "link": "kapanış"
    }
@@ -29858,9 +29858,9 @@
    {
     "tr": "Yaşlı nüfusun bakım, gönüllülük ve aktarılan deneyim yoluyla sağladığı katkı çoğu zaman ölçülmez.",
     "hint": "'aktarılan deneyim' = transmitted experience",
-    "skeleton": "The ············ that ··· ······· ·········· ········ ······· ····, ············ and ··········· ·········· is ····· ··· ········.",
-    "model": "The contribution that the elderly population provides through care, volunteering and transmitted experience is often not measured.",
-    "chunk": "provide a contribution",
+    "skeleton": "The ············ that ··· ······· ·········· ····· ······· ····, ············ and ··········· ·········· is ····· ··· ········.",
+    "model": "The contribution that the elderly population makes through care, volunteering and transmitted experience is often not measured.",
+    "chunk": "make a contribution",
     "link": "'The contribution' = 3. cümledeki eksik bakışın kanıtı"
    },
    {
