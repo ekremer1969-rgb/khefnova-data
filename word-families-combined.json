@@ -10918,8 +10918,8 @@
         "word": "education",
         "type": "isim",
         "meaning": "eğitim",
-        "sentence": "She received a high [education] in London.",
-        "sentence_tr": "Londra'da yüksek bir eğitim aldı."
+        "sentence": "She received a good [education] in London.",
+        "sentence_tr": "Londra'da iyi bir eğitim aldı."
       },
       {
         "word": "educational",
@@ -15605,7 +15605,7 @@
         "type": "sıfat",
         "meaning": "akıldan çıkmayan",
         "sentence": "The film was accompanied by a [haunting] melody that stayed with me for days.",
-        "sentence_tr": "Filme, günlerce aklımdan çıkmayan melodik bir müzik eşlik etti."
+        "sentence_tr": "Filme, günlerce aklımdan çıkmayan ürpertici bir melodi eşlik etti."
       }
     ]
   },
