@@ -569,7 +569,7 @@
     "text": "Some elderly people believe that physical exercise is dangerous for weak aging bodies.",
     "role": "common_belief",
     "display_role": "Yaygın Görüş (Tez)",
-    "why": "Yaşlılıkta spor yapmanın zayıf eklemlere zarar vereceği yönündeki yaygın yaşlılık kaygısını sunarak konuyu açmaktadır."
+    "why": "Fiziksel egzersizin zayıf ve yaşlanan bedenler için tehlikeli olduğu yönündeki yaygın yaşlılık kaygısını sunarak konuyu açmaktadır."
    },
    {
     "sentence_index": 1,
@@ -719,7 +719,7 @@
     "text": "A scanning project of twelve stone temples revealed full alignment with golden ratio proportions in their dimensions.",
     "role": "evidence",
     "display_role": "Kanıt (Destekleyici Veri)",
-    "why": "On iki antik tapınakta yapılan lazer taramalarda altın oranın kusursuz uygulandığını gösteren verilerle karşı tezi desteklemektedir."
+    "why": "On iki taş tapınakta yapılan tarama projesinde boyutların altın oranla tam uyum gösterdiği verilerini sunarak karşı tezi desteklemektedir."
    },
    {
     "sentence_index": 4,
@@ -1056,7 +1056,7 @@
     "text": "What actually happens is that smart sensors dramatically lower home fire and water leakage accidents.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Akıllı sensörlerin yangın, su ve gaz kaçaklarını anında önleyerek ev güvenliğini artırdığını savunarak yönü değiştirmektedir."
+    "why": "Akıllı sensörlerin evdeki yangın ve su sızıntısı kazalarını büyük ölçüde azalttığını savunarak yönü değiştirmektedir."
    },
    {
     "sentence_index": 3,
@@ -1092,7 +1092,7 @@
     "text": "Lending capital to small business owners without standard guarantees indeed leads to some small losses.",
     "role": "concession",
     "display_role": "Taviz (Hak Verme)",
-    "why": "Teminat gösteremeyen esnafa verilen kredilerde yaşanabilecek bazı küçük ödeme gecikmelerini kabul etmektedir."
+    "why": "Standart teminatlar olmadan küçük işletme sahiplerine sermaye vermenin bazı küçük kayıplara yol açabileceğini dürüstçe kabul etmektedir."
    },
    {
     "sentence_index": 2,
@@ -1221,7 +1221,7 @@
     "text": "Building and operating atomic reactors indeed demands strict security steps to prevent chemical and radiation leaks.",
     "role": "concession",
     "display_role": "Taviz (Hak Verme)",
-    "why": "Reaktör işletiminin sızıntı risklerine karşı son derece hassas ve maliyetli güvenlik takipleri gerektirdiğini dürüstçe kabul etmektedir."
+    "why": "Atom reaktörlerini kurma ve işletmenin kimyasal ve radyasyon sızıntılarını önlemek için sıkı güvenlik adımları gerektirdiğini dürüstçe kabul etmektedir."
    },
    {
     "sentence_index": 2,
@@ -1235,7 +1235,7 @@
     "text": "A safety report of twenty plants found that automated water reactors operated for forty years without direct health incidents.",
     "role": "evidence",
     "display_role": "Kanıt (Destekleyici Veri)",
-    "why": "Yirmi farklı santralde kırk yıldır hiçbir sızıntı ve sağlık sorunu yaşanmadığını gösteren resmi raporu sunarak tezi kanıtlamaktadır."
+    "why": "Yirmi santraldeki güvenlik raporunda otomatik su reaktörlerinin kırk yıl boyunca doğrudan sağlık olayı yaşanmadan çalıştığını sunarak karşı tezi desteklemektedir."
    },
    {
     "sentence_index": 4,
@@ -1271,7 +1271,7 @@
     "text": "New studies complicate this view — decentralized coins protect personal capital from high national money inflation rates.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Merkeziyetsiz paraların birikimleri yerel yüksek enflasyona ve devalüasyona karşı koruduğunu savunarak yönü değiştirmektedir."
+    "why": "Merkeziyetsiz paraların kişisel sermayeyi yüksek ulusal enflasyon oranlarına karşı koruduğunu savunarak yönü değiştirmektedir."
    },
    {
     "sentence_index": 3,
@@ -1393,7 +1393,7 @@
     "text": "Automating standard paper tasks indeed reduces the total number of entry-level office jobs in some departments.",
     "role": "concession",
     "display_role": "Taviz (Hak Verme)",
-    "why": "Bazı veri giriş ve dosyalama gibi rutin başlangıç pozisyonlarında yaratabileceği iş kayıplarını kabul etmektedir."
+    "why": "Standart evrak işlerinin otomatikleştirilmesinin bazı bölümlerdeki başlangıç düzeyi ofis işlerini azaltabileceğini dürüstçe kabul etmektedir."
    },
    {
     "sentence_index": 2,
@@ -1615,7 +1615,7 @@
     "text": "The opposite proves true: reading printed paper improves long term memory recall and deep reading focus.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Gerçek kağıt kokusunun ve dokusunun odaklanma derinliği ve uzun vadeli hafıza hatırlama yeteneğini artırdığını savunarak yön değiştirmektedir."
+    "why": "Basılı kâğıttan okumanın uzun vadeli hafıza hatırlamayı ve derin okuma odağını iyileştirdiğini savunarak yön değiştirmektedir."
    },
    {
     "sentence_index": 3,
@@ -1873,7 +1873,7 @@
     "text": "Detailed statistics demonstrate that organic diets reduce cellular inflammation by protecting cell barriers.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Tıbbi toksisite verilerine dayanarak organik beslenmenin hücresel düzeyde iltihabı azalttığı gerçeğini savunarak yönü değiştirmektedir."
+    "why": "Ayrıntılı istatistiklere dayanarak organik beslenmenin hücre bariyerlerini koruyup hücresel iltihabı azalttığını savunarak yönü değiştirmektedir."
    },
    {
     "sentence_index": 3,
@@ -1952,7 +1952,7 @@
     "text": "Producing the silicon materials indeed demands significant electrical use in factories during initial creation stages.",
     "role": "concession",
     "display_role": "Taviz (Hak Verme)",
-    "why": "Panellerin üretiminde kullanılan ağır sanayi elektriği ve fabrika maliyetlerini dürüstçe kabul etmektedir."
+    "why": "Silikon malzemelerin ilk üretim aşamalarında fabrikalarda önemli ölçüde elektrik kullanımı gerektirdiğini dürüstçe kabul etmektedir."
    },
    {
     "sentence_index": 2,
@@ -2891,7 +2891,7 @@
     "text": "Many local store managers argue that banning thin plastic bags reduces weekly shopping sales.",
     "role": "common_belief",
     "display_role": "Yaygın Görüş (Tez)",
-    "why": "Yöneticilerin plastik poşet yasaklarının müşteri memnuniyetini ve satışları düşüreceği kaygısını sunarak konuyu açer."
+    "why": "Yerel mağaza yöneticilerinin ince plastik poşet yasağının haftalık satışları düşüreceği yönündeki yaygın iddiasını sunarak konuyu açmaktadır."
    },
    {
     "sentence_index": 1,
@@ -2941,7 +2941,7 @@
     "text": "Electronic driving sensors indeed react to sudden road obstacles faster than standard human drivers.",
     "role": "concession",
     "display_role": "Taviz (Hak Verme)",
-    "why": "Sensörlerin engellere tepki verme ve frenleme hızı konusundaki milisaniyelik pratik üstünlüklerini dürüstçe kabul eder."
+    "why": "Elektronik sürüş sensörlerinin ani yol engellerine insan sürücülerden daha hızlı tepki verdiğini dürüstçe kabul eder."
    },
    {
     "sentence_index": 2,
@@ -3113,7 +3113,7 @@
     "text": "Installing plant soil and water systems indeed demands significant initial investments and regular structural checks.",
     "role": "concession",
     "display_role": "Taviz (Hak Verme)",
-    "why": "Yalıtım, toprak kurulumu ve su tesisatının gerektirdiği yüksek başlangıç bütçelerini dürüstçe kabul etmektedir."
+    "why": "Toprak ve su sistemlerinin kurulumunun önemli başlangıç yatırımları ve düzenli yapısal kontroller gerektirdiğini dürüstçe kabul etmektedir."
    },
    {
     "sentence_index": 2,
@@ -3170,7 +3170,7 @@
     "text": "A market report of ten districts showed that cashless systems increased business tax transparency.",
     "role": "evidence",
     "display_role": "Kanıt (Destekleyici Veri)",
-    "why": "On bölgedeki dijital bakkal ve perakende verilerinde şeffaflık artışı yaşandığını gösteren piyasa raporu verilerini sunar."
+    "why": "On bölgedeki piyasa raporunda nakitsiz sistemlerin işletmelerde vergi şeffaflığını artırdığını gösteren verileri sunarak karşı tezi destekler."
    },
    {
     "sentence_index": 4,
@@ -3292,7 +3292,7 @@
     "text": "What actually happens is that public art installations attract diverse tourist crowds and increase local shopping sales.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Sanat eserlerinin mahalleye turist çekerek çevre esnafın ve restoranların gelirlerini artırdığı gerçeğini savunup yönü değiştirmektedir."
+    "why": "Kamusal sanat eserlerinin çeşitli turist kalabalıklarını çekerek yerel alışveriş satışlarını artırdığını savunarak yönü değiştirmektedir."
    },
    {
     "sentence_index": 3,
@@ -3335,7 +3335,7 @@
     "text": "New findings point the other way — modern zoos support vital genetic research and save endangered species from extinction.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Modern tesislerin yürüttüğü genetik araştırmalar ve soy tükenmesini önleyen üreme programları gibi hayati katkılarını savunur."
+    "why": "Modern hayvanat bahçelerinin hayati genetik araştırmaları desteklediğini ve nesli tehlikedeki türleri yok olmaktan kurtardığını savunarak yön değiştirir."
    },
    {
     "sentence_index": 3,
@@ -3593,7 +3593,7 @@
     "text": "Careful testing tells a different story about the wider economic benefits of zero fare transit.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Ücretsiz ulaşımın kentsel ticaret ve turizm üzerindeki dolaylı ekonomik katkılarını savunarak finansal endişelere karşı çıkar."
+    "why": "Dikkatli incelemelerin ücretsiz toplu taşımanın daha geniş ekonomik faydalarını ortaya koyduğunu savunarak mali endişelere karşı çıkar."
    },
    {
     "sentence_index": 3,
@@ -3679,7 +3679,7 @@
     "text": "New studies complicate this view — advanced wildlife parks help save endangered species from global extinction.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Hayvanat bahçelerinin kontrollü üreme programları sayesinde türlerin yok olmasını engelleme başarısını savunarak tezi çürütür."
+    "why": "Gelişmiş yaban hayatı parklarının nesli tehlikedeki türleri küresel yok oluştan kurtarmaya yardımcı olduğunu savunarak tezi çürütür."
    },
    {
     "sentence_index": 3,
@@ -3894,7 +3894,7 @@
     "text": "Careful testing tells a different story about the huge pollution produced during battery production.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Batarya imalatının ve madencilik süreçlerinin arka planında gerçekleşen yoğun karbon salınımına dikkat çekerek tezi çürütür."
+    "why": "Batarya üretimi sırasında oluşan büyük kirliliğe dikkat çekerek elektrikli araçların kirliliği sıfırladığı tezini çürütür."
    },
    {
     "sentence_index": 3,
@@ -3980,7 +3980,7 @@
     "text": "Cognitive trials complicate this view — reading printed paper improves information recall and focus depth.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Fiziksel sayfalarla kurulan dokunsal temasın zihinsel odaklanma ve hafızada tutmayı iyileştirdiğini savunup yönü değiştirir."
+    "why": "Bilişsel deneylere dayanarak basılı kâğıttan okumanın bilgi hatırlamayı ve odak derinliğini iyileştirdiğini savunup yönü değiştirir."
    },
    {
     "sentence_index": 3,
@@ -4095,7 +4095,7 @@
     "text": "Many energy investors believe that building solar parks requires a warm climate with constant sunny weather.",
     "role": "common_belief",
     "display_role": "Yaygın Görüş (Tez)",
-    "why": "Yatırımcıların güneş enerjisi için mutlaka aşırı sıcak çöl iklimlerinin gerekli olduğuna dair coğrafi ön yargısını sunar."
+    "why": "Enerji yatırımcılarının güneş santralleri için sürekli güneşli ve sıcak iklimlerin gerektiği yönündeki yaygın ön yargısını sunar."
    },
    {
     "sentence_index": 1,
@@ -4109,7 +4109,7 @@
     "text": "The opposite proves true: modern solar cells lose their general electricity production power when temperatures rise too high.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Aşırı ısınan panellerin elektriksel direncinin artarak verimlilik kaybına uğradığını savunarak yön değiştirir."
+    "why": "Sıcaklıklar aşırı yükseldiğinde modern güneş hücrelerinin genel elektrik üretim gücünü kaybettiğini savunarak yön değiştirir."
    },
    {
     "sentence_index": 3,
@@ -4152,14 +4152,14 @@
     "text": "New findings point the other way — young children pick up foreign languages naturally through active play and musical songs.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Çocukların dil bilgisi ezberlemeden, taklit ve oyun yoluyla yabancı dilleri zahmetsizce öğrendiğini savunup yönü değiştirir."
+    "why": "Küçük çocukların yabancı dilleri aktif oyun ve müzikli şarkılar yoluyla doğal biçimde edindiğini savunup yönü değiştirir."
    },
    {
     "sentence_index": 3,
     "text": "A study showed that early learners developed much wider native and foreign vocabulary sizes within two years.",
     "role": "evidence",
     "display_role": "Kanıt (Destekleyici Veri)",
-    "why": "Oyun odaklı dil eğitimi alan çocukların iki yıl içinde her iki dilde de kelime kapasitelerini artırdığını gösteren çalışmayı sunar."
+    "why": "Erken öğrenenlerin iki yıl içinde hem ana dilde hem yabancı dilde çok daha geniş kelime dağarcığı geliştirdiğini gösteren çalışmayı sunar."
    },
    {
     "sentence_index": 4,
@@ -4195,7 +4195,7 @@
     "text": "Careful testing tells a different story about the physical changes meditation causes in human brain structures.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Zihinsel sessizliğin beyin hücresi yoğunluğu ve hormon üretimi üzerinde yarattığı biyolojik değişimleri savunarak yönü değiştirir."
+    "why": "Dikkatli testlerin meditasyonun insan beyin yapılarında fiziksel değişimlere yol açtığını gösterdiğini savunarak yönü değiştirir."
    },
    {
     "sentence_index": 3,
@@ -4281,7 +4281,7 @@
     "text": "New studies complicate this view — advanced computer models predict chemical reactions with much higher precision.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Yapay cilt modellerinin ve bilgisayar algoritmalarının kimyasal etkileri daha hassas öngördüğünü savunup karşı yöne döner."
+    "why": "Gelişmiş bilgisayar modellerinin kimyasal tepkimeleri çok daha yüksek hassasiyetle öngördüğünü savunarak karşı yöne döner."
    },
    {
     "sentence_index": 3,
@@ -4568,7 +4568,7 @@
     "text": "Many urban planners claim that vertical farming inside buildings is too expensive to feed big city neighborhoods.",
     "role": "common_belief",
     "display_role": "Yaygın Görüş (Tez)",
-    "why": "Planlamacıların dikey tarımın yüksek elektrik ve teknoloji maliyetleri nedeniyle şehirleri besleyemeyeceği yönündeki mali tezini sunar."
+    "why": "Şehir planlamacılarının bina içi dikey tarımın büyük mahalleleri beslemek için fazla pahalı olduğu yönündeki tezini sunar."
    },
    {
     "sentence_index": 1,
@@ -4625,7 +4625,7 @@
     "text": "Laboratory testing indicates that natural leaf extracts effectively calm throat swelling and reduce dry coughing.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Bitki özlerinin boğazdaki mukoza iltihabını ve öksürük refleksini dindirici aktif kimyasal gücünü savunarak yönü değiştirir."
+    "why": "Laboratuvar testlerine dayanarak doğal yaprak özlerinin boğaz şişliğini yatıştırdığını ve kuru öksürüğü azalttığını savunarak yönü değiştirir."
    },
    {
     "sentence_index": 3,
@@ -4661,7 +4661,7 @@
     "text": "Placing automated traffic cameras and smart lamps indeed demands continuous high speed internet connection costs.",
     "role": "concession",
     "display_role": "Taviz (Hak Verme)",
-    "why": "Akıllı şehir sensörlerinin ve kameraların internet altyapısı ile sunucu işletim maliyetlerini dürüstçe kabul eder."
+    "why": "Otomatik trafik kameraları ve akıllı lambaların sürekli yüksek hızlı internet bağlantısı maliyeti gerektirdiğini dürüstçe kabul eder."
    },
    {
     "sentence_index": 2,
@@ -4826,7 +4826,7 @@
     "text": "Many energy analysts assume that building ocean wind farms destroys nearby marine environments and fish habitats.",
     "role": "common_belief",
     "display_role": "Yaygın Görüş (Tez)",
-    "why": "Analistlerin okyanus türbinlerinin deniz dibi ekolojisine ve balık göç yollarına kalıcı zarar vereceğine dair kaygısını sunar."
+    "why": "Enerji analistlerinin okyanus rüzgâr çiftliklerinin yakın deniz ortamlarını ve balık yaşam alanlarını tahrip edeceği varsayımını sunar."
    },
    {
     "sentence_index": 1,
@@ -4912,7 +4912,7 @@
     "text": "Most school managers assume that having art education lessons in high school schedules wastes student study hours.",
     "role": "common_belief",
     "display_role": "Yaygın Görüş (Tez)",
-    "why": "Yöneticilerin resim ve sanat derslerinin öğrencileri üniversite sınavı gibi asıl derslerden uzaklaştıran bir zaman kaybı olduğuna dair inancını sunar."
+    "why": "Okul yöneticilerinin lise programlarındaki sanat eğitimi derslerinin öğrenci çalışma saatlerini boşa harcadığı yönündeki yaygın varsayımını sunar."
    },
    {
     "sentence_index": 1,
@@ -5012,7 +5012,7 @@
     "text": "The real picture is that constant noise elevates blood pressure and raises heart attack risk rates.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Kronik gürültünün otonom sinir sistemini uyararak kan basıncını ve kalp rahatsızlıklarını kalıcı tetiklediğini savunarak yön değiştirir."
+    "why": "Sürekli gürültünün kan basıncını yükselttiğini ve kalp krizi risk oranlarını artırdığını savunarak yön değiştirir."
    },
    {
     "sentence_index": 3,
@@ -5055,7 +5055,7 @@
     "text": "Nutritional tracking reveals that healthy morning meals directly support focus and academic memory strength.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Sabah alınan gıdaların beynin glikoz ihtiyacını karşılayarak dikkati toplama ve ders başarısını doğrudan artırdığını savunur."
+    "why": "Beslenme takibine dayanarak sağlıklı sabah öğünlerinin odaklanmayı ve akademik bellek gücünü doğrudan desteklediğini savunarak yön değiştirir."
    },
    {
     "sentence_index": 3,
@@ -5356,7 +5356,7 @@
     "text": "Natural vacuum sealing, rather than added food chemicals, keeps meals completely fresh without any side effects.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Kimyasallar yerine vakumlu paketleme gibi temiz yöntemlerin yemekleri taze ve vitaminli tutabileceğini savunarak yön değiştirir."
+    "why": "Katkı kimyasalları yerine doğal vakumlu paketlemenin yemekleri yan etki olmadan tamamen taze tuttuğunu savunarak yön değiştirir."
    },
    {
     "sentence_index": 3,
@@ -5872,7 +5872,7 @@
     "text": "Local energy backup grids, not larger panel fields, turn out to keep municipal electrical currents stable.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Denge sorununun panelleri büyütmekle değil şebekeye entegre edilen batarya depolama sistemleriyle çözüldüğünü savunarak gidişatı tersine çevirir."
+    "why": "Daha büyük panel tarlaları yerine yerel yedek enerji şebekelerinin belediye elektrik akımını dengede tuttuğunu savunarak gidişatı tersine çevirir."
    },
    {
     "sentence_index": 3,
@@ -6431,7 +6431,7 @@
     "text": "Shared local storage networks, not wind turbine updates, turn out to keep regional power lines stable.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Türbin mekanizması yerine şebekeye eklenen bölgesel batarya depolama ağlarının sistemi dengede tuttuğunu savunarak yön değiştirir."
+    "why": "Rüzgâr türbini güncellemeleri yerine paylaşılan yerel depolama ağlarının bölgesel güç hatlarını dengede tuttuğunu savunarak yön değiştirir."
    },
    {
     "sentence_index": 3,
@@ -6646,7 +6646,7 @@
     "text": "Daily text group sharing, not physical presence, turns out to keep remote relatives closely connected.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Senede bir kez buluşmak yerine günlük anlık mesaj paylaşımının uzak akrabaları birbirine daha sıkı bağladığını savunarak kırılma yaratır."
+    "why": "Fiziksel birliktelik yerine günlük grup mesaj paylaşımlarının uzak akrabaları birbirine sıkıca bağlı tuttuğunu savunarak kırılma yaratır."
    },
    {
     "sentence_index": 3,
@@ -7320,7 +7320,7 @@
     "text": "Many teachers assume that assigning daily homework lists improves academic test scores.",
     "role": "common_belief",
     "display_role": "Yaygın Görüş (Tez)",
-    "why": "Öğretmenlerin günlük ezber ödevlerinin sınav başarısını artıracağı yönündeki yaygın akademik varsayımını sunarak tartışmayı açar."
+    "why": "Öğretmenlerin günlük ödev listeleri vermenin akademik sınav puanlarını artıracağı yönündeki yaygın varsayımını sunarak tartışmayı açar."
    },
    {
     "sentence_index": 1,
@@ -7377,7 +7377,7 @@
     "text": "Fabric bags, instead of thin paper wraps, offer extreme durability and prevent landfill waste.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Bez çantaların yırtılmama ve tekrar tekrar kullanılma özelliklerini savunarak tek kullanımlık kağıt poşet tüketimine karşı çıkar."
+    "why": "Bez çantaların ince kâğıt ambalajlar yerine yüksek dayanıklılık sunduğunu ve çöp sahası atıklarını önlediğini savunarak yön değiştirir."
    },
    {
     "sentence_index": 3,
@@ -7420,7 +7420,7 @@
     "text": "Digital forums, not commercial networks, continue to provide deep spaces for intellectual communities.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Özel niş forumların entelektüel paylaşım ve samimi bağlar kurma gücünü savunarak yıkıcı etki tezine karşı çıkar."
+    "why": "Ticari ağlar yerine dijital forumların entelektüel topluluklar için derin alanlar sunmayı sürdürdüğünü savunarak karşı çıkar."
    },
    {
     "sentence_index": 3,
@@ -7463,14 +7463,14 @@
     "text": "Complex puzzles, rather than simple racing games, help train spatial awareness and decision speeds.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Karmaşık strateji ve bulmaca oyunlarının mekansal ve karar mekanizması üzerindeki eğitici gücünü savunarak yön değiştirir."
+    "why": "Basit yarış oyunları yerine karmaşık bulmacaların uzamsal farkındalığı ve karar hızını geliştirdiğini savunarak yön değiştirir."
    },
    {
     "sentence_index": 3,
     "text": "A cognitive test of eighty teenagers showed that strategic players had better visual coordination skills.",
     "role": "evidence",
     "display_role": "Kanıt (Destekleyici Veri)",
-    "why": "Seksen genç üzerindeki bilişsel testin yüksek görsel koordinasyon ve refleks sonuçlarını sunarak karşı tezi destekler."
+    "why": "Seksen genç üzerinde yapılan bilişsel testte stratejik oyuncuların daha iyi görsel koordinasyon becerileri gösterdiği verisini sunarak karşı tezi destekler."
    },
    {
     "sentence_index": 4,
@@ -7549,7 +7549,7 @@
     "text": "Modern solar cells, not traditional fuel generators, supply endless household electricity directly from light.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Güneş panellerinin ışıktan doğrudan sonsuz ve bedelsiz elektrik üretme gücünü savunarak jeneratör üstünlüğüne karşı çıkar."
+    "why": "Geleneksel yakıtlı jeneratörler yerine modern güneş hücrelerinin doğrudan ışıktan kesintisiz ev elektriği sağladığını savunarak karşı çıkar."
    },
    {
     "sentence_index": 3,
@@ -7599,7 +7599,7 @@
     "text": "A wildlife study of twenty zoos showed that modern parks preserved three endangered mammal groups.",
     "role": "evidence",
     "display_role": "Kanıt (Destekleyici Veri)",
-    "why": "Yirmi modern parktaki nesli tükenmekte olan memelileri koruma ve üreme başarılarını sunarak karşı tezi destekler."
+    "why": "Yirmi hayvanat bahçesinde yapılan yaban hayatı çalışmasının modern parkların nesli tehlikedeki üç memeli grubunu koruduğunu gösteren verilerini sunarak karşı tezi destekler."
    },
    {
     "sentence_index": 4,
@@ -7807,7 +7807,7 @@
     "text": "Traditional stores, instead of online catalogs, continue to offer physical products and instant delivery.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Geleneksel mağazaların ürüne anında dokunma ve hemen teslim alma üstünlüklerini savunarak mağaza tekelini korur."
+    "why": "Geleneksel mağazaların çevrim içi kataloglar yerine fiziksel ürünler ve anında teslimat sunmayı sürdürdüğünü savunarak karşı çıkar."
    },
    {
     "sentence_index": 3,
@@ -8201,7 +8201,7 @@
     "text": "A municipal report of eighty districts showed that green streets dropped local heat wave peaks by four degrees.",
     "role": "evidence",
     "display_role": "Kanıt (Destekleyici Veri)",
-    "why": "Seksen bölgedeki yeşil yolların kentsel ısı adası etkisini dört derece düşürdüğünü gösteren somut belediye verilerini sunarak tezi destekler."
+    "why": "Seksen bölgedeki belediye raporunun yeşil sokakların yerel sıcak dalgası zirvelerini dört derece düşürdüğünü gösteren verilerini sunarak karşı tezi destekler."
    },
    {
     "sentence_index": 4,
@@ -8237,7 +8237,7 @@
     "text": "Interactive simulator headsets, not passive video displays, offer deep realistic training for medicine.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Etkileşimli VR başlıklarının cerrah adaylarına sunduğu derin, üç boyutlu ve gerçekçi pratik yapma imkanını savunur."
+    "why": "Pasif video ekranları yerine etkileşimli simülatör başlıklarının tıp için derin ve gerçekçi eğitim sunduğunu savunarak yön değiştirir."
    },
    {
     "sentence_index": 3,
@@ -8280,7 +8280,7 @@
     "text": "Warm herbal infusions, instead of industrial medicine pills, soothe throat tissue and raise immune cells.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Bitki çaylarının boğaz dokusunu koruma ve antikor hücrelerini güçlendirme gibi biyolojik faydalarını savunarak ilaç tekeline karşı çıkar."
+    "why": "Endüstriyel ilaç hapları yerine sıcak bitki demlerinin boğaz dokusunu yatıştırdığını ve bağışıklık hücrelerini artırdığını savunarak karşı çıkar."
    },
    {
     "sentence_index": 3,
@@ -8366,7 +8366,7 @@
     "text": "Dog companionship, not passive television watching, drastically reduces cortisol stress and prevents depression.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Köpek arkadaşlığının stres hormonu kortizolü düşürme ve yalnızlığı önleme gibi doğrudan nörolojik faydalarını savunarak yük algısını çürütür."
+    "why": "Pasif televizyon izleme yerine köpek arkadaşlığının kortizol stresini büyük ölçüde azalttığını ve depresyonu önlediğini savunarak yön değiştirir."
    },
    {
     "sentence_index": 3,
@@ -8409,7 +8409,7 @@
     "text": "Thorough tap filtration, instead of commercial plastic bottles, supplies clean drinking water safely.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Ev tipi gelişmiş filtrelerin musluk suyunu kimyasal ve fiziksel olarak arıtarak pet şişelerden daha temiz su sunduğunu savunur."
+    "why": "Ticari plastik şişeler yerine kapsamlı musluk filtrasyonunun temiz içme suyunu güvenle sağladığını savunarak yön değiştirir."
    },
    {
     "sentence_index": 3,
@@ -8452,7 +8452,7 @@
     "text": "Electric trains, rather than diesel transport trucks, move giant cargo volumes with zero emissions.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Elektrikli yük trenlerinin sıfır karbon salınımıyla aynı anda binlerce ton kargo taşıma kapasitesini savunur."
+    "why": "Dizel nakliye kamyonları yerine elektrikli trenlerin dev kargo hacimlerini sıfır emisyonla taşıdığını savunarak yön değiştirir."
    },
    {
     "sentence_index": 3,
@@ -8488,7 +8488,7 @@
     "text": "Swallowing drug store tablets indeed forces immediate sleep states during stressful business weeks.",
     "role": "concession",
     "display_role": "Taviz (Hak Verme)",
-    "why": "Kimyasal uyku haplarının beyni uyararak hızlı bir şekilde uykuya geçirme etkisini dürüstçe kabul eder."
+    "why": "Eczane hapları yutmanın stresli iş haftalarında anında uyku hâline geçmeyi sağladığını dürüstçe kabul eder."
    },
    {
     "sentence_index": 2,
@@ -9018,7 +9018,7 @@
     "text": "A database report from five museums showed zero lost records after ten years.",
     "role": "evidence",
     "display_role": "Kanıt (Destekleyici Veri)",
-    "why": "Beş müzedeki bulut arşivleme sisteminde on yıl boyunca hiç kayıt kaybı yaşanmadığını gösteren somut verileri sunar."
+    "why": "Beş müzeden alınan veri tabanı raporunda on yıl sonra hiç kayıt kaybı yaşanmadığını gösteren somut verileri sunarak karşı tezi destekler."
    },
    {
     "sentence_index": 4,
@@ -9312,7 +9312,7 @@
     "text": "Protected sanctuaries, instead of wasting ground, prevent animal car crashes and protect local crop safety.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Bu geçitlerin kaza risklerini azaltarak ve yaban hayvanlarını tarlalardan uzak tutarak ürünleri koruduğunu savunup yön değiştirir."
+    "why": "Koruma alanlarının araziyi boşa harcamak yerine hayvan kaynaklı araç kazalarını önlediğini ve yerel ürün güvenliğini koruduğunu savunup yön değiştirir."
    },
    {
     "sentence_index": 3,
@@ -9527,7 +9527,7 @@
     "text": "Natural daylight lamps, instead of being expensive additions, significantly improve student focus and reduce eye strain.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Doğal gün ışığı spektrumuna sahip lambaların öğrencilerin konsantrasyonunu artıran ve gözleri koruyan biyolojik faydasını savunup yön değiştirir."
+    "why": "Doğal gün ışığı lambalarının pahalı eklentiler olmak yerine öğrenci odağını önemli ölçüde artırdığını ve göz yorgunluğunu azalttığını savunup yön değiştirir."
    },
    {
     "sentence_index": 3,
@@ -9814,28 +9814,28 @@
     "text": "Most city administrators believe that local composting projects create bad smells in active neighborhoods.",
     "role": "common_belief",
     "display_role": "Yaygın Görüş (Tez)",
-    "why": "Yöneticilerin kompost istasyonlarının yerleşim yerlerinde koku ve sinek yapacağı yönündeki yaygın ön yargısını sunar."
+    "why": "Şehir yöneticilerinin yerel kompost projelerinin hareketli mahallelerde kötü kokular yarattığı yönündeki yaygın ön yargısını sunar."
    },
    {
     "sentence_index": 1,
     "text": "Storing raw kitchen food waste indeed produces tiny flies and demands constant mixing work.",
     "role": "concession",
     "display_role": "Taviz (Hak Verme)",
-    "why": "Mutfak atıklarını biriktirmenin gerektirdiği havalandırma ve karıştırma zahmetlerini dürüstçe kabul eder."
+    "why": "Ham mutfak gıda atıklarını biriktirmenin küçük sinekler ürettiğini ve sürekli karıştırma işi gerektirdiğini dürüstçe kabul eder."
    },
    {
     "sentence_index": 2,
     "text": "Shared neighborhood projects, far from being smelly, use modern organic layers to prevent odors and create rich soil.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Modern organik talaş katmanlarının kokuyu tamamen bloke ettiğini ve kaliteli gübre ürettiğini savunarak koku endişesine karşı çıkar."
+    "why": "Ortak mahalle projelerinin kokulu olmak yerine modern organik katmanlarla kokuyu önlediğini ve zengin toprak oluşturduğunu savunarak karşı çıkar."
    },
    {
     "sentence_index": 3,
     "text": "A study of ten composting stations reported zero odor complaints over three years.",
     "role": "evidence",
     "display_role": "Kanıt (Destekleyici Veri)",
-    "why": "On farklı istasyonda üç yıl boyunca hiç koku şikayeti gelmediğini gösteren belediye istatistiklerini kanıt olarak sunar."
+    "why": "On kompost istasyonunda yapılan çalışmanın üç yıl boyunca sıfır koku şikâyeti bildirdiğini gösteren verileri sunarak karşı tezi destekler."
    },
    {
     "sentence_index": 4,
@@ -9871,7 +9871,7 @@
     "text": "Verbal book listening, instead of being a weak option, supports similar brain activation and narrative comprehension.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Dinleme sırasında beyinde uyarılması gereken anlamsal alanların basılı okuma ile tamamen aynı oranda çalıştığını savunup yönü değiştirir."
+    "why": "Sesli kitap dinlemenin zayıf bir seçenek olmak yerine benzer beyin aktivasyonunu ve anlatı kavramasını desteklediğini savunup yön değiştirir."
    },
    {
     "sentence_index": 3,
@@ -9957,7 +9957,7 @@
     "text": "Modern rooftop gardens, instead of destroying concrete, act as protective layers and reduce winter heating expenses.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Çatı bahçelerinin binaları koruyan, güneş ışınlarını izole eden ve kışın sıcaklık yalıtımı sağlayan koruyucu gücünü savunarak yönü değiştirir."
+    "why": "Modern çatı bahçelerinin betonu tahrip etmek yerine koruyucu katman işlevi gördüğünü ve kış ısınma giderlerini azalttığını savunarak yön değiştirir."
    },
    {
     "sentence_index": 3,
@@ -10129,7 +10129,7 @@
     "text": "Interactive simulator screens and digital brush software, rather than failing, allow artists to create highly detailed lighting details.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Dijital fırça yazılımlarının sanatçılara ışık ve gölge detaylarında sunduğu sınırsız esneklik ve yaratıcı gücü savunarak yön değiştirir."
+    "why": "Etkileşimli simülatör ekranları ve dijital fırça yazılımlarının sanatçılara son derece ayrıntılı ışık detayları oluşturma imkânı verdiğini savunarak yön değiştirir."
    },
    {
     "sentence_index": 3,
@@ -10301,7 +10301,7 @@
     "text": "Warm herbal blends, rather than being useless myth drinks, carry natural active compounds that drop body inflammation.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Bitki karışımlarının vücuttaki enfeksiyonları ve iltihabı azaltan doğal aktif bileşikler içerdiğini savunarak yönü değiştirir."
+    "why": "Sıcak bitki karışımlarının yararsız birer efsane olmak yerine vücut iltihabını düşüren doğal aktif bileşikler taşıdığını savunarak yön değiştirir."
    },
    {
     "sentence_index": 3,
@@ -10387,7 +10387,7 @@
     "text": "Community library centers, instead of just storing paper books, offer essential educational programs and study zones.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Kütüphanelerin sadece kitap saklamayıp aktif eğitim ve sosyalleşme alanları sunduğunu savunarak yön değiştirir."
+    "why": "Halk kütüphanesi merkezlerinin yalnızca basılı kitap saklamak yerine temel eğitim programları ve çalışma alanları sunduğunu savunarak yön değiştirir."
    },
    {
     "sentence_index": 3,
@@ -10989,7 +10989,7 @@
     "text": "Targeted rainwater systems, rather than providing drinking water, easily handle all outdoor watering and garden needs.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Biriktirilen suların bahçe sulama ve dış mekan temizlik gibi yoğun su tüketen alanlarda mükemmel bir alternatif olduğunu savunur."
+    "why": "Hedefli yağmur suyu sistemlerinin içme suyu sağlamak yerine tüm dış mekân sulama ve bahçe ihtiyaçlarını kolayca karşıladığını savunur."
    },
    {
     "sentence_index": 3,
@@ -11032,7 +11032,7 @@
     "text": "Bilingual brain training, instead of causing permanent confusion, actually strengthens general cognitive flexibility and memory.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "İki dilli büyümenin zihinsel esnekliği, dikkat kontrolünü ve hafıza becerilerini güçlendirdiğini savunarak karşı çıkar."
+    "why": "İki dilli beyin eğitiminin kalıcı karışıklık yaratmak yerine genel bilişsel esnekliği ve hafızayı güçlendirdiğini savunarak karşı çıkar."
    },
    {
     "sentence_index": 3,
@@ -11111,7 +11111,7 @@
     "text": "Running thousands of indoor grow lights indeed consumes more electricity than traditional outdoor farming.",
     "role": "concession",
     "display_role": "Taviz (Hak Verme)",
-    "why": "Dikey tarımda yapay aydınlatma ve sıcaklık kontrolü için harcanan yüksek enerji masraflarını kabul eder."
+    "why": "Binlerce iç mekân yetiştirme lambasını çalıştırmanın geleneksel açık alan tarımından daha fazla elektrik tükettiğini dürüstçe kabul eder."
    },
    {
     "sentence_index": 2,
@@ -11247,7 +11247,7 @@
     "text": "Complex brain exercises, instead of being useless, significantly slow down cognitive aging and memory loss.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Karmaşık zihinsel egzersizlerin beyindeki nöron korumasını artırarak yaşlanma hızını yavaşlattığını savunup yönü değiştirir."
+    "why": "Karmaşık beyin egzersizlerinin yararsız olmak yerine bilişsel yaşlanmayı ve hafıza kaybını önemli ölçüde yavaşlattığını savunup yön değiştirir."
    },
    {
     "sentence_index": 3,
@@ -11376,7 +11376,7 @@
     "text": "Automated sensors, rather than wasting energy, actually optimize indoor heating and drastically lower monthly bills.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Otomatik sensörlerin oda sıcaklığını kullanıcı alışkanlıklarına göre dinamik ayarlayarak yüksek enerji tasarrufu sağladığını savunur."
+    "why": "Otomatik sensörlerin enerji israfı yapmak yerine iç mekân ısıtmasını optimize ettiğini ve aylık faturaları büyük ölçüde düşürdüğünü savunur."
    },
    {
     "sentence_index": 3,
@@ -11419,7 +11419,7 @@
     "text": "Simple outdoor walking, instead of being ineffective, actually provides excellent cardiac benefits with much lower injury risks.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Orta tempolu yürüyüşlerin eklemleri yormadan kalp kasını mükemmel şekilde güçlendirdiğini savunarak yön değiştirir."
+    "why": "Basit açık hava yürüyüşünün etkisiz olmak yerine çok daha düşük yaralanma riskiyle mükemmel kalp faydaları sağladığını savunarak yön değiştirir."
    },
    {
     "sentence_index": 3,
@@ -11455,7 +11455,7 @@
     "text": "Natural plant extracts like stevia indeed carry a distinct and slightly bitter aftertaste.",
     "role": "concession",
     "display_role": "Taviz (Hak Verme)",
-    "why": "Stevia gibi doğal özlerin dilde bıraktığı hafif metalik veya acımsı tat kusurlarını dürüstçe kabul eder."
+    "why": "Stevia gibi doğal bitki özlerinin belirgin ve hafif acı bir tat bıraktığını dürüstçe kabul eder."
    },
    {
     "sentence_index": 2,
@@ -11849,7 +11849,7 @@
     "text": "Automated irrigation pipes, instead of wasting resources, actually deliver precise water doses directly to plant roots.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Akıllı sulama sisteminin her bitkiye ihtiyacı kadar su vererek gereksiz su ve gübre sarfiyatını engellediğini savunur."
+    "why": "Otomatik sulama borularının kaynak israfı yapmak yerine doğrudan bitki köklerine hassas su dozları ulaştırdığını savunarak yön değiştirir."
    },
    {
     "sentence_index": 3,
@@ -11935,7 +11935,7 @@
     "text": "Urban tree canopies, instead of costing money, actually lower local summer heat and improve general air quality.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Ağaç gölgeliklerinin binaları serinleterek elektrik faturalarını düşürdüğünü ve havayı temizlediğini savunarak karşı çıkar."
+    "why": "Kentsel ağaç örtüsünün para kaybettirmek yerine yerel yaz sıcağını düşürdüğünü ve genel hava kalitesini iyileştirdiğini savunarak karşı çıkar."
    },
    {
     "sentence_index": 3,
@@ -11964,7 +11964,7 @@
     "text": "Many language teachers assume that using mobile translation apps prevents students from speaking naturally.",
     "role": "common_belief",
     "display_role": "Yaygın Görüş (Tez)",
-    "why": "Dil öğretmenlerinin mobil uygulamaların ezbercilik yaratıp akıcı konuşmayı bozacağı yönündeki kaygılarını yansıtır."
+    "why": "Dil öğretmenlerinin mobil çeviri uygulamalarının öğrencilerin doğal konuşmasını engellediği yönündeki yaygın varsayımını yansıtır."
    },
    {
     "sentence_index": 1,
@@ -12279,7 +12279,7 @@
     "text": "Smart algorithms, rather than old manual switches, automatically adjust office brightness to prevent wasting electricity.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Akıllı algoritmaların ortam ışığına göre parlaklığı ayarlayarak enerji israfını otomatik olarak önlediğini savunarak yön değiştirir."
+    "why": "Akıllı algoritmaların eski manuel anahtarlar yerine elektrik israfını önlemek için ofis parlaklığını otomatik olarak ayarladığını savunarak yön değiştirir."
    },
    {
     "sentence_index": 3,
@@ -12537,7 +12537,7 @@
     "text": "Targeted rainwater systems, rather than city tap pipelines, carry no chemical chlorine and protect useful garden soil quality.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Doğal yağmur suyunun şebeke suyundaki klordan uzak kalarak toprak kalitesini ve faydalı mikroorganizmaları koruduğunu savunup yönü değiştirir."
+    "why": "Hedefli yağmur suyu sistemlerinin şebeke boruları yerine kimyasal klor taşımadığını ve yararlı bahçe toprağı kalitesini koruduğunu savunup yön değiştirir."
    },
    {
     "sentence_index": 3,
@@ -12580,7 +12580,7 @@
     "text": "Controlled vertical racks, instead of traditional open soil, fully protect growing vegetables from bad weather and insects.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Dikey rafların bitkileri sel, fırtına, don ve tarım zararlısı böceklerden izole ederek güvende tuttuğunu savunup yön değiştirir."
+    "why": "Kontrollü dikey rafların geleneksel açık toprak yerine büyüyen sebzeleri kötü hava koşullarından ve böceklerden tamamen koruduğunu savunup yön değiştirir."
    },
    {
     "sentence_index": 3,
@@ -12616,7 +12616,7 @@
     "text": "Sharing opinions behind social screens indeed feels far less deep than a physical neighborhood meeting.",
     "role": "concession",
     "display_role": "Taviz (Hak Verme)",
-    "why": "Ekran arkası mesajlaşmanın fiziksel bir çay sohbetinin derinliğinden ve sıcaklığından yoksun hissettirdiğini kabul eder."
+    "why": "Sosyal ekranlar arkasından görüş paylaşmanın fiziksel bir mahalle buluşmasına kıyasla çok daha az derin hissettirdiğini dürüstçe kabul eder."
    },
    {
     "sentence_index": 2,
@@ -12652,21 +12652,21 @@
     "text": "Many city architects assume that planting green gardens on flat rooftops ruins building structures.",
     "role": "common_belief",
     "display_role": "Yaygın Görüş (Tez)",
-    "why": "Binaların tepesine yeşil bahçeler yapmanın betonarme yapılara ve çatı yalıtımına zarar vereceğine dair mimari kaygıyı sunar."
+    "why": "Şehir mimarlarının düz çatılara yeşil bahçeler dikmenin bina yapılarına zarar vereceği yönündeki yaygın varsayımını sunar."
    },
    {
     "sentence_index": 1,
     "text": "Creating high soil layers indeed adds extra weight to older concrete residential apartments during rainy days.",
     "role": "concession",
     "display_role": "Taviz (Hak Verme)",
-    "why": "Islak toprağın eski apartman bloklarının taşıyıcı kolonlarına getirdiği ilave ağırlık ve sızıntı risklerini kabul eder."
+    "why": "Kalın toprak katmanları oluşturmanın yağmurlu günlerde eski beton apartmanlara ek ağırlık getirdiğini dürüstçe kabul eder."
    },
    {
     "sentence_index": 2,
     "text": "Modern rooftop gardens, instead of destroying roofs, actually prevent direct heat damage and lower daily air conditioning costs.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Yeşil çatıların güneş ışınlarını emerek binayı aşırı sıcaktan koruduğunu ve klima masraflarını düşürdüğünü savunarak yönü değiştirir."
+    "why": "Modern çatı bahçelerinin çatıları tahrip etmek yerine doğrudan ısı hasarını önlediğini ve günlük klima maliyetlerini düşürdüğünü savunarak yön değiştirir."
    },
    {
     "sentence_index": 3,
@@ -12802,7 +12802,7 @@
     "text": "A university project with three hundred pet owners reported much higher calm ratings during stressful work hours.",
     "role": "evidence",
     "display_role": "Kanıt (Destekleyici Veri)",
-    "why": "Üç yüz köpek sahibiyle yapılan zihinsel testlerde iş saatlerinde daha yüksek sakinlik ve odaklanma bildirilmesini göstererek tezi kanıtlar."
+    "why": "Üç yüz evcil hayvan sahibiyle yapılan üniversite projesinde stresli çalışma saatlerinde daha yüksek sakinlik puanları bildirildiğini sunarak karşı tezi destekler."
    },
    {
     "sentence_index": 4,
@@ -12838,7 +12838,7 @@
     "text": "Thorough tap filters, instead of letting minerals ruin water quality, successfully remove local dirt particles and save money.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Gelişmiş karbon ve membran filtrelerin sudaki mikro kirleri arındırarak sağlıklı ve ucuz içme suyu ürettiğini savunarak yön değiştirir."
+    "why": "Kapsamlı musluk filtrelerinin minerallerin su kalitesini bozmasına izin vermek yerine yerel kir parçacıklarını giderip tasarruf sağladığını savunarak yön değiştirir."
    },
    {
     "sentence_index": 3,
@@ -13010,7 +13010,7 @@
     "text": "Shared office quietness, instead of harming concentration, successfully allows remote workers to develop regular discipline and high output.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Ortak ofislerin profesyonel sessiz bölgeleri ve sosyal sinerjisinin uzaktan çalışanları disipline ederek odaklanmayı artırdığını savunup yön değiştirir."
+    "why": "Ortak ofis sessizliğinin odaklanmaya zarar vermek yerine uzaktan çalışanların düzenli disiplin ve yüksek çıktı geliştirmesini sağladığını savunup yön değiştirir."
    },
    {
     "sentence_index": 3,
@@ -13053,7 +13053,7 @@
     "text": "Urban tree planting, rather than slowing down development, successfully reduces summer hot periods and lowers city water cleaning bills.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Kentsel ağaçlandırmanın aşırı yaz sıcaklarını azaltma ve kanalizasyon altyapı yükünü hafifletmedeki ekonomik başarısını savunup yönü değiştirir."
+    "why": "Kentsel ağaçlandırmanın gelişimi yavaşlatmak yerine yaz sıcaklarını azalttığını ve şehir su temizleme faturalarını düşürdüğünü savunup yön değiştirir."
    },
    {
     "sentence_index": 3,
@@ -13089,7 +13089,7 @@
     "text": "Playing with virtual headsets and moving parts indeed seems like a simple game during school trips.",
     "role": "concession",
     "display_role": "Taviz (Hak Verme)",
-    "why": "Sanal başlıklarla oynamanın çocuklara tarihi bir müzeden ziyade lunaparkta oyun oynuyormuş hissi verebileceğini kabul eder."
+    "why": "Sanal başlıklarla ve hareketli parçalarla oynamanın okul gezilerinde basit bir oyun gibi görünebildiğini dürüstçe kabul eder."
    },
    {
     "sentence_index": 2,
@@ -13182,7 +13182,7 @@
     "text": "Bilingual brain training, instead of hurting productivity, successfully improves mental problem solving and lowers communication errors.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Çift dili aktif kullanmanın beyni zinde tutarak hata yapma payını azalttığını ve kriz çözme hızını artırdığını savunup yönü değiştirir."
+    "why": "İki dilli beyin eğitiminin verimliliğe zarar vermek yerine zihinsel problem çözmeyi iyileştirdiğini ve iletişim hatalarını azalttığını savunup yön değiştirir."
    },
    {
     "sentence_index": 3,
@@ -13354,7 +13354,7 @@
     "text": "Simple outdoor running, rather than sliding treadmill belts, successfully forces leg muscles to work harder and improves balance.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Açık havada rüzgara ve yer şekillerine karşı koşmanın bacak kaslarını daha aktif çalıştırdığını ve dengeyi geliştirdiğini savunup yönü değiştirir."
+    "why": "Basit açık hava koşusunun koşu bandı yerine bacak kaslarını daha fazla çalıştırmaya zorladığını ve dengeyi geliştirdiğini savunup yön değiştirir."
    },
    {
     "sentence_index": 3,
@@ -13397,7 +13397,7 @@
     "text": "Natural daylight, instead of causing visual stress like artificial lamps, successfully reduces eye fatigue and improves daily employee focus.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Pencerelerden süzülen doğal güneş ışığının gözü yormadığını, melatonin dengesini koruduğunu ve odaklanmayı artırdığını savunarak yön değiştirir."
+    "why": "Doğal gün ışığının yapay lambalar gibi görsel stres yaratmak yerine göz yorgunluğunu azalttığını ve günlük çalışan odağını iyileştirdiğini savunarak yön değiştirir."
    },
    {
     "sentence_index": 3,
@@ -13483,7 +13483,7 @@
     "text": "Interactive gaming screens, instead of stopping movement, successfully force young players to jump and stretch during matches.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Yeni nesil hareket algılayıcılı etkileşimli oyunların çocukları ekran karşısında aktif zıplamaya, dans etmeye ve koşmaya zorladığını savunup yönü değiştirir."
+    "why": "Etkileşimli oyun ekranlarının hareketi durdurmak yerine genç oyuncuları maçlar sırasında zıplamaya ve esnemeye zorladığını savunup yön değiştirir."
    },
    {
     "sentence_index": 3,
@@ -13569,7 +13569,7 @@
     "text": "Automated irrigation tubes, instead of wasting water on dry days, successfully deliver precise water drops directly to plant roots.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Otomatik damlama borularının toprağın nem oranına göre suyu doğrudan köklere damlatarak israfı engellediğini savunup yönü değiştirir."
+    "why": "Otomatik sulama borularının kurak günlerde su israfı yapmak yerine doğrudan bitki köklerine hassas su damlaları ulaştırdığını savunup yön değiştirir."
    },
    {
     "sentence_index": 3,
@@ -13598,7 +13598,7 @@
     "text": "Many house owners assume that sharing personal lawn mowers with neighbors causes local arguments.",
     "role": "common_belief",
     "display_role": "Yaygın Görüş (Tez)",
-    "why": "Pahalı bahçe aletlerini komşularla paylaşmanın alet bozulması veya geri getirmeme yüzünden kavga çıkaracağını varsayan ev sahibi algısını sunar."
+    "why": "Ev sahiplerinin kişisel çim biçme makinelerini komşularla paylaşmanın yerel tartışmalara yol açacağı yönündeki yaygın varsayımını sunar."
    },
    {
     "sentence_index": 1,
@@ -13655,7 +13655,7 @@
     "text": "Active speech clubs, instead of wasting class time, successfully encourage young kids to read books and improve speaking.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Grup içi edebi tartışmaların çocukları kitap okumaya heveslendirdiğini ve topluluk önünde konuşma cesareti verdiğini savunarak yön değiştirir."
+    "why": "Aktif konuşma kulüplerinin ders zamanını boşa harcamak yerine küçük çocukları kitap okumaya teşvik ettiğini ve konuşmayı geliştirdiğini savunarak yön değiştirir."
    },
    {
     "sentence_index": 3,
@@ -13684,21 +13684,21 @@
     "text": "Many local designers assume that selling hand-made art crafts cannot bring stable business profits.",
     "role": "common_belief",
     "display_role": "Yaygın Görüş (Tez)",
-    "why": "Özgün el sanatı ve ahşap işçiliği satmanın seri üretim çağında kalıcı ve istikrarlı bir gelir kapısı olamayacağını düşünen tasarımcı algısını sunar."
+    "why": "Yerel tasarımcıların el yapımı sanat ürünleri satmanın istikrarlı iş kârı getiremeyeceği yönündeki yaygın varsayımını sunar."
    },
    {
     "sentence_index": 1,
     "text": "Constructing individual wooden products indeed demands high daily hours of hard manual labor from artists.",
     "role": "concession",
     "display_role": "Taviz (Hak Verme)",
-    "why": "Tek bir ahşap dolap veya heykel yapmak için günlerce aralıksız yoğun el emeği harcanması gerektiğini kabul eder."
+    "why": "Tek tek ahşap ürünler üretmenin sanatçılardan her gün uzun saatler süren zorlu el emeği gerektirdiğini dürüstçe kabul eder."
    },
    {
     "sentence_index": 2,
     "text": "Unique hand-made items, rather than cheap factory goods, successfully command much higher prices and build active customer loyalty.",
     "role": "the_pivot",
     "display_role": "Karşı Sav (Antitez)",
-    "why": "Özgün el emeği ürünlerin fabrikasyon ucuz mallara kıyasla çok daha yüksek fiyatlara alıcı bulduğunu ve koleksiyoner bağı kurduğunu savunup yön değiştirir."
+    "why": "Ucuz fabrika malları yerine özgün el yapımı ürünlerin çok daha yüksek fiyatlara alıcı bulduğunu ve aktif müşteri sadakati oluşturduğunu savunup yön değiştirir."
    },
    {
     "sentence_index": 3,
