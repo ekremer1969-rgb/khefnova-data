@@ -2041,7 +2041,7 @@
     "pol": "olumlu"
    },
    {
-    "w": "prejudice",
+    "w": "accuse",
     "pos": "fiil",
     "pol": "olumsuz"
    },
@@ -3564,7 +3564,7 @@
     "pol": "olumlu"
    },
    {
-    "w": "moderately",
+    "w": "rarely",
     "pos": "zarf",
     "pol": "olumsuz"
    },
@@ -4055,7 +4055,7 @@
   "answer": "advancement",
   "options": [
    {
-    "w": "advance",
+    "w": "advertise",
     "pos": "fiil",
     "pol": "olumlu"
    },
@@ -5961,7 +5961,7 @@
     "pol": "olumlu"
    },
    {
-    "w": "champion",
+    "w": "compete",
     "pos": "fiil",
     "pol": "olumlu"
    },
@@ -6840,7 +6840,7 @@
     "pol": "olumlu"
    },
    {
-    "w": "vulnerable",
+    "w": "aggressive",
     "pos": "sifat",
     "pol": "olumsuz"
    }
@@ -7147,9 +7147,9 @@
     "pol": "olumsuz"
    },
    {
-    "w": "substantially",
+    "w": "gradually",
     "pos": "zarf",
-    "pol": "olumlu"
+    "pol": "notr"
    },
    {
     "w": "drastically",
@@ -7878,8 +7878,8 @@
   ],
   "options": [
    {
-    "w": "neglect",
-    "pos": "fiil",
+    "w": "neglectful",
+    "pos": "sifat",
     "pol": "olumsuz"
    },
    {
@@ -8731,9 +8731,9 @@
     "pol": "notr"
    },
    {
-    "w": "harmful",
+    "w": "uplifting",
     "pos": "sifat",
-    "pol": "olumsuz"
+    "pol": "olumlu"
    }
   ],
   "why": "'Unlike' ifadesi hafif komedi dizileri ile dramatik bir oyunun derin psikolojik etkileri arasındaki zıtlığı kurar, bu durum nötr bir derinliği ifade eder. 'the ____ psychological' tamlamasında sıfat istenir. 'neutral' (tarafsız, nötr) nötr bir sıfattır ancak insan psikolojisindeki derin ve yoğun etkiyi 'profound' kelimesi niteler.",
@@ -9633,7 +9633,7 @@
     "pol": "olumlu"
    },
    {
-    "w": "collapse",
+    "w": "plummet",
     "pos": "fiil",
     "pol": "olumsuz"
    },
@@ -10671,7 +10671,7 @@
     "pol": "notr"
    },
    {
-    "w": "feudal",
+    "w": "seasonal",
     "pos": "sifat",
     "pol": "notr"
    },
@@ -10700,7 +10700,7 @@
    "such as royal seals",
    "official decrees, and coins"
   ],
-  "why": "'such as' ifadesi imparatorluk hanedanına ait mühür ve kararnameleri örneklendirmektedir. Tarihi belgeler nötr bir anlam yüküne sahiptir. 'a ____ dynasty' tamlaması sıfat gerektirir. 'feudal' (derebeylik) de nötr bir sıfattır ancak kraliyet mühürleri ve resmi devlet kararnameleri doğrudan imparatorluğa ait anlamına gelen 'imperial' sıfatı ile bağdaşır.",
+  "why": "'such as' ifadesi imparatorluk hanedanına ait mühür ve kararnameleri örneklendirmektedir. Tarihi belgeler nötr bir anlam yüküne sahiptir. 'a ____ dynasty' tamlaması sıfat gerektirir. 'seasonal' (mevsimlik) de nötr bir sıfattır ancak hanedan için anlamsızdır; kraliyet mühürleri ve resmi devlet kararnameleri doğrudan imparatorluğa ait anlamına gelen 'imperial' sıfatı ile bağdaşır.",
   "tr": "Müze sergisinde, kraliyet mühürleri, resmi kararnameler ve madeni paralar gibi imparatorluk hanedanına ait eserler yer alıyordu."
  },
  {
@@ -11122,7 +11122,7 @@
   "answer": "insolvency",
   "options": [
    {
-    "w": "collapse",
+    "w": "dwindle",
     "pos": "fiil",
     "pol": "olumsuz"
    },
@@ -12052,9 +12052,9 @@
     "pol": "notr"
    },
    {
-    "w": "glorify",
+    "w": "evaporate",
     "pos": "fiil",
-    "pol": "olumlu"
+    "pol": "notr"
    },
    {
     "w": "graphic",
@@ -13330,7 +13330,7 @@
   "answer": "transition",
   "options": [
    {
-    "w": "change",
+    "w": "relocate",
     "pos": "fiil",
     "pol": "notr"
    },
@@ -13744,7 +13744,7 @@
   "answer": "restructure",
   "options": [
    {
-    "w": "reform",
+    "w": "reformation",
     "pos": "isim",
     "pol": "olumlu"
    },
@@ -14485,7 +14485,7 @@
     "pol": "olumsuz"
    },
    {
-    "w": "negatively",
+    "w": "barely",
     "pos": "zarf",
     "pol": "olumsuz"
    },
@@ -14515,7 +14515,7 @@
    "and this warming will",
    "alter water resources"
   ],
-  "why": "'and this warming will' ifadesi küresel ısınmanın su kaynakları üzerindeki radikal olumsuz sonucunu açıklar. 'will ____ alter' yapısı fiili niteleyen zarf gerektirir. 'negatively' olumsuz olarak demektir ama değişimin ani, çok şiddetli ve 'köklü bir biçimde' olacağını doğrudan ifade eden kelime 'drastically'dir.",
+  "why": "'and this warming will' ifadesi küresel ısınmanın su kaynakları üzerindeki radikal olumsuz sonucunu açıklar. 'will ____ alter' yapısı fiili niteleyen zarf gerektirir. 'barely' (güçlükle, neredeyse hiç) değişimin neredeyse olmadığını söyler; oysa değişimin ani, çok şiddetli ve 'köklü bir biçimde' olacağını doğrudan ifade eden kelime 'drastically'dir.",
   "tr": "Küresel sıcaklıklar üç derece yükseldi ve bu ısınma dağlardaki su kaynaklarını köklü bir biçimde değiştirecek."
  },
  {
