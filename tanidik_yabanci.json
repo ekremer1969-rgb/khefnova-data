@@ -8,8 +8,8 @@
   "tr": "Teknoloji sektörünün hızlı büyümesiyle birlikte, Silicon Valley'deki gayrimenkul değerleri önemli ölçüde değer kazandı.",
   "options": [
    "takdir etmek",
-   "değer kaybetmek",
-   "satılmak",
+   "değer kaybına uğramak",
+   "satışa çıkarılmak",
    "değer kazanmak"
   ],
   "answer": 3,
@@ -25,8 +25,8 @@
   "options": [
    "uymak",
    "gözlemlemek",
-   "ihlal etmek",
-   "geliştirmek"
+   "aşmak",
+   "övmek"
   ],
   "answer": 0,
   "clue_tr": "Güvenlik protokollerinin (safety protocols) uygulanması istendiğinden, 'gözlemlemek' değil 'uymak' anlamı gereklidir."
@@ -40,9 +40,9 @@
   "tr": "Hükümet, yeşil enerji sektörlerine yatırım yaparak yükselen işsizlik oranını ele alacağına söz verdi.",
   "options": [
    "hitap etmek",
-   "göz ardı etmek",
+   "göz ardı etmek/ertelemek",
    "bir sorunu ele almak",
-   "adresini bulmak"
+   "ikamet adresi sorgulamak"
   ],
   "answer": 2,
   "clue_tr": "İşsizlik oranı (rising unemployment rate) gibi bir sorun üzerinde çalışılacağı belirtildiğinden, 'hitap etmek' yerine 'ele almak' kastedilmiştir."
@@ -57,8 +57,8 @@
   "options": [
    "varsaymak",
    "üstlenmek",
-   "reddetmek",
-   "kontrol etmek"
+   "savmak",
+   "denetim yapmak"
   ],
   "answer": 1,
   "clue_tr": "Kontrolün devralınması (assume control) anlatıldığı için 'varsaymak' anlamı bu bağlamda mantıksızdır."
@@ -73,8 +73,8 @@
   "options": [
    "düzenlemek",
    "tutmak",
-   "iptal etmek",
-   "katılmak"
+   "askıya almak",
+   "oturuma katılmak"
   ],
   "answer": 0,
   "clue_tr": "Bir yıllık konferansın (annual conference) gerçekleştirilmesi söz konusu olduğundan, 'tutmak' değil 'düzenlemek' anlamı uygundur."
@@ -89,8 +89,8 @@
   "options": [
    "buluşmak",
    "karşılamak",
-   "belirlemek",
-   "göz ardı etmek"
+   "kural belirlemek",
+   "atlamak"
   ],
   "answer": 1,
   "clue_tr": "Katı çevre standartlarının (strict environmental standards) yerine getirilmesinden bahsedildiği için 'buluşmak' anlamı geçersizdir."
@@ -122,7 +122,7 @@
    "çizmek",
    "sonuç çıkarmak",
    "görmezden gelmek",
-   "açıklamak"
+   "ayrıntılı açıklamak"
   ],
   "answer": 1,
   "clue_tr": "Sonuç/kanaat (conclusion) ile birlikte kullanıldığı için 'çizmek' değil 'sonuç çıkarmak' anlamı doğrudur."
@@ -137,8 +137,8 @@
   "options": [
    "rakam/şekil",
    "anlamak",
-   "hesaplamak",
-   "gözlemlemek"
+   "hesap",
+   "çizim"
   ],
   "answer": 1,
   "clue_tr": "Bir sunucunun neden çöktüğünün (why the server crashed) çözülmesi anlatıldığı için 'rakam/şekil' anlamı oturmaz."
@@ -153,8 +153,8 @@
   "options": [
    "yedek",
    "zaman ayırmak",
-   "vakit geçirmek",
-   "bağış yapmak"
+   "boş vakit geçirmek",
+   "nakit bağış yapmak"
   ],
   "answer": 1,
   "clue_tr": "Zaman (some time) kavramıyla bir eylem yapılması söz konusu olduğundan, 'yedek' değil 'zaman ayırmak' kastedilmiştir."
@@ -169,8 +169,8 @@
   "options": [
    "telaffuz edilen",
    "belirgin/göze çarpan",
-   "azalan",
-   "beklenen"
+   "giderek azalan/gerileyen",
+   "önceden beklenen/olağan"
   ],
   "answer": 1,
   "clue_tr": "Bir iyileşmenin (improvement) niteliği anlatıldığından, 'telaffuz edilen' değil 'belirgin' anlamı geçerlidir."
@@ -185,8 +185,8 @@
   "options": [
    "madeni para",
    "terim türetmek",
-   "değiştirmek",
-   "tanımlamak"
+   "anlamını değiştirmek",
+   "sözlükte tanımlamak"
   ],
   "answer": 1,
   "clue_tr": "Bir terimin (the term) ilk kez yaratılması anlatıldığı için 'madeni para' değil 'terim türetmek' anlamı doğrudur."
@@ -202,7 +202,7 @@
    "masa",
    "kabul etmek",
    "ertelemek",
-   "tartışmak"
+   "gündeme almak"
   ],
   "answer": 2,
   "clue_tr": "Tartışmalı bir önerinin (proposal) bir sonraki aya (until next month) bırakılması anlatıldığından, 'masa' değil 'ertelemek' anlamındadır."
@@ -215,7 +215,7 @@
   "en": "Although the company organized the lavish gala, taxpayers will ultimately foot the bill for the event.",
   "tr": "Şirket lüks galayı düzenlemiş olsa da, etkinliğin faturasını nihayetinde mükellefler ödeyecek.",
   "options": [
-   "itiraz etmek",
+   "reddetmek",
    "ayak",
    "hesabı ödemek",
    "hazırlamak"
@@ -232,8 +232,8 @@
   "tr": "Yeni araştırma projesini finanse etmek için, birkaç bağımsız departman mali kaynaklarını bir araya getirmeyi kabul etti.",
   "options": [
    "havuz",
-   "paylaşmak",
-   "israf etmek",
+   "bütçeyi birimler arası dağıtmak",
+   "mali kaynakları gereksiz harcamak",
    "kaynakları bir araya getirmek"
   ],
   "answer": 3,
@@ -248,9 +248,9 @@
   "tr": "Aniden vefat etmeden önce, yaşlı filozof insan ahlakı üzerine son düşüncelerini kaleme almayı başardı.",
   "options": [
    "kalem",
-   "okumak",
+   "yüksek sesle okumak (metin)",
    "kaleme almak/yazmak",
-   "çizmek"
+   "taslak çizmek"
   ],
   "answer": 2,
   "clue_tr": "Düşüncelerin (thoughts) yazıya dökülmesi anlatıldığı için 'kalem' isim anlamı değil, 'yazmak/kaleme almak' fiil anlamı geçerlidir."
@@ -265,8 +265,8 @@
   "options": [
    "doktor",
    "belgeyi tahrif etmek",
-   "tedavi etmek",
-   "incelemek"
+   "tıbbi tedavi uygulamak",
+   "ayrıntılı olarak incelemek"
   ],
   "answer": 1,
   "clue_tr": "Mali raporlar (financial reports) üzerinde yasa dışı oynama yapıldığı belirtildiği için 'doktor' değil 'tahrif etmek' anlamı vardır."
@@ -281,8 +281,8 @@
   "options": [
    "zemin/kat",
    "şaşkına çevirmek",
-   "memnun etmek",
-   "düşürmek"
+   "üyeleri memnun etmek",
+   "yere düşürmek/devirmek"
   ],
   "answer": 1,
   "clue_tr": "Beklenmedik bir haberin kurul üyeleri (members of the board) üzerindeki şok edici etkisi anlatıldığından, 'zemin/kat' değil 'şaşkına çevirmek' anlamındadır."
@@ -297,7 +297,7 @@
   "options": [
    "ızgara",
    "sıkıştırarak sorgulamak",
-   "ikna etmek",
+   "tanığı ikna etmek",
    "serbest bırakmak"
   ],
   "answer": 1,
@@ -312,9 +312,9 @@
   "tr": "Seçimler sırasında onun desteğine güvenebilirsiniz, çünkü o her zaman sizin sadık bir müttefikiniz olmuştur.",
   "options": [
    "banka",
-   "yatırım yapmak",
+   "ödemek",
    "güvenmek",
-   "borç almak"
+   "borçlu"
   ],
   "answer": 2,
   "clue_tr": "Desteğe (support) yönelik bir eylemden bahsedildiği için 'bank' fiili 'güvenmek/bel bağlamak' (bank on) anlamındadır."
@@ -329,8 +329,8 @@
   "options": [
    "yıldız",
    "başrol oynamak",
-   "izlemek",
-   "yönetmek"
+   "ekrandan izlemek",
+   "film çekimi yönetmek"
   ],
   "answer": 1,
   "clue_tr": "Aktörün bir dizide (drama series) oynamasından bahsedildiği için isim anlamı olan 'yıldız' değil, 'başrol oynamak' kastedilmiştir."
@@ -344,7 +344,7 @@
   "tr": "Soğuk rüzgar odayı rahatsız edici hale getirdiği için pencereyi kapatmanızın bir sakıncası var mı?",
   "options": [
    "akıl/zihin",
-   "unutmak",
+   "hafızadan silmek",
    "sakınca görmek",
    "hatırlamak"
   ],
@@ -377,8 +377,8 @@
   "options": [
    "son/geçen",
    "sürmek/dayanmak",
-   "başlamak",
-   "şiddetlenmek"
+   "yeni başlamak (olay)",
+   "şiddetini artırmak"
   ],
   "answer": 1,
   "clue_tr": "Bir fırtınanın belirli bir süre boyunca (for several days) devam etmesi anlatıldığından, 'son/geçen' değil 'sürmek/dayanmak' fiilidir."
@@ -393,8 +393,8 @@
   "options": [
    "kaçırmak",
    "özlemek",
-   "aramak",
-   "unutmak"
+   "haber almak",
+   "yok saymak"
   ],
   "answer": 1,
   "clue_tr": "Aileye (family) duyulan duygu anlatıldığından, 'kaçırmak' (otobüsü vb.) anlamı mantıksızdır ve 'özlemek' doğrudur."
@@ -409,8 +409,8 @@
   "options": [
    "para cezası",
    "güzel/iyi",
-   "ödül",
-   "vergi"
+   "mali ödül",
+   "ek vergi"
   ],
   "answer": 0,
   "clue_tr": "Yasak bölgeye park etme cezası ve ödeme (pay a fine) eylemi geçtiği için 'güzel/iyi' değil 'para cezası' anlamındadır."
@@ -424,9 +424,9 @@
   "tr": "İlk insanlar, doğada hayatta kalmak için taşlardan ve hayvan kemiklerinden ilkel aletler biçimlendirmeyi öğrendiler.",
   "options": [
    "moda",
-   "satın almak",
+   "pazardan satın almak",
    "biçimlendirmek/oluşturmak",
-   "süslemek"
+   "dış yüzeyini süslemek (sanat)"
   ],
   "answer": 2,
   "clue_tr": "Taş ve kemiklerden alet yapılması (to fashion tools) anlatıldığı için 'moda' değil 'biçimlendirmek/oluşturmak' fiilidir."
@@ -440,9 +440,9 @@
   "tr": "Izgarada pişirmeden önce eti otlar ve baharatlarla dikkatlice baharatlamalısınız.",
   "options": [
    "mevsim",
-   "kesmek",
+   "bıçakla kesmek",
    "baharatlamak",
-   "bekletmek"
+   "dolapta bekletmek"
   ],
   "answer": 2,
   "clue_tr": "Eti otlar ve baharatlarla (with herbs and spices) tatlandırma eylemi geçtiğinden, 'mevsim' değil 'baharatlamak' anlamındadır."
@@ -456,9 +456,9 @@
   "tr": "Tam şeffaflık sağlamak için, resmi rapor soruşturmanın bulgularını net bir şekilde belirtmelidir.",
   "options": [
    "devlet",
-   "gizlemek",
+   "gerçekleri gizli tutmak",
    "belirtmek/ifade etmek",
-   "yönetmek"
+   "süreci idare etmek/yönetim"
   ],
   "answer": 2,
   "clue_tr": "Bir raporun (report) bulguları açıklaması anlatıldığı için isim anlamındaki 'devlet' değil, 'belirtmek/ifade etmek' fiilidir."
@@ -473,8 +473,8 @@
   "options": [
    "konu/özne",
    "tabi/maruz",
-   "bağımsız",
-   "dirençli"
+   "bağımsız (özerk)",
+   "dirençli/sağlam"
   ],
   "answer": 1,
   "clue_tr": "Bir programın hava durumuna bağlı olarak değişebilirliğini anlatan 'subject to change' kalıbında 'tabi/maruz' anlamı vardır."
@@ -489,8 +489,8 @@
   "options": [
    "itiraz etmek",
    "nesne",
-   "desteklemek",
-   "gözlemlemek"
+   "projeyi desteklemek",
+   "uzaktan gözlemlemek"
   ],
   "answer": 0,
   "clue_tr": "Yerel sakinlerin bir otoyol inşasına karşı çıkması (to object to) anlatıldığı için 'nesne' değil 'itiraz etmek' anlamındadır."
@@ -504,7 +504,7 @@
   "tr": "Merkez bankası, ülkedeki yükselen enflasyonu kontrol altına almak için faiz oranlarını artırmaya karar verdi.",
   "options": [
    "ilgi",
-   "yatırım",
+   "gelir",
    "faiz",
    "vergi"
   ],
@@ -520,8 +520,8 @@
   "tr": "Yeni girişim, yenilikçi yazılım ürününü piyasaya sürmek için yeterli sermayeyi güvence altına almakta zorlandı.",
   "options": [
    "başkent",
-   "ofis",
-   "çalışan",
+   "bina",
+   "işçi",
    "sermaye"
   ],
   "answer": 3,
@@ -537,7 +537,7 @@
   "options": [
    "güncel",
    "akıntı/akım",
-   "hava durumu",
+   "hava yönü",
    "derinlik"
   ],
   "answer": 1,
@@ -552,9 +552,9 @@
   "tr": "Araştırma ekibi, önümüzdeki ay düzenlenecek olan uluslararası biyoteknoloji konferansında bulgularını sunacak.",
   "options": [
    "hediye",
-   "gizlemek",
+   "gizli tutmak",
    "sunmak/takdim etmek",
-   "satın almak"
+   "piyasadan satın almak"
   ],
   "answer": 2,
   "clue_tr": "Araştırma bulgularının (findings) konferansta paylaşılması anlatıldığı için 'hediye' değil 'sunmak/takdim etmek' anlamındadır."
@@ -569,8 +569,8 @@
   "options": [
    "parti",
    "taraf (sözleşme/dava)",
-   "avukat",
-   "şirket"
+   "savunma avukatı (hukuk)",
+   "ticari işletme/ortaklık"
   ],
   "answer": 1,
   "clue_tr": "Bir sözleşmeden (contract) ve karşılıklı anlaşma gerekliliğinden bahsedildiği için 'parti' değil 'taraf' anlamındadır."
@@ -585,8 +585,8 @@
   "options": [
    "sorun",
    "dergi sayısı",
-   "editör",
-   "bölüm"
+   "baş editör",
+   "alt bölüm"
   ],
   "answer": 1,
   "clue_tr": "Bir dergideki (medical journal) makalelerin yayınlandığı fiziksel baskıdan bahsedildiği için 'sorun' değil 'dergi sayısı' anlamındadır."
@@ -617,8 +617,8 @@
   "options": [
    "bitki",
    "fabrika",
-   "tarla",
-   "depo"
+   "tarım alanı",
+   "ürün deposu"
   ],
   "answer": 1,
   "clue_tr": "Otomotiv üretimi ve askıya alma (suspended production) eylemi geçtiğinden, 'bitki' değil 'fabrika' anlamı doğrudur."
@@ -633,8 +633,8 @@
   "options": [
    "ilkbahar",
    "ortaya çıkmak",
-   "kaybolmak",
-   "büyümek"
+   "gözden kaybolmak",
+   "gelişmek"
   ],
   "answer": 1,
   "clue_tr": "Girişimlerin (startups) hibe sonrasında yaygınlaşması ('spring up') anlatıldığı için mevsim olan 'ilkbahar' değil 'ortaya çıkmak' anlamındadır."
@@ -647,9 +647,9 @@
   "en": "He struck a single match in the dark cave to find the hidden path.",
   "tr": "Karanlık mağarada gizli yolu bulmak için tek bir kibrit çaktı.",
   "options": [
-   "yangın",
+   "ateş/yangın",
    "maç",
-   "çakmak",
+   "gaz çakmağı",
    "kibrit"
   ],
   "answer": 3,
@@ -663,8 +663,8 @@
   "en": "The doctor shone a light into the patient's eye to check if the pupil dilated.",
   "tr": "Doktor, göz bebeğinin büyüyüp büyümediğini kontrol etmek için hastanın gözüne ışık tuttu.",
   "options": [
-   "göz kapağı",
-   "öğretmen",
+   "göz kası",
+   "sınıf öğretmeni",
    "göz bebeği",
    "öğrenci"
   ],
@@ -681,7 +681,7 @@
   "options": [
    "uç",
    "hesap",
-   "tavsiye",
+   "öneri",
    "bahşiş"
   ],
   "answer": 3,
@@ -698,7 +698,7 @@
    "fuar",
    "güzel",
    "adil",
-   "taraflı"
+   "yanlı"
   ],
   "answer": 2,
   "clue_tr": "'judge' ve 'decision' (karar) kelimeleri 'adil' anlamını gerektirir; 'fuar' kelimesi hukuk bağlamında anlamsız kalır."
@@ -712,8 +712,8 @@
   "tr": "Kansere erken evrede teşhis kondu, bu da tedaviyi oldukça etkili kıldı.",
   "options": [
    "sahne",
-   "tiyatro",
-   "gelişme",
+   "tiyatro oyunu",
+   "tıp gelişmesi",
    "evre/aşama"
   ],
   "answer": 3,
@@ -729,7 +729,7 @@
   "options": [
    "derece",
    "sıcaklık ölçeği",
-   "unvan",
+   "mesleki unvan",
    "üniversite diploması"
   ],
   "answer": 3,
@@ -743,10 +743,10 @@
   "en": "The constitution guarantees equal rights to all citizens, regardless of their gender or race.",
   "tr": "Anayasa, cinsiyetleri veya ırkları ne olursa olsun tüm vatandaşlara eşit haklar garanti eder.",
   "options": [
-   "soy",
+   "ulus",
    "yarış",
    "ırk",
-   "millet"
+   "halk"
   ],
   "answer": 2,
   "clue_tr": "'regardless of gender or race' ifadesi cinsiyet veya ırk gözetmeksizin demektir; 'yarış' anayasal bağlamda mantıksızdır."
@@ -776,9 +776,9 @@
   "tr": "Yasa, alkollü içeceklerin henüz reşit olmayan herhangi birine satılmasını kesinlikle yasaklar.",
   "options": [
    "reşit olmayan",
-   "çocuk",
+   "okul çağı çocuğu",
    "küçük",
-   "önemsiz"
+   "önemsiz/sıradan"
   ],
   "answer": 0,
   "clue_tr": "'anyone who is still a minor' reşit olmayan bireyleri kasteder; sıfat olan 'küçük' buradaki yasal terimi tam karşılamaz."
@@ -791,8 +791,8 @@
   "en": "Education plays a key role in reducing poverty and promoting economic growth.",
   "tr": "Eğitim, yoksulluğu azaltmada ve ekonomik büyümeyi teşvik etmede kilit bir rol oynar.",
   "options": [
-   "melodi",
-   "araç",
+   "müzik melodisi",
+   "teknik araç/gereç",
    "kilit önemde",
    "anahtar"
   ],
@@ -807,9 +807,9 @@
   "en": "The researchers noted a significant increase in global temperatures over the last century.",
   "tr": "Araştırmacılar, son yüzyılda küresel sıcaklıklarda önemli bir artış fark ettiler.",
   "options": [
-   "yazmak",
+   "deftere yazmak",
    "not",
-   "açıklamak",
+   "rapor açıklamak",
    "fark etmek"
   ],
   "answer": 3,
@@ -823,7 +823,7 @@
   "en": "The villagers had to walk for miles to fetch drinking water from the ancient well.",
   "tr": "Köylüler, antik kuyudan içme suyu getirmek için millerce yürümek zorunda kaldı.",
   "options": [
-   "nehir",
+   "akarsu",
    "kaynak",
    "iyi",
    "kuyu"
@@ -855,7 +855,7 @@
   "en": "She wrote a long letter to her grandmother to share the news of her graduation.",
   "tr": "Mezuniyet haberini paylaşmak için büyükannesine uzun bir mektup yazdı.",
   "options": [
-   "belge",
+   "resmi belge",
    "karakter",
    "harf",
    "mektup"
@@ -873,8 +873,8 @@
   "options": [
    "cilt (kitap)",
    "ses düzeyi",
-   "bölüm",
-   "hacim/miktar"
+   "alt bölüm",
+   "fiziksel hacim"
   ],
   "answer": 0,
   "clue_tr": "Ansiklopedinin 'on iki ayrı...' basılması kitap cildini anlatır; 'ses düzeyi' veya 'hacim' buraya uymaz."
@@ -889,7 +889,7 @@
   "options": [
    "serbest bırakmak",
    "mahkûm etmek",
-   "yazmak",
+   "tutanak yazmak",
    "cümle"
   ],
   "answer": 1,
@@ -904,8 +904,8 @@
   "tr": "Genç bilim insanı, herkesi hayrete düşüren, güneş enerjisi depolamaya yönelik özgün bir yaklaşım önerdi.",
   "options": [
    "roman",
-   "geleneksel",
-   "hikaye",
+   "geleneksel yapı",
+   "kısa öykü/masal",
    "yeni/özgün"
   ],
   "answer": 3,
@@ -920,9 +920,9 @@
   "tr": "Özür dilemeyi reddetmesi, iki iş ortağı arasındaki çatışmayı yalnızca kötüleştirdi.",
   "options": [
    "bileşik",
-   "çözmek",
+   "çözümlemek",
    "kötüleştirmek",
-   "birleştirmek"
+   "yeniden birleştirmek"
   ],
   "answer": 2,
   "clue_tr": "Özür dilememenin çatışmayı artırması/kötüleştirmesi anlatılmıştır; kimyadaki 'bileşik' ismi buraya uymaz."
@@ -935,8 +935,8 @@
   "en": "Despite their overall approval of the project, the committee members expressed deep reservations about the high budget.",
   "tr": "Projenin genel onayına rağmen, komite üyeleri yüksek bütçe konusunda derin çekincelerini dile getirdi.",
   "options": [
-   "koruma alanı",
-   "yer ayırtma",
+   "doğal koruma alanı",
+   "önceden yer ayırtma",
    "rezervasyon",
    "çekince/tereddüt"
   ],
@@ -953,8 +953,8 @@
   "options": [
    "şube; kol",
    "dal",
-   "yaprak",
-   "orman"
+   "ağaç yaprağı",
+   "ormanlık alan"
   ],
   "answer": 0,
   "clue_tr": "Bankanın şehir merkezinde açtığı 'branch' bir şubeyi ifade eder; ağaçtaki 'dal' bu finansal bağlamda yer alamaz."
@@ -984,8 +984,8 @@
   "tr": "Antik çağlarda, insanlar mesajlarını genellikle huş ağaçlarının pürüzsüz kabuğuna yazarlardı.",
   "options": [
    "ağaç kabuğu",
-   "yaprak",
-   "bağırmak",
+   "ince dal",
+   "bağırıp çağırmak",
    "havlamak"
   ],
   "answer": 0,
@@ -1000,8 +1000,8 @@
   "tr": "Bağış kampanyası, afetzedeleri beslemek için binlerce konserve çorba topladı.",
   "options": [
    "-ebilmek",
-   "şişe",
-   "yetenek",
+   "cam içecek şişesi (kap)",
+   "kişisel yetenek/beceri",
    "konserve/teneke kutu"
   ],
   "answer": 3,
@@ -1048,9 +1048,9 @@
   "tr": "Ofis o kadar sıcaktı ki odayı soğutmak için elektrikli vantilatörü açmak zorunda kaldık.",
   "options": [
    "hayran",
-   "klima",
+   "duvar tipi soğutma kliması",
    "vantilatör/yelpaze",
-   "izleyici"
+   "salon izleyicisi (seyirci)"
   ],
   "answer": 2,
   "clue_tr": "Sıcak odayı soğutmak için açılan 'electric fan' bir vantilatördür; bir ünlüye duyulan 'hayranlık' ile ilgisi yoktur."
@@ -1064,7 +1064,7 @@
   "tr": "Yetersiz güvenlik koşulları nedeniyle meydana gelen altın madeni çöküşünde birçok işçi hayatını kaybetti.",
   "options": [
    "arazi",
-   "bomba/mayın",
+   "mayın",
    "benimki",
    "maden"
   ],
@@ -1113,7 +1113,7 @@
   "options": [
    "perde (ses)",
    "saha (BrE)",
-   "zift",
+   "siyah zift/katran",
    "satış konuşması"
   ],
   "answer": 0,
@@ -1127,7 +1127,7 @@
   "en": "The backpack was extremely light, making it very comfortable to carry on the hike.",
   "tr": "Sırt çantası son derece hafifti, bu da onu doğa yürüyüşünde taşımayı çok rahat hale getirdi.",
   "options": [
-   "yakmak",
+   "ateşleme",
    "hafif",
    "aydınlık",
    "ışık"
@@ -1144,8 +1144,8 @@
   "tr": "Aracınızı hastane girişinin önüne park etmenize izin verilmez.",
   "options": [
    "aracı park etmek",
-   "durmak",
-   "bahçe",
+   "yol kenarında durmak",
+   "yeşil bahçe",
    "park (yer)"
   ],
   "answer": 0,
@@ -1161,8 +1161,8 @@
   "options": [
    "öneriyi desteklemek",
    "saniye/ikinci",
-   "reddetmek",
-   "açıklamak"
+   "önergeyi reddetmek (ret)",
+   "kararı detaylı açıklamak"
   ],
   "answer": 0,
   "clue_tr": "Bir önergenin (motion) kabulü için yapılan 'second' eylemi resmi olarak desteklemeyi ifade eder; 'saniye' veya 'ikinci' buraya uymaz."
@@ -1176,9 +1176,9 @@
   "tr": "Bu şirketteki esnek çalışma saatleri onun yaşam tarzına mükemmel bir şekilde uygun düşmektedir.",
   "options": [
    "takım elbise",
-   "takip etmek",
+   "yakından takip etmek (iz)",
    "uygun düşmek/yakışmak",
-   "dava"
+   "tazminat davası (hukuk)"
   ],
   "answer": 2,
   "clue_tr": "Çalışma saatlerinin yaşam tarzına olan ilişkisi 'suit' (uygun düşmek/uymak) ile anlatılır; giysi olan 'takım elbise' buraya uymaz."
@@ -1192,7 +1192,7 @@
   "tr": "Avukat, yaklaşan mahkeme davası için savunmasını hazırlamak amacıyla birkaç hafta harcadı.",
   "options": [
    "durum",
-   "kutu/çanta",
+   "kutu",
    "dava",
    "iddia"
   ],
@@ -1209,7 +1209,7 @@
   "options": [
    "şarj",
    "suçlama",
-   "sorumluluk",
+   "görev/yük",
    "ücret"
   ],
   "answer": 3,
@@ -1240,9 +1240,9 @@
   "tr": "Bazı öğrenciler eve giderken, sınıfın geri kalanı ders çalışmak için kütüphanede kaldı.",
   "options": [
    "geri kalanı",
-   "uyumak",
+   "uyuklama",
    "dinlenmek",
-   "bakiye"
+   "borç payı"
   ],
   "answer": 0,
   "clue_tr": "'the rest of the class' sınıfın diğer/kalan kısmını ifade eder; 'dinlenmek' fiili bu yapıya kesinlikle uymaz."
@@ -1257,8 +1257,8 @@
   "options": [
    "sıra",
    "kürek çekmek",
-   "koşmak",
-   "kavga/gürültü"
+   "yarışmak",
+   "şiddetli kavga"
   ],
   "answer": 1,
   "clue_tr": "'row their boats' (teknelerini kürek çekerek götürmek) ifadesi kürek çekmeyi anlatır; isim olan 'sıra' buraya uyamaz."
@@ -1271,9 +1271,9 @@
   "en": "The old water pipes were made of lead, which posed a serious health hazard to the city.",
   "tr": "Eski su boruları, şehir için ciddi bir sağlık tehlikesi oluşturan kurşundan yapılmıştı.",
   "options": [
-   "kılavuzluk",
+   "kılavuzluk/rehberlik",
    "önderlik etmek",
-   "ipucu",
+   "suç ipucu",
    "kurşun (metal)"
   ],
   "answer": 3,
@@ -1289,8 +1289,8 @@
   "options": [
    "ihale",
    "nazik/gevrek",
-   "ortaklık",
-   "itiraz"
+   "ortak",
+   "öneri"
   ],
   "answer": 0,
   "clue_tr": "'submit a formal tender' ifadesi resmi bir teklif veya ihale sunulmasını anlatır; 'nazik' veya 'gevrek' buraya oturmaz."
@@ -1303,9 +1303,9 @@
   "en": "The two countries have established a close relationship over decades of mutual trade.",
   "tr": "İki ülke, onlarca yıllık karşılıklı ticaret sayesinde yakın bir ilişki kurmuştur.",
   "options": [
-   "gizli",
+   "gizli/sır",
    "yakın",
-   "uzak",
+   "mesafeli",
    "kapatmak"
   ],
   "answer": 1,
@@ -1337,8 +1337,8 @@
   "options": [
    "terk etmek",
    "çöl",
-   "cezalandırmak",
-   "desteklemek"
+   "kınamak",
+   "onamak"
   ],
   "answer": 0,
   "clue_tr": "'voters might desert the party' seçmenlerin desteklerini çekip partiyi terk etmelerini anlatır; coğrafi terim olan 'çöl' buraya uymaz."
@@ -1368,7 +1368,7 @@
   "tr": "Süpermarketler, kaliteyi sağlamak için taze sebze ve meyvelerini genellikle doğrudan yerel çiftliklerden temin eder.",
   "options": [
    "ithal etmek",
-   "pazarlamak",
+   "toptan pazarlamak (satış)",
    "üretmek",
    "sebze-meyve (ürün)"
   ],
@@ -1383,9 +1383,9 @@
   "en": "You must display your parking permit clearly on the windshield while inside the campus.",
   "tr": "Kampüs içindeyken park izin belgenizi ön camda açıkça göstermeniz gerekmektedir.",
   "options": [
-   "araç",
+   "kayıtlı motorlu taşıt",
    "izin vermek",
-   "ücret",
+   "günlük otopark ücreti",
    "ruhsat/izin belgesi"
   ],
   "answer": 3,
@@ -1400,8 +1400,8 @@
   "tr": "Ekonomistler, küresel enflasyon oranlarının gelecek yılın sonuna kadar istikrara kavuşacağını öngörüyor.",
   "options": [
    "öngörmek/tahmin etmek",
-   "tasarlamak",
-   "ispatlamak",
+   "tasarlamak/çizmek",
+   "kanıtla ispatlamak",
    "proje"
   ],
   "answer": 0,
@@ -1415,9 +1415,9 @@
   "en": "Warm temperatures cause the metal rails to expand, whereas cold conditions make them contract.",
   "tr": "Sıcak sıcaklıklar metal rayların genleşmesine neden olurken, soğuk koşullar onların büzülmesine yol açar.",
   "options": [
-   "erimek",
+   "sıcakta erimek",
    "sözleşme",
-   "paslanmak",
+   "nemde paslanmak",
    "kasılmak/büzülmek"
   ],
   "answer": 3,
@@ -1433,8 +1433,8 @@
   "options": [
    "iletmek",
    "davranış",
-   "depolamak",
-   "üretmek"
+   "yayma",
+   "kurma"
   ],
   "answer": 0,
   "clue_tr": "'conduct electricity' elektriği bir noktadan diğerine iletmeyi anlatır; isim olan 'davranış' buraya uymaz."
@@ -1448,8 +1448,8 @@
   "tr": "Savunma avukatı, savcılar tarafından sunulan delillerin geçerliliğine itiraz etmeye karar verdi.",
   "options": [
    "itiraz etmek/karşı çıkmak",
-   "incelemek",
-   "desteklemek",
+   "delilleri ayrıntılı incelemek",
+   "iddianameyi desteklemek",
    "yarışma"
   ],
   "answer": 0,
@@ -1480,8 +1480,8 @@
   "tr": "Şirket, müşterilerin acil ihtiyaçlarını karşılamak için hızlı bir teslimat hizmeti başlattı.",
   "options": [
    "hızlı/ekspres",
-   "ücretsiz",
-   "güvenli",
+   "ücretsiz/bedelsiz",
+   "sigortalı/güvenli",
    "ifade etmek"
   ],
   "answer": 0,
@@ -1496,9 +1496,9 @@
   "tr": "Matematikte, ikiye bölünebilen her tam sayı çift sayı olarak sınıflandırılır.",
   "options": [
    "çift (sayı)",
-   "ondalık",
+   "ondalıklı",
    "bile",
-   "tek (sayı)"
+   "tek sayı"
   ],
   "answer": 0,
   "clue_tr": "'divisible by two ... an even number' ifadesi ikiyle bölünebilen çift sayıları tanımlar; 'bile' buraya uymaz."
@@ -1511,7 +1511,7 @@
   "en": "The judge was widely respected for making just decisions that strictly followed the law.",
   "tr": "Yargıç, yasalara harfiyen uyan adil kararlar verdiği için geniş çapta saygı görüyordu.",
   "options": [
-   "yasa dışı",
+   "yanlı",
    "adil",
    "sadece",
    "hızlı"
@@ -1527,10 +1527,10 @@
   "en": "The morning air was completely still, with not a single leaf moving on the trees.",
   "tr": "Ağaçlarda tek bir yaprak bile kıpırdamadan, sabah havası tamamen durgundu.",
   "options": [
-   "soğuk",
+   "dondurucu soğuk (hava)",
    "durgun/hareketsiz",
    "hâlâ",
-   "rüzgarlı"
+   "fırtınalı/rüzgârlı (hava)"
   ],
   "answer": 1,
   "clue_tr": "'air was completely still, with not a single leaf moving' havasızlığı ve hareketsizliği anlatır; 'hâlâ' buraya uymaz."
@@ -1545,8 +1545,8 @@
   "options": [
    "oldukça",
    "tercihen",
-   "asla",
-   "kesinlikle"
+   "aksine",
+   "şüphesiz/net"
   ],
   "answer": 1,
   "clue_tr": "'would rather study X than Y' yapısı bir seçeneği diğerine yeğlemeyi (tercihen) anlatır; 'oldukça' buraya uymaz."
@@ -1559,10 +1559,10 @@
   "en": "The weather was pretty cold last night, causing some thin ice to form on roads.",
   "tr": "Dün gece hava oldukça soğuktu, bu da yollarda ince bir buz tabakasının oluşmasına neden oldu.",
   "options": [
-   "büyüleyici",
+   "büyüleyici/etkileyici",
    "güzel",
    "oldukça/epeyce",
-   "yetersiz"
+   "yetersiz/eksik (ölçü)"
   ],
   "answer": 2,
   "clue_tr": "'pretty cold' nitelemesi havanın epeyce/oldukça soğuk olduğunu belirtir; estetik bir anlam taşıyan 'güzel' buraya uymaz."
@@ -1575,8 +1575,8 @@
   "en": "The old man was notoriously mean, refusing to spend a single penny on any luxury.",
   "tr": "Yaşlı adam, herhangi bir lüks için tek bir kuruş bile harcamayı reddeden cimriliğiyle bilinirdi.",
   "options": [
-   "yalnız",
-   "cömert",
+   "kaba",
+   "sıcak",
    "kastetmek",
    "cimri"
   ],
@@ -1591,8 +1591,8 @@
   "en": "Biologists discovered a rare kind of orchid that grows only in high mountain forests.",
   "tr": "Biyologlar, sadece yüksek dağ ormanlarında yetişen nadir bir orkide türü keşfettiler.",
   "options": [
-   "renk",
-   "fayda",
+   "desen",
+   "yarar",
    "tür/çeşit",
    "nazik"
   ],
@@ -1608,9 +1608,9 @@
   "tr": "Bütün gün yoğun bir şekilde çalışmıştı, bu yüzden çok erken uyumaya gitti.",
   "options": [
    "sert/zor",
-   "isteksiz",
+   "isteksiz/ağır",
    "çok/yoğun",
-   "kolay"
+   "zahmetsiz/kolay"
   ],
   "answer": 2,
   "clue_tr": "'working hard' eylemi çok/yoğun çalışmayı belirtir; fiziksel 'sert' veya soyut 'zor' anlamları buraya uymaz."
@@ -1626,7 +1626,7 @@
    "hızlı",
    "seyahat etmek",
    "oruç tutmak",
-   "koşmak"
+   "tempolu koşmak"
   ],
   "answer": 2,
   "clue_tr": "'fast from sunrise to sunset' gün doğumu-batımı arası gıda alımını kesmeyi (oruç tutmayı) ifade eder; 'hızlı' buraya oturmaz."
@@ -1639,10 +1639,10 @@
   "en": "Teaching young children requires a teacher to be extremely patient and understanding at all times.",
   "tr": "Küçük çocuklara öğretmek, bir öğretmenin her zaman son derece sabırlı ve anlayışlı olmasını gerektirir.",
   "options": [
-   "öfkeli",
+   "öfkeli/sert",
    "sabırlı",
    "hasta",
-   "tecrübeli"
+   "kıdem"
   ],
   "answer": 1,
   "clue_tr": "'requires a teacher to be patient' bir öğretmenin sergilemesi gereken sabırlı olma erdemini anlatır; 'hasta' buraya uymaz."
@@ -1657,8 +1657,8 @@
   "options": [
    "hak kazanmak",
    "sınırlamak/çekince koymak",
-   "yayınlamak",
-   "desteklemek"
+   "dergide yayımlamak",
+   "kanıtsız desteklemek"
   ],
   "answer": 1,
   "clue_tr": "'qualify her claims because the sample size was small' iddiaların kapsamını daraltmayı/sınırlamayı ifade eder; 'hak kazanmak' buraya uymaz."
@@ -1673,7 +1673,7 @@
   "options": [
    "yedek",
    "onay",
-   "memnuniyet",
+   "coşku",
    "çekince"
   ],
   "answer": 3,
@@ -1719,10 +1719,10 @@
   "en": "Although they disagreed on political matters, the two opponents remained remarkably civil during debate.",
   "tr": "Siyasi konularda anlaşamasalar da, iki rakip tartışma boyunca son derece nazik kaldılar.",
   "options": [
-   "saldırgan",
+   "saldırgan/kavgacı",
    "sivil",
    "medeni/nazik",
-   "sessiz"
+   "sessiz/çekingen"
   ],
   "answer": 2,
   "clue_tr": "'remained remarkably civil' tartışma ortamında saygılı ve nazik/medeni kalmayı anlatır; askeri olmayan 'sivil' anlamı buraya uymaz."
@@ -1751,9 +1751,9 @@
   "en": "After years of studying abroad, the lonely student longed for his family back home.",
   "tr": "Yıllarca yurt dışında okuduktan sonra, yalnız öğrenci evdeki ailesini çok özledi.",
   "options": [
-   "aramak",
+   "haber beklemek",
    "uzun",
-   "unutmak",
+   "akıldan silmek",
    "özlemek/can atmak"
   ],
   "answer": 3,
@@ -1769,8 +1769,8 @@
   "options": [
    "hariç/dışında",
    "kurtarmak",
-   "dahil",
-   "özellikle"
+   "kapsam dahilinde",
+   "öncelikle/özellikle"
   ],
   "answer": 0,
   "clue_tr": "'survived, save for the captain' kaptan dışındaki/hariç herkesin kurtulduğunu ifade eder; eylem olan 'kurtarmak' buraya oturmaz."
@@ -1784,8 +1784,8 @@
   "tr": "Eski ahşap sütunlar artık çatının muazzam ağırlığını taşıyamıyordu.",
   "options": [
    "ayı",
-   "yıkmak",
-   "süslemek",
+   "yere yıkmak",
+   "dış süslemek",
    "taşımak"
   ],
   "answer": 3,
@@ -1800,7 +1800,7 @@
   "tr": "Yoğun turist sezonunda bir oda garantiye almak için erken rezervasyon yaptırmalısınız.",
   "options": [
    "iptal etmek",
-   "satın almak",
+   "mülkünü satın almak (tapu)",
    "kitap",
    "yer/bilet ayırtmak"
   ],
@@ -1817,7 +1817,7 @@
   "options": [
    "sipariş/emir",
    "düzen",
-   "mahkeme",
+   "yargı",
    "kaos"
   ],
   "answer": 1,
@@ -1832,9 +1832,9 @@
   "tr": "Yalnız gezgin, yolculuğu boyunca dost canlısı köpeğin arkadaşlığı için çok minnettardı.",
   "options": [
    "şirket",
-   "yardım",
+   "maddi yardım",
    "arkadaşlık/eşlik",
-   "sadakat"
+   "köpek sadakati"
   ],
   "answer": 2,
   "clue_tr": "'grateful for the dog's company' köpeğin kendisine eşlik etmesini/arkadaşlığını anlatır; ticari bir yapı olan 'şirket' buraya uymaz."
@@ -1864,9 +1864,9 @@
   "tr": "Poker oyununa başlamadan önce oyun kartı destesini dikkatlice kardı.",
   "options": [
    "güverte",
-   "oyuncu",
+   "poker oyuncusu",
    "kart destesi",
-   "zar"
+   "oyun zarları (şans)"
   ],
   "answer": 2,
   "clue_tr": "'deck of playing cards' oyun kağıdı destesini ifade eder; gemi bölümü olan 'güverte' buraya uymaz."
@@ -1881,7 +1881,7 @@
   "options": [
    "demir",
    "satın almak",
-   "katlamak",
+   "gömlek katlama",
    "ütülemek"
   ],
   "answer": 3,
@@ -1896,8 +1896,8 @@
   "tr": "Ormanda, avcıların sonbahar boyunca belirli vahşi av hayvanlarını takip etmelerine yasal olarak izin verilmişti.",
   "options": [
    "av hayvanı",
-   "avcı",
-   "orman",
+   "avcılık",
+   "ormanlık",
    "oyun"
   ],
   "answer": 0,
@@ -1912,8 +1912,8 @@
   "tr": "Şirket, ana ofisini gökdelenin onuncu katına taşıdı.",
   "options": [
    "hikâye",
-   "balkon",
-   "ofis",
+   "teras/balkon",
+   "merkez ofisi",
    "kat (bina)"
   ],
   "answer": 3,
@@ -1928,8 +1928,8 @@
   "tr": "Kitabı satın aldıktan sonra, doğru para üstünü almak için tezgahta sabırla bekledi.",
   "options": [
    "değişim",
-   "üyelik kartı",
-   "fatura",
+   "mağaza üyelik kartı (indirim)",
+   "alışveriş faturası/fişi",
    "bozuk para/para üstü"
   ],
   "answer": 3,
@@ -1943,7 +1943,7 @@
   "en": "The university aims to train undergraduate students in advanced laboratory techniques during this semester.",
   "tr": "Üniversite, bu dönem boyunca lisans öğrencilerini ileri laboratuvar teknikleri konusunda eğitmeyi amaçlamaktadır.",
   "options": [
-   "yüklemek",
+   "vagon yüklemek",
    "seyahat etmek",
    "tren",
    "eğitmek/yetiştirmek"
@@ -1961,7 +1961,7 @@
   "options": [
    "zariflik",
    "sınıf",
-   "yetenek",
+   "müzik yeteneği",
    "ders programı"
   ],
   "answer": 0,
@@ -1976,7 +1976,7 @@
   "tr": "Sıkı sistem kısıtlamaları nedeniyle, seçtiğiniz kullanıcı adı on beş harfi aşmamalıdır.",
   "options": [
    "karakter",
-   "parola",
+   "giriş parolası",
    "harf/simge",
    "kişilik özelliği"
   ],
@@ -1991,9 +1991,9 @@
   "en": "The formal banquet began with a light soup as the first course of the evening.",
   "tr": "Resmi ziyafet, akşamın ilk tabağı olarak hafif bir çorba ile başladı.",
   "options": [
-   "derslik",
+   "üniversite dersliği",
    "kurs",
-   "yol tarifi",
+   "harita yol tarifi",
    "yemekte tabak"
   ],
   "answer": 3,
@@ -2007,7 +2007,7 @@
   "en": "These advanced modern facilities can process hundreds of tons of raw agricultural products daily.",
   "tr": "Bu gelişmiş modern tesisler, her gün yüzlerce ton ham tarım ürününü işleyebilir.",
   "options": [
-   "geliştirmek",
+   "açmak",
    "süreç",
    "paketlemek",
    "işlemek"
@@ -2023,10 +2023,10 @@
   "en": "The technology fund promised a high return on investment within a remarkably short period.",
   "tr": "Teknoloji fonu, dikkat çekici derecede kısa bir süre içinde yatırıma yüksek getiri vadetti.",
   "options": [
-   "yolculuk",
+   "iş yolculuğu (gezi)",
    "dönmek",
    "getiri/kazanç",
-   "iade talebi"
+   "ürün iade talebi"
   ],
   "answer": 2,
   "clue_tr": "'return on investment' (ROI) ifadesi finansal yatırımdan elde edilen getiriyi/kazancı ifade eder; 'dönmek' buraya uymaz."
@@ -2040,8 +2040,8 @@
   "tr": "Emekli profesör, uzun akademik kariyeri üzerine derin düşünmek için çalışma odasında sessizce oturdu.",
   "options": [
    "derin düşünmek",
-   "yazmak",
-   "özlemek",
+   "not yazmak",
+   "eski günleri özlemek",
    "yansıtmak"
   ],
   "answer": 0,
@@ -2055,9 +2055,9 @@
   "en": "The team showed great resolve in continuing their arctic expedition despite the worsening weather.",
   "tr": "Ekip, kötüleşen havaya rağmen kutup seferlerine devam etmekte büyük kararlılık gösterdi.",
   "options": [
-   "planlama",
+   "rota planlaması",
    "kararlılık",
-   "endişe",
+   "iklim endişesi",
    "çözmek"
   ],
   "answer": 1,
@@ -2072,8 +2072,8 @@
   "tr": "Tarihi roman, ünlü generalin askeri başarılarını ayrıntılı ve canlı bir şekilde anlatıyor.",
   "options": [
    "başarı/kahramanlık",
-   "kaynak",
-   "strateji",
+   "doğal yeraltı kaynağı",
+   "savaş stratejisi",
    "sömürmek"
   ],
   "answer": 0,
@@ -2103,9 +2103,9 @@
   "en": "The board of directors refused to entertain the possibility of selling their regional branches.",
   "tr": "Yönetim kurulu, bölge şubelerini satma ihtimalini göz önünde bulundurmayı (düşünmeyi) reddetti.",
   "options": [
-   "onaylamak",
+   "yönetim kurulunda onaylamak (karar)",
    "eğlendirmek",
-   "itiraz etmek",
+   "satış önerisine itiraz etmek (ret)",
    "fikri göz önünde bulundurmak"
   ],
   "answer": 3,
@@ -2119,7 +2119,7 @@
   "en": "The scientific community was quick to embrace the newly proposed theory of quantum gravity.",
   "tr": "Bilim camiası, yeni önerilen kuantum kütleçekimi teorisini benimsemekte gecikmedi.",
   "options": [
-   "reddetmek",
+   "geri çevirme",
    "kucaklamak",
    "sorgulamak",
    "fikri benimsemek"
@@ -2136,8 +2136,8 @@
   "tr": "Diplomatlar, iki komşu devlet arasında dostane ilişkiler geliştirmek için yıllarca çok çalıştılar.",
   "options": [
    "ilişki/yetenek geliştirmek",
-   "bozmak",
-   "sürdürmek",
+   "diplomasiyi bozmak",
+   "mevcut düzeni aynen sürdürmek",
    "ekip biçmek"
   ],
   "answer": 0,
@@ -2153,8 +2153,8 @@
   "options": [
    "duygu/düşünce beslemek",
    "liman",
-   "göstermek",
-   "unutmak"
+   "tepkisini açıkça göstermek",
+   "geçmiş kırgınlığı unutmak"
   ],
   "answer": 0,
   "clue_tr": "'harbor resentment' (kırgınlık beslemek) soyut bir duyguyu içinde yaşatmak/taşımaktır; coğrafi 'liman' ile ilgisi yoktur."
@@ -2167,10 +2167,10 @@
   "en": "He continued to nurse hopes of returning to his homeland despite the prolonged conflict.",
   "tr": "Uzun süren çatışmaya rağmen vatanına geri dönme umutlarını içinde beslemeye devam etti.",
   "options": [
-   "tedavi etmek",
+   "hastanede tedavi etmek (tıp)",
    "hemşire",
    "duyguyu içinde beslemek",
-   "terk etmek"
+   "vatanından ayrılıp terk etmek"
   ],
   "answer": 2,
   "clue_tr": "'nurse hopes' (umut beslemek) bir beklentiyi, acıyı veya fikri zihinde canlı tutmaktır; 'hemşire' mesleğiyle ilgisi yoktur."
@@ -2183,8 +2183,8 @@
   "en": "The innovative curriculum is designed to foster critical thinking skills in young children.",
   "tr": "Yenilikçi müfredat, küçük çocuklarda eleştirel düşünme becerilerini teşvik etmek için tasarlanmıştır.",
   "options": [
-   "sınamak",
-   "engellemek",
+   "sınavla yetkinlik sınamak",
+   "gelişim sürecini engellemek",
    "teşvik etmek/beslemek",
    "koruyucu ebeveynlik"
   ],
@@ -2200,8 +2200,8 @@
   "tr": "Merkez bankası, ulusal para biriminin hızlı değer kaybını durdurmak için acil önlemler aldı.",
   "options": [
    "durdurmak",
-   "belgelemek",
-   "hızlandırmak",
+   "rapor düzenleme",
+   "artmak",
    "tutuklamak"
   ],
   "answer": 0,
@@ -2215,10 +2215,10 @@
   "en": "The newly built hotel rooms command a spectacular view of the ancient mountain valley.",
   "tr": "Yeni inşa edilen otel odaları, antik dağ vadisinin muazzam bir manzarasına hâkimdir.",
   "options": [
-   "ödemek",
+   "oda ücreti ödemek",
    "emretmek",
    "manzaraya hâkim olmak",
-   "yönetmek"
+   "oteli yönetmek"
   ],
   "answer": 2,
   "clue_tr": "'command a view' bir yerin doğrudan manzaraya bakması/hâkim olması anlamına gelir; 'emretmek' buraya oturmaz."
@@ -2232,8 +2232,8 @@
   "tr": "Sanatçı, son tablosunda kırsalın huzurlu özünü yansıtmayı (aktarmayı) başardı.",
   "options": [
    "yakalamak",
-   "çizmek",
-   "satmak",
+   "karakalemle çizmek",
+   "sergide alıcıya satmak (ticari)",
    "özünü yansıtmak/aktarmak"
   ],
   "answer": 3,
@@ -2263,10 +2263,10 @@
   "en": "The customer was quite cross when the waiter brought the wrong order for the second time.",
   "tr": "Garson ikinci kez yanlış siparişi getirdiğinde müşteri oldukça kızgındı (aksileşmişti).",
   "options": [
-   "sabırlı",
+   "sabırlı/sakin",
    "geçmek",
    "kızgın/aksi",
-   "mutlu"
+   "mutlu/keyifli"
   ],
   "answer": 2,
   "clue_tr": "Sıfat olarak 'cross' kızgın, öfkeli veya aksi demektir; karşıdan karşıya 'geçmek' eylemiyle ilgisizdir."
@@ -2296,7 +2296,7 @@
   "tr": "Yüksek tansiyon, ani bir inmeye (felce) yol açabilen, yaygın olarak bilinen bir risk faktörüdür.",
   "options": [
    "vuruş/darbe",
-   "baş ağrısı",
+   "migren",
    "kanama",
    "inme/felç"
   ],
@@ -2311,9 +2311,9 @@
   "en": "Farmers are highly concerned about the dry spell that has affected the region for months.",
   "tr": "Çiftçiler, aylardır bölgeyi etkileyen kurak dönemden (süreçten) dolayı son derece endişeli.",
   "options": [
-   "yağış",
+   "yağış miktarı",
    "hecelemek",
-   "tahmin",
+   "hava tahmini",
    "dönem/süre"
   ],
   "answer": 3,
@@ -2327,10 +2327,10 @@
   "en": "In a democratic election, the votes of all individual citizens should count equally.",
   "tr": "Demokratik bir seçimde, tüm bireysel vatandaşların oyları eşit derecede önem taşımalıdır (geçerli olmalıdır).",
   "options": [
-   "kaydedilmek",
+   "oy sandık listesine kaydedilmek",
    "önem taşımak/geçerli olmak",
    "saymak",
-   "değişmek"
+   "seçim sonrası değişmek (fark)"
   ],
   "answer": 1,
   "clue_tr": "'votes ... should count equally' oyların eşit önem taşımasını anlatır; 1,2,3 diye 'saymak' eylemi değildir."
@@ -2346,7 +2346,7 @@
    "kaybolmak",
    "dağ",
    "artmak",
-   "azalmak"
+   "hafiflemek"
   ],
   "answer": 2,
   "clue_tr": "Eylem olarak 'mount', baskının, borcun veya gerginliğin yavaş yavaş 'artmasını/birikmesini' anlatır; 'dağ' uymamaktadır."
@@ -2359,10 +2359,10 @@
   "en": "Her energy started to flag after she completed the first twenty kilometers of the marathon.",
   "tr": "Maratonun ilk yirmi kilometresini tamamladıktan sonra enerjisi zayıflamaya başladı.",
   "options": [
-   "yükselmek",
+   "doruğa yükselmek (artış)",
    "bayrak",
    "zayıflamak/gevşemek",
-   "dalgalanmak"
+   "rüzgârda dalgalanma (bez)"
   ],
   "answer": 2,
   "clue_tr": "Fiil olarak 'flag', gücün, ilginin veya enerjinin azalması/tükenmesini ifade eder; isim olan 'bayrak' buraya uymaz."
@@ -2375,9 +2375,9 @@
   "en": "While diving near the coral reef, we observed a massive school of colorful tropical fish.",
   "tr": "Mercan resifinin yakınında dalış yaparken, renkli tropikal balıklardan oluşan devasa bir sürü gözlemledik.",
   "options": [
-   "yuva",
+   "yuva/kovuk",
    "balık sürüsü",
-   "akıntı",
+   "dip akıntı",
    "okul"
   ],
   "answer": 1,
@@ -2392,8 +2392,8 @@
   "tr": "Deneyimli liderler, değerlendirmeler sırasında sert eleştirilerini yapıcı tavsiyelerle nasıl yumuşatacaklarını bilirler.",
   "options": [
    "öfke/huy",
-   "açıklamak",
-   "sertleştirmek",
+   "detaylı açıklamak",
+   "eleştiri tonunu sertleştirmek",
    "yumuşatmak/hafifletmek"
   ],
   "answer": 3,
@@ -2407,8 +2407,8 @@
   "en": "Although his idea was highly unrealistic, the team decided to humor him just to maintain peace.",
   "tr": "Fikri son derece gerçek dışı olmasına rağmen, ekip sadece huzuru korumak için onu idare etmeye karar verdi.",
   "options": [
-   "alay etmek",
-   "dinlemek",
+   "alaycı davranmak",
+   "sessizce dinlemek",
    "hoş görmek/idare etmek",
    "mizah"
   ],
@@ -2424,7 +2424,7 @@
   "tr": "Belediye meclisi toplantısı, vatandaşların şikayetlerini açıkça dile getirmeleri için mükemmel bir fırsat sağladı.",
   "options": [
    "görüş dile getirmek",
-   "uçmak",
+   "gökyüzünde uçmak",
    "hava",
    "nefes almak"
   ],
@@ -2439,10 +2439,10 @@
   "en": "The researcher argued that there are strong grounds to believe the experiment was successful.",
   "tr": "Araştırmacı, deneyin başarılı olduğuna inanmak için güçlü gerekçeler olduğunu savundu.",
   "options": [
-   "alan",
+   "geniş alan",
    "zemin",
    "gerekçe/temel",
-   "kanıt"
+   "somut deney kanıtı"
   ],
   "answer": 2,
   "clue_tr": "'grounds to believe' bir şeye inanmak için dayanak, sebep veya gerekçeleri anlatır; fiziki toprak/zemin değildir."
@@ -2457,8 +2457,8 @@
   "options": [
    "büyük başarı",
    "vurmak",
-   "hedef",
-   "indirme"
+   "ticari hedef (amaç)",
+   "uygulama indirme"
   ],
   "answer": 0,
   "clue_tr": "'became an instant hit' popüler olan ve büyük başarı kazanan şeyleri tanımlar; fiziksel darbe vurmak anlamında değildir."
@@ -2472,8 +2472,8 @@
   "tr": "Bu zehirli temizlik kimyasallarını kilitli bir dolapta, çocukların ulaşamayacağı bir yerde saklamalıyız.",
   "options": [
    "erim/menzil",
-   "güvenliği",
-   "elleri",
+   "çocuk güvenliği",
+   "uzanan elleri",
    "ulaşmak"
   ],
   "answer": 0,
@@ -2487,10 +2487,10 @@
   "en": "Excessive workload and lack of sleep often cause severe physical and mental stress.",
   "tr": "Aşırı iş yükü ve uykusuzluk genellikle ciddi fiziksel ve zihinsel gerginliğe (strese) neden olur.",
   "options": [
-   "yorgunluk",
+   "bedensel yorgunluk",
    "vurgu",
    "gerginlik/stres",
-   "çalışma"
+   "yoğun mesai çalışması"
   ],
   "answer": 2,
   "clue_tr": "Cümledeki 'mental stress' zihinsel gerginlik ve yıpranmadır; dilbilgisi veya konuşmadaki 'vurgu' anlamı buraya uymaz."
@@ -2503,9 +2503,9 @@
   "en": "Despite facing heavy pressure, the committee refused to yield to the demands of the lobby.",
   "tr": "Ağır baskıya maruz kalmasına rağmen, komite lobinin taleplerine boyun eğmeyi reddetti.",
   "options": [
-   "katılmak",
+   "lobi toplantısına katılmak",
    "verim/ürün",
-   "karşı çıkmak",
+   "taleplere açıkça karşı çıkmak",
    "teslim olmak/boyun eğmek"
   ],
   "answer": 3,
@@ -2520,9 +2520,9 @@
   "tr": "Askeri istihbarat subayları, bu gece cumhurbaşkanını sınırdaki son gelişmeler hakkında bilgilendirecek.",
   "options": [
    "kısa",
-   "özetlemek",
+   "rapor özetlemek (not)",
    "bilgilendirmek",
-   "göndermek"
+   "sınıra ekip göndermek"
   ],
   "answer": 2,
   "clue_tr": "Eylem olarak 'brief', bir yetkiliye önemli konularda kısa ve öz bilgi aktarmaktır; sıfat olan 'kısa' buraya uymaz."
@@ -2535,9 +2535,9 @@
   "en": "The research institute publishes a monthly digest of all scientific breakthroughs in biotechnology.",
   "tr": "Araştırma enstitüsü, biyoteknolojideki tüm bilimsel gelişmelerin aylık bir özetini (derlemesini) yayımlıyor.",
   "options": [
-   "makale",
+   "bilimsel makale",
    "özet/derleme",
-   "eleştiri",
+   "akademik eleştiri",
    "sindirmek"
   ],
   "answer": 1,
@@ -2553,8 +2553,8 @@
   "options": [
    "dakika",
    "çok küçük/minik",
-   "zararlı",
-   "önemli"
+   "insanlara zararlı",
+   "kritik/önemli (delil)"
   ],
   "answer": 1,
   "clue_tr": "Sıfat olarak 'minute' (may-nyut okunur) çok ufak, gözle zor görülen mikroskobik izleri tanımlar; 'dakika' değildir."
@@ -2585,7 +2585,7 @@
   "options": [
    "bilim dalı/alan",
    "alışkanlık",
-   "ceza",
+   "okul disiplin cezası",
    "disiplin"
   ],
   "answer": 0,
@@ -2599,9 +2599,9 @@
   "en": "Despite his advanced age, the scholar retained his extraordinary cognitive faculties until his death.",
   "tr": "İlerlemiş yaşına rağmen, bilgin ölümüne kadar olağanüstü bilişsel yetilerini korudu.",
   "options": [
-   "bölüm başkanı",
+   "dekanlık",
    "fakülte",
-   "öğrenim",
+   "yüksek öğrenim",
    "yeti/beceri"
   ],
   "answer": 3,
@@ -2617,8 +2617,8 @@
   "options": [
    "egzersiz",
    "hak/yetki kullanmak",
-   "antrenman yapmak",
-   "kaçınmak"
+   "spor antrenmanı yapmak",
+   "oy kullanmaktan kaçınmak"
   ],
   "answer": 1,
   "clue_tr": "'exercise their right' bir hakkı fiilen kullanmak, hayata geçirmek demektir; fiziksel 'egzersiz' buraya oturmaz."
@@ -2633,8 +2633,8 @@
   "options": [
    "pratik",
    "mesleği icra etmek",
-   "alışkanlık",
-   "ihmal etmek"
+   "günlük kişisel alışkanlık",
+   "mesleki görevi ihmal etmek"
   ],
   "answer": 1,
   "clue_tr": "'practice law' avukatlık veya hukuk mesleğini icra etmeyi ifade eder; günlük anlamdaki 'pratik' buraya uymaz."
@@ -2649,8 +2649,8 @@
   "options": [
    "âdet/gelenek",
    "ısmarlama",
-   "gümrük",
-   "ithal mal"
+   "gümrük vergisi",
+   "ithal kumaş/mal"
   ],
   "answer": 1,
   "clue_tr": "'custom suits' kişiye özel dikilmiş ısmarlama elbiseleri ifade eder; 'âdet/gelenek' anlamı bu bağlamda anlamsızdır."
@@ -2665,7 +2665,7 @@
   "options": [
    "iyi",
    "mal/ürün",
-   "yardım",
+   "maddi yardım",
    "hizmet"
   ],
   "answer": 1,
@@ -2679,8 +2679,8 @@
   "en": "The small family business gradually expanded to become a highly profitable commercial concern.",
   "tr": "Küçük aile şirketi kademeli olarak büyüyerek son derece karlı ticari bir işletme haline geldi.",
   "options": [
-   "sorumluluk",
-   "ortaklık",
+   "yasal sorumluluk",
+   "ticari ortaklık",
    "endişe",
    "işletme/firma"
   ],
@@ -2695,10 +2695,10 @@
   "en": "The minister refused to comment on the internal affairs of the neighboring country.",
   "tr": "Bakan, komşu ülkenin iç işleri (meseleleri) hakkında yorum yapmayı reddetti.",
   "options": [
-   "antlaşma",
+   "barış antlaşması",
    "mesele/olay",
    "aşk ilişkisi",
-   "ittifak"
+   "askeri ittifak"
   ],
   "answer": 1,
   "clue_tr": "'internal affairs' bir ülkenin iç işleri veya iç meseleleri demektir; 'aşk ilişkisi' bu bağlamda tamamen geçersizdir."
@@ -2713,8 +2713,8 @@
   "options": [
    "atama/tayin",
    "randevu",
-   "istifa",
-   "toplantı"
+   "görevden istifa",
+   "kurul toplantısı"
   ],
   "answer": 0,
   "clue_tr": "'appointment of the new CEO' üst düzey bir göreve yapılan atamayı/tayini ifade eder; 'randevu' buraya uymaz."
@@ -2743,10 +2743,10 @@
   "en": "The documentary tells a moving story of survival that touched the hearts of millions.",
   "tr": "Belgesel, milyonların kalbine dokunan, hayatta kalma mücadelesinin dokunaklı bir hikayesini anlatıyor.",
   "options": [
-   "taşınma",
+   "başka eve taşınma (nakliye)",
    "hareket eden",
    "dokunaklı/duygulandırıcı",
-   "gelişen"
+   "ekonomik olarak gelişen (ülke)"
   ],
   "answer": 2,
   "clue_tr": "'moving story' insanı duygulandıran dokunaklı hikaye anlamına gelir; 'hareket eden' ifadesi buraya uymamaktadır."
@@ -2777,8 +2777,8 @@
   "options": [
    "zorlu/yıpratıcı",
    "deneyen",
-   "yargılama",
-   "başarılı"
+   "mahkeme yargılaması",
+   "kazançlı/başarılı"
   ],
   "answer": 0,
   "clue_tr": "'trying period' insanı zorlayan, yıpratıcı süreçleri niteler; 'deneyen' sıfatı bu bağlamda anlamsız kalır."
@@ -2791,9 +2791,9 @@
   "en": "Completing a doctoral dissertation is a demanding task that requires years of dedication.",
   "tr": "Doktora tezini tamamlamak, yıllarca bağlılık gerektiren çok şey isteyen (zorlu) bir görevdir.",
   "options": [
-   "kolay",
+   "çabasız/zahmetsiz (kolay)",
    "talep eden",
-   "istekli",
+   "gönüllü/istekli (katılım)",
    "çok şey isteyen/zorlu"
   ],
   "answer": 3,
@@ -2809,8 +2809,8 @@
   "options": [
    "olan",
    "yakışan/uygun",
-   "değişen",
-   "kibirli"
+   "biçim değiştiren",
+   "küstahça"
   ],
   "answer": 1,
   "clue_tr": "'becoming of a leader' bir lidere yakışan veya uygun düşen anlamına gelir; 'olan' (olmak fiili) buraya oturmaz."
@@ -2826,7 +2826,7 @@
    "isteyen",
    "eksik/kusurlu",
    "başarılı",
-   "gerekli"
+   "ihtiyaçlı"
   ],
   "answer": 1,
   "clue_tr": "'found ... to be wanting' bir şeyin yetersiz veya eksik olduğunu belirtir; 'isteyen' anlamı bu bağlama uymaz."
@@ -2841,8 +2841,8 @@
   "options": [
    "dahil olan",
    "karmaşık",
-   "gizli",
-   "basit"
+   "gizli tutulan",
+   "yalın/basit"
   ],
   "answer": 1,
   "clue_tr": "'became so involved' durumun son derece girift ve karmaşık hale geldiğini anlatır; 'dahil olan' anlamı buraya oturmaz."
@@ -2858,7 +2858,7 @@
    "ortalama",
    "iğrenç",
    "brüt/toplam",
-   "net"
+   "kesintisiz net"
   ],
   "answer": 2,
   "clue_tr": "'gross domestic product' ekonomi terimi olarak gayri safi (brüt/toplam) hasılayı belirtir; 'iğrenç' anlamı tamamen geçersizdir."
@@ -2871,8 +2871,8 @@
   "en": "The retail company reported a significant increase in its net profit for the year.",
   "tr": "Perakende şirketi, yıl için net kârında önemli bir artış bildirdi.",
   "options": [
-   "brüt",
-   "tahmini",
+   "kesintisiz brüt tutar",
+   "yaklaşık tahmini rakam",
    "net (miktar/kazanç)",
    "ağ/file"
   ],
@@ -2887,8 +2887,8 @@
   "en": "Please ensure you pay the remaining balance of your hotel reservation before arrival.",
   "tr": "Lütfen otele varmadan önce otel rezervasyonunuzun kalan bakiyesini ödediğinizden emin olun.",
   "options": [
-   "tartı",
-   "borç",
+   "ağırlık tartısı",
+   "banka kredi borcu",
    "bakiye/kalan",
    "denge"
   ],
@@ -2904,7 +2904,7 @@
   "tr": "Hayatta kalan kişi, fırtına sırasında meydana gelen olayların ayrıntılı bir anlatısını (açıklamasını) sundu.",
   "options": [
    "hesap",
-   "itiraz",
+   "yazılı itiraz",
    "banka kartı",
    "açıklama/anlatı"
   ],
@@ -2920,7 +2920,7 @@
   "tr": "Parlamentonun önümüzdeki salı sabahı yeni çevre yasa tasarısını tartışması planlanıyor.",
   "options": [
    "yasa tasarısı",
-   "kağıt para",
+   "kâğıt para",
    "kuş gagası",
    "fatura"
   ],
@@ -2936,8 +2936,8 @@
   "tr": "Kapının altındaki boşluktan soğuk bir hava akımı (cereyan) geldiği için ürperdi.",
   "options": [
    "taslak",
-   "serinlik",
-   "askere alma",
+   "akşam serinliği",
+   "askere çağırma",
    "hava akımı"
   ],
   "answer": 3,
@@ -2951,10 +2951,10 @@
   "en": "You must read and accept the terms of the contract before signing it.",
   "tr": "İmzalamadan önce sözleşmenin şartlarını (koşullarını) okumalı ve kabul etmelisiniz.",
   "options": [
-   "sözcük",
+   "yazılı sözcük",
    "dönem/terim",
    "koşul/şart",
-   "başlangıç"
+   "süre başlangıcı"
   ],
   "answer": 2,
   "clue_tr": "'terms of the contract' sözleşmedeki yasal koşullar veya şartlar anlamına gelir; 'dönem' ya da 'terim' buraya uymaz."
@@ -2968,8 +2968,8 @@
   "tr": "Astım, düzenli inhaler kullanımı gerektiren kronik bir solunum yolu rahatsızlığıdır (hastalığıdır).",
   "options": [
    "rahatsızlık/hastalık",
-   "tedavi",
-   "sağlık",
+   "uzun süreli tıbbi tedavi",
+   "genel beden sağlığı (tıp)",
    "durum/koşul"
   ],
   "answer": 0,
@@ -2985,8 +2985,8 @@
   "options": [
    "davranmak",
    "ikram/hoş sürpriz",
-   "ceza",
-   "tedavi"
+   "okul disiplin cezası",
+   "düzenli tıbbi tedavi"
   ],
   "answer": 1,
   "clue_tr": "'as a special treat' kalıbı birine yapılan hoş bir jesti, ikramı veya sürprizi anlatır; 'davranmak' fiili buraya oturmaz."
@@ -3000,9 +3000,9 @@
   "tr": "Etik kurulu, insanlar üzerindeki tartışmalı araştırmayı onaylamadı (izin vermedi).",
   "options": [
    "yaptırım",
-   "cezalandırmak",
+   "disiplinle cezalandırmak",
    "onaylamak/izin vermek",
-   "yasaklamak"
+   "yasal olarak yasaklamak"
   ],
   "answer": 2,
   "clue_tr": "Fiil olarak 'sanction' bir şeyi resmi olarak onaylamak/izin vermek demektir; cezalandırıcı 'yaptırım' ismi buraya uymaz."
@@ -3031,10 +3031,10 @@
   "en": "In his memoirs, the former president relates several amusing anecdotes from his early career.",
   "tr": "Eski başkan, anılarında kariyerinin başlarından birkaç eğlenceli anıyı anlatıyor.",
   "options": [
-   "gizlemek",
+   "örtmek",
    "anlatmak",
    "ilişkilendirmek",
-   "karşılaştırmak"
+   "kıyas"
   ],
   "answer": 1,
   "clue_tr": "'relate several anecdotes' bir hikayeyi veya anıyı aktarmak/anlatmak anlamına gelir; 'ilişkilendirmek' buraya oturmaz."
@@ -3047,10 +3047,10 @@
   "en": "It is often difficult for young children to apprehend abstract mathematical concepts.",
   "tr": "Küçük çocukların soyut matematiksel kavramları kavraması (anlaması) genellikle zordur.",
   "options": [
-   "şüphelenmek",
+   "kuşkuyla şüphelenmek",
    "kavramak/anlamak",
    "yakalamak",
-   "korkmak"
+   "çekinip korkmak (kaygı)"
   ],
   "answer": 1,
   "clue_tr": "'apprehend abstract concepts' zihinsel olarak kavramak anlamına gelir; polisin suçluyu 'yakalaması' buraya uymaz."
@@ -3065,8 +3065,8 @@
   "options": [
    "tehlikeye atmak/zayıflatmak",
    "uzlaşma",
-   "güçlendirmek",
-   "anlaşmak"
+   "güvenliği güçlendirmek",
+   "karşılıklı anlaşmak"
   ],
   "answer": 0,
   "clue_tr": "Fiil olarak 'compromise' bir şeyin güvenliğini veya gücünü riske atmayı, zayıflatmayı ifade eder; isim olan 'uzlaşma' buraya uymaz."
@@ -3079,9 +3079,9 @@
   "en": "She is a sophisticated traveler who prefers local cultural experiences over crowded tourist attractions.",
   "tr": "O, kalabalık turistik yerler yerine yerel kültürel deneyimleri tercih eden, görgülü ve görmüş geçirmiş bir gezgindir.",
   "options": [
-   "modern",
+   "çağdaş/modern (yaşam tarzı)",
    "bilgili/görmüş geçirmiş",
-   "tecrübesiz",
+   "acemi/tecrübesiz (seyahat)",
    "karmaşık/ileri"
   ],
   "answer": 1,
@@ -3096,9 +3096,9 @@
   "tr": "Sıcaklıktaki düşüş, herkesin palto giymesine neden olacak kadar fark edilir (hissedilir) derecedeydi.",
   "options": [
    "mantıklı",
-   "görünmez",
+   "çıplak gözle görünmez (gizli)",
    "fark edilir/hissedilir",
-   "mantıksız"
+   "tutarsız/mantıksız"
   ],
   "answer": 2,
   "clue_tr": "Sıcaklık veya fiziksel değişimler için 'sensible', duyularla algılanabilen, belirgin, hissedilir demektir; 'akıllıca/mantıklı' anlamı buraya uymaz."
@@ -3129,8 +3129,8 @@
   "options": [
    "plastik",
    "şekillendirilebilir/esnek",
-   "sert",
-   "yapay"
+   "kırılgan ve sert",
+   "laboratuvar yapımı/yapay (doku)"
   ],
   "answer": 1,
   "clue_tr": "Nörolojide beynin esnekliğini ve değişebilirliğini ifade etmek için 'plastic' (şekillendirilebilir/plastisiteye sahip) kullanılır; petrol türevi olan 'plastik' buraya uymaz."
@@ -3143,7 +3143,7 @@
   "en": "In the past, Latin was split into classical literature and the vulgar speech of the common people.",
   "tr": "Geçmişte Latince, klasik edebiyat ve sıradan halkın konuştuğu halk dili (halka ait konuşma) olarak ikiye ayrılmıştı.",
   "options": [
-   "soylu",
+   "soylu/seçkin",
    "sıradan/halka ait",
    "kaba",
    "yabancı dilde"
@@ -3162,7 +3162,7 @@
    "depolamak",
    "mağaza",
    "satın almak",
-   "tüketmek"
+   "yiyip tüketmek"
   ],
   "answer": 0,
   "clue_tr": "Fiil olarak 'store' yiyecek vb. maddeleri biriktirip depolamak demektir; alışveriş yapılan 'mağaza' buraya uymaz."
@@ -3176,9 +3176,9 @@
   "tr": "Tasarruflarının önemli bir kısmını teknoloji hisse senetlerine yatırmaya karar verdi.",
   "options": [
    "hisse senedi",
-   "çorba suyu",
+   "sıcak çorba suyu",
    "stok",
-   "mağaza"
+   "alışveriş mağazası"
   ],
   "answer": 0,
   "clue_tr": "Borsada yatırım yapılan 'stock' finansal hisse senedini temsil eder; depolardaki 'stok' mal anlamı buraya oturmaz."
@@ -3191,9 +3191,9 @@
   "en": "The value of each share in the oil company dropped after the oil spill.",
   "tr": "Petrol sızıntısının ardından petrol şirketindeki her bir hissenin (payın) değeri düştü.",
   "options": [
-   "kar getiren",
+   "kâr getiren",
    "hisse/pay",
-   "bölüşmek",
+   "eşit bölüşmek",
    "paylaşmak"
   ],
   "answer": 1,
@@ -3207,9 +3207,9 @@
   "en": "Investors decided to purchase government bonds to protect their capital during the high inflation.",
   "tr": "Yatırımcılar, yüksek enflasyon döneminde sermayelerini korumak için devlet tahvilleri satın almaya karar verdiler.",
   "options": [
-   "faiz oranı",
+   "yıllık faiz oranı",
    "tahvil/senet",
-   "hisse senedi",
+   "borsa payı",
    "bağ"
   ],
   "answer": 1,
@@ -3223,8 +3223,8 @@
   "en": "The bank required a valuable property as security before approving the large business loan.",
   "tr": "Banka, büyük ticari krediyi onaylamadan önce teminat olarak değerli bir mülk talep etti.",
   "options": [
-   "faiz ödemesi",
-   "sigorta poliçesi",
+   "aylık kredi faiz ödemesi",
+   "yıllık sigorta poliçesi",
    "güvenlik",
    "teminat/menkul kıymet"
   ],
@@ -3242,7 +3242,7 @@
    "kredi notu",
    "müdür",
    "anapara",
-   "komisyon"
+   "komisyonu"
   ],
   "answer": 2,
   "clue_tr": "'portion of the principal' kredi veya borç ödemelerindeki anaparayı belirtir; okul yöneticisi olan 'müdür' buraya uymaz."
@@ -3257,7 +3257,7 @@
   "options": [
    "sergi salonu",
    "orta",
-   "seviye",
+   "sanat seviyesi",
    "araç/ortam"
   ],
   "answer": 3,
@@ -3271,9 +3271,9 @@
   "en": "The documentary serves as an excellent vehicle for raising global awareness about climate change.",
   "tr": "Belgesel, iklim değişikliği hakkında küresel farkındalığı artırmak için mükemmel bir aracı vazifesi görüyor.",
   "options": [
-   "ulaşım ağı",
+   "kentsel ulaşım ağı",
    "aracı/vasıta (a vehicle for)",
-   "trafik cezası",
+   "trafik para cezası",
    "araç (taşıt)"
   ],
   "answer": 1,
@@ -3288,9 +3288,9 @@
   "tr": "Antlaşma, iki ülke arasındaki barışçıl ilişkileri yeniden tesis etmek için hayati bir araçtı.",
   "options": [
    "enstrüman",
-   "müzik grubu",
+   "oda müzik grubu",
    "araç/vasıta; belge/senet",
-   "denetim raporu"
+   "yıllık mali denetim raporu"
   ],
   "answer": 2,
   "clue_tr": "'treaty was a vital instrument' ifadesi siyasi veya yasal bir aracı/belgeyi anlatır; müzik aleti olan 'enstrüman' buraya uymaz."
@@ -3305,8 +3305,8 @@
   "options": [
    "ajan",
    "etken/etmen",
-   "tarım ilacı",
-   "gübre"
+   "zirai tarım ilacı",
+   "toz gübre"
   ],
   "answer": 1,
   "clue_tr": "'Chemical agents' ifadesi kimyasal etkenler veya maddeler demektir; casus anlamındaki 'ajan' buraya uymaz."
@@ -3319,9 +3319,9 @@
   "en": "The local health authority issued a warning about the safety of the drinking water.",
   "tr": "Yerel sağlık makamı, içme suyunun güvenliği konusunda bir uyarı yayınladı.",
   "options": [
-   "hastalık teşhisi",
+   "klinik hastalık teşhisi",
    "uzman/yetkili; makam",
-   "sağlık personeli",
+   "nöbetçi sağlık personeli",
    "otorite"
   ],
   "answer": 1,
@@ -3337,8 +3337,8 @@
   "options": [
    "referans",
    "anıştırma/gönderme",
-   "özgeçmiş",
-   "tavsiye mektubu"
+   "akademik iş özgeçmişi",
+   "imzalı tavsiye mektubu"
   ],
   "answer": 1,
   "clue_tr": "'made a brief reference to' ifadesi bir konuyu anmayı, ona gönderme yapmayı ifade eder; iş başvurusundaki 'referans' buraya uymaz."
@@ -3351,9 +3351,9 @@
   "en": "Honesty is a rare quality that defines a truly trustworthy business leader in today's market.",
   "tr": "Dürüstlük, günümüz piyasasında gerçekten güvenilir bir iş liderini tanımlayan nadir bir özelliktir.",
   "options": [
-   "saygınlık",
+   "toplumsal saygınlık",
    "özellik/nitelik",
-   "yüksek standart",
+   "yüksek üretim standardı",
    "kalite"
   ],
   "answer": 1,
@@ -3383,9 +3383,9 @@
   "en": "With his strong physical constitution, the young athlete quickly recovered from the severe injury.",
   "tr": "Güçlü fiziksel bünyesi sayesinde, genç atlet ciddi sakatlıktan hızla kurtuldu.",
   "options": [
-   "kondisyon antrenmanı",
+   "kondisyon idmanı",
    "anayasa",
-   "sağlık sigortası",
+   "özel sağlık sigortası (poliçe)",
    "bünye/yapı (fiziksel)"
   ],
   "answer": 3,
@@ -3401,7 +3401,7 @@
   "options": [
    "koalisyon hükümeti",
    "ten rengi",
-   "seçim sonucu",
+   "kesin seçim sonucu",
    "nitelik/görünüm/boyut"
   ],
   "answer": 3,
@@ -3434,7 +3434,7 @@
    "itiraz etmek",
    "sürdürmek",
    "iddia etmek/savunmak",
-   "kanıtlamak"
+   "delille kanıtlamak"
   ],
   "answer": 2,
   "clue_tr": "'maintain that his client was innocent' bir iddiayı savunmayı, ileri sürmeyi belirtir; bir süreci 'sürdürmek' buraya uymaz."
@@ -3448,8 +3448,8 @@
   "tr": "Ezici bir askeri güçle karşı karşıya kalan küçük isyancı grup, hükümete boyun eğmek zorunda kaldı.",
   "options": [
    "boyun eğmek",
-   "ateşkes ilan etmek",
-   "kaçmak",
+   "ateşkes",
+   "kaçınmak",
    "teslim etmek/sunmak"
   ],
   "answer": 0,
@@ -3463,10 +3463,10 @@
   "en": "The author received a generous advance from the publisher before writing her second novel.",
   "tr": "Yazar, ikinci romanını yazmadan önce yayıncıdan cömert bir avans aldı.",
   "options": [
-   "ödül",
+   "edebiyat ödülü (kupa)",
    "ilerlemek",
    "ön ödeme/avans",
-   "telif hakkı"
+   "yıllık telif hakkı"
   ],
   "answer": 2,
   "clue_tr": "'received a generous advance' iş öncesi alınan ön ödemeyi/avansı ifade eder; fiziksel veya bilimsel 'ilerlemek' buraya uymaz."
@@ -3480,8 +3480,8 @@
   "tr": "Tedavinin ardından hastanın durumundaki belirgin iyileşmeyi kolayca fark edebildik.",
   "options": [
    "fark etmek",
-   "yorumlamak",
-   "belgelemek",
+   "metin yorumlamak",
+   "resmi belgelemek",
    "söylemek"
   ],
   "answer": 0,
@@ -3495,10 +3495,10 @@
   "en": "I would venture to suggest that our current economic strategy requires urgent revisions.",
   "tr": "Mevcut ekonomik stratejimizin acil revizyonlar gerektirdiğini önermeye cesaret edebilirim.",
   "options": [
-   "iddia etmek",
+   "kesin kanıtla iddia etmek",
    "söylemeye cesaret etmek; göze almak",
    "girişim",
-   "tavsiyede bulunmak"
+   "yönetim kuruluna tavsiyede bulunmak (öneri)"
   ],
   "answer": 1,
   "clue_tr": "'venture to suggest' bir fikri veya öneriyi çekinerek de olsa cesaret edip söylemeyi anlatır; ticari 'girişim' buraya uymaz."
@@ -3511,9 +3511,9 @@
   "en": "From our conversations, I gather that they are planning to expand their operations overseas.",
   "tr": "Görüşmelerimizden, faaliyetlerini denizaşırı ülkelerde genişletmeyi planladıklarını anlıyorum.",
   "options": [
-   "iddia etmek",
+   "toplantıda açıkça iddia etmek (sav)",
    "anlamak/çıkarım yapmak (I gather)",
-   "duymak",
+   "başkasından kulaktan duymak (söylenti)",
    "toplamak"
   ],
   "answer": 1,
@@ -3529,8 +3529,8 @@
   "options": [
    "yorumlamak; gösterge değeri",
    "okumak",
-   "ölçmek",
-   "kaydetmek"
+   "sıcaklık derecesi ölçmek",
+   "verileri düzenli deftere kaydetmek"
   ],
   "answer": 0,
   "clue_tr": "'thermometer reads forty degrees' ifadesi ölçüm aletinin bir değeri göstermesini anlatır; metin 'okumak' buraya uymaz."
@@ -3544,8 +3544,8 @@
   "tr": "Ders o kadar karmaşıktı ki öğrencilerin çoğu profesörün mantığını anlayamadı.",
   "options": [
    "anlamak (I follow)",
-   "not almak",
-   "itiraz etmek",
+   "derste not almak",
+   "sözlü olarak itiraz etmek",
    "takip etmek"
   ],
   "answer": 0,
@@ -3560,9 +3560,9 @@
   "tr": "Müdür, yarın sabah ilk iş olarak müşterinin şikayetiyle bizzat ilgileneceğine söz verdi.",
   "options": [
    "görmek",
-   "ertelemek",
+   "şikâyet incelemesini ileri tarihe ertelemek",
    "anlamak (I see); icabına bakmak (see to)",
-   "cevaplamak"
+   "yazılı dilekçeyi kısaca cevaplamak (yanıt)"
   ],
   "answer": 2,
   "clue_tr": "'see to the customer's complaint' bir işin veya sorunun icabına bakmak/ilgilenmek anlamına gelir; gözle 'görmek' buraya uymaz."
@@ -3575,9 +3575,9 @@
   "en": "To put it clearly, our company cannot afford any further delays in this project.",
   "tr": "Açıkça ifade etmek gerekirse, şirketimiz bu projede daha fazla gecikmeyi kaldıramaz.",
   "options": [
-   "özetlemek",
+   "uzun raporu kısaca özetlemek (özet)",
    "ifade etmek (to put it simply)",
-   "düzenlemek",
+   "çalışma takvimini yeniden düzenlemek",
    "koymak"
   ],
   "answer": 1,
@@ -3591,10 +3591,10 @@
   "en": "Most international newspapers chose to carry the shocking story on their front pages yesterday.",
   "tr": "Uluslararası gazetelerin çoğu dün bu şok edici haberi ön sayfalarında yayımlamayı tercih etti.",
   "options": [
-   "eleştirmek",
+   "basın bülteninde sertçe eleştirmek (yorum)",
    "haber yayımlamak; kabul edilmek (motion)",
    "taşımak",
-   "tartışmak"
+   "televizyon açık oturumunda tartışmak (medya)"
   ],
   "answer": 1,
   "clue_tr": "'newspapers chose to carry the story' gazetenin habere yer vermesini/yayımlamasını anlatır; fiziksel olarak bir yük 'taşımak' buraya uymaz."
@@ -3607,9 +3607,9 @@
   "en": "The member of parliament decided to move that the voting session be postponed.",
   "tr": "Milletvekili, oylama oturumunun ertelenmesi yönünde önerge vermeye karar verdi.",
   "options": [
-   "karar almak",
+   "oy birliğiyle karar almak",
    "önerge vermek; duygulandırmak",
-   "tartışmak",
+   "meclis kürsüsünde tartışmak",
    "hareket etmek"
   ],
   "answer": 1,
@@ -3623,10 +3623,10 @@
   "en": "The prime minister met with his cabinet to discuss the new national security policy.",
   "tr": "Başbakan, yeni ulusal güvenlik politikasını görüşmek üzere kabinesiyle bir araya geldi.",
   "options": [
-   "danışman kadrosu",
+   "özel danışman kadrosu (ekip)",
    "kabine/bakanlar kurulu",
    "dolap",
-   "güvenlik komitesi"
+   "ulusal güvenlik komitesi"
   ],
   "answer": 1,
   "clue_tr": "'prime minister met with his cabinet' hükümeti yöneten bakanlar kurulunu (kabine) ifade eder; mobilya olan 'dolap' buraya uymaz."
@@ -3640,7 +3640,7 @@
   "tr": "Parlamentonun üst meclisi, uzun bir tartışmanın ardından vergi reformunu onayladı.",
   "options": [
    "oda",
-   "bakanlık",
+   "ilgili devlet bakanlığı",
    "komisyon odası",
    "meclis; hazne (silah)"
   ],
@@ -3656,8 +3656,8 @@
   "tr": "Bu müze, eski Yunan heykellerinden oluşan geniş bir koleksiyonu barındırmak için özel olarak inşa edilmiştir.",
   "options": [
    "meclis (the House); barındırmak",
-   "sergilemek",
-   "korumak",
+   "müze salonunda sürekli sergilemek",
+   "antik eserleri zararlardan korumak",
    "ev"
   ],
   "answer": 0,
@@ -3671,8 +3671,8 @@
   "en": "The capital city has historically been the primary seat of political power in the country.",
   "tr": "Başkent, tarihsel olarak ülkedeki siyasi gücün temel merkezi olmuştur.",
   "options": [
-   "seçim bölgesi",
-   "idare binası",
+   "yerel milletvekili seçim bölgesi",
+   "merkezi devlet idare binası",
    "parlamento üyeliği; merkez (seat of)",
    "koltuk"
   ],
@@ -3687,9 +3687,9 @@
   "en": "During his years in office, the president implemented several key economic reforms.",
   "tr": "Görevde olduğu yıllar boyunca, başkan birkaç önemli ekonomik reform uyguladı.",
   "options": [
-   "siyasi parti",
+   "meclisteki siyasi parti (grup)",
    "makam/görev (in office)",
-   "hükümet binası",
+   "merkezi hükümet binası (yapı)",
    "ofis"
   ],
   "answer": 1,
@@ -3703,9 +3703,9 @@
   "en": "The experienced diplomat was appointed to a high-ranking post in the United Nations.",
   "tr": "Deneyimli diplomat, Birleşmiş Milletler'de üst düzey bir göreve atandı.",
   "options": [
-   "temsilcilik",
+   "yurt dışı ticaret temsilciliği",
    "görev/mevki; ilan/paylaşım",
-   "büyükelçilik",
+   "diplomatik büyükelçilik binası",
    "direk/posta"
   ],
   "answer": 1,
@@ -3719,7 +3719,7 @@
   "en": "The government has made its position on the international trade agreement very clear.",
   "tr": "Hükümet, uluslararası ticaret anlaşmasına ilişkin tutumunu çok net bir şekilde ortaya koydu.",
   "options": [
-   "müzakere stratejisi",
+   "strateji",
    "görüş/tutum",
    "pozisyon",
    "yerleşim planı"
@@ -3737,7 +3737,7 @@
   "options": [
    "meslek/alan; replik; soy",
    "şirket politikası",
-   "kariyer basamağı",
+   "yönetimde kariyer basamağı",
    "çizgi"
   ],
   "answer": 0,
@@ -3751,9 +3751,9 @@
   "en": "The spokesperson had to field several difficult questions about the company's financial losses.",
   "tr": "Sözcü, şirketin mali kayıpları hakkındaki birkaç zor soruyu karşılamak zorunda kaldı.",
   "options": [
-   "cevaplamaktan kaçınmak",
+   "basın sorularını cevaplamaktan kaçınmak",
    "uzmanlık sahası; soruyu karşılamak",
-   "tartışmak",
+   "açık oturumda tartışmak",
    "tarla/alan"
   ],
   "answer": 1,
@@ -3767,9 +3767,9 @@
   "en": "Divide the circular chart into sectors to represent the budget allocation of each department.",
   "tr": "Her departmanın bütçe dağılımını temsil etmek için dairesel grafiği dilimlere ayırın.",
   "options": [
-   "grafik türü",
+   "pasta grafik türü",
    "sektör",
-   "oran/yüzde",
+   "yüzde oranı (pay)",
    "dilim/kesim"
   ],
   "answer": 3,
@@ -3784,8 +3784,8 @@
   "tr": "Öğleden sonramızı şehrin tarihi Latin mahallesini yürüyerek keşfederek geçirdik.",
   "options": [
    "mahalle/semt; merhamet (no quarter)",
-   "turistik bölge",
-   "imar alanı",
+   "kalabalık turistik gezi bölgesi (kent)",
+   "belediyenin kentsel imar alanı (plan)",
    "çeyrek"
   ],
   "answer": 0,
@@ -3799,7 +3799,7 @@
   "en": "The liberal wing of the party strongly supported the new social welfare bill.",
   "tr": "Partinin liberal kanadı yeni sosyal refah yasa tasarısını güçlü bir şekilde destekledi.",
   "options": [
-   "ittifak",
+   "siyasi seçim ittifakı",
    "parti kanadı; kulis",
    "seçmen grubu",
    "kanat"
@@ -3815,10 +3815,10 @@
   "en": "The candidate's platform focuses heavily on reducing unemployment and improving public education.",
   "tr": "Adayın seçim programı ağırlıklı olarak işsizliği azaltmaya ve halk eğitimini iyileştirmeye odaklanıyor.",
   "options": [
-   "konuşma kürsüsü",
+   "açık hava konuşma kürsüsü",
    "parti programı; peron",
    "platform",
-   "kampanya bütçesi"
+   "seçim kampanyası bütçesi"
   ],
   "answer": 1,
   "clue_tr": "'candidate's platform' adayın/partinin siyasi vaatlerini, programını ifade eder; dijital/fiziksel zemin olan 'platform' buraya uymaz."
@@ -3834,7 +3834,7 @@
    "hareket",
    "felsefi tartışma",
    "akım; müzikte bölüm",
-   "tarihsel dönem"
+   "edebi tarihsel dönem (çağ)"
   ],
   "answer": 2,
   "clue_tr": "'romantic movement in literature' edebiyattaki sanatsal bir akımı/ekolü belirtir; fiziksel 'hareket' buraya uymaz."
@@ -3849,8 +3849,8 @@
   "options": [
    "iklim",
    "ortam/hava",
-   "bölge",
-   "meteoroloji"
+   "coğrafi bölge",
+   "meteoroloji dalı"
   ],
   "answer": 1,
   "clue_tr": "'climate of fear' korku ortamı anlamına gelir; buradaki bağlamda coğrafi bir 'iklim' kastedilmemiştir."
@@ -3865,8 +3865,8 @@
   "options": [
    "atmosfer",
    "ortam/hava",
-   "yer çekimi",
-   "gökyüzü"
+   "yer çekimi gücü",
+   "açık gökyüzü"
   ],
   "answer": 1,
   "clue_tr": "Kütüphanenin sunduğu sakinlik bir 'ortam' veya hava belirtir; gaz tabakası olan 'atmosfer' buraya uymaz."
@@ -3879,10 +3879,10 @@
   "en": "The novelist continued writing in the same humorous vein throughout his subsequent books.",
   "tr": "Romancı, sonraki kitapları boyunca aynı mizahi üslupta yazmaya devam etti.",
   "options": [
-   "bölüm",
+   "bölümler",
    "tarz/üslup",
    "damar",
-   "kan akışı"
+   "damar kan akışı"
   ],
   "answer": 1,
   "clue_tr": "'in the same vein' benzer bir üslup veya tarzı ifade eder; biyolojik 'damar' bu bağlamda anlamsızdır."
@@ -3896,7 +3896,7 @@
   "tr": "Araştırmacılar yakın zamanda grip virüsünün oldukça bulaşıcı bir türünü keşfettiler.",
   "options": [
    "tedavi",
-   "bağışıklık",
+   "direnç",
    "tür/cins",
    "gerginlik"
   ],
@@ -3929,7 +3929,7 @@
   "options": [
    "kablo",
    "pil",
-   "ışık",
+   "lamba",
    "hücre"
   ],
   "answer": 1,
@@ -3943,10 +3943,10 @@
   "en": "The chef added a liberal amount of olive oil to the Mediterranean salad.",
   "tr": "Şef, Akdeniz salatasına bol miktarda zeytinyağı ekledi.",
   "options": [
-   "taze",
+   "taze/doğal (yağ)",
    "özgürlükçü",
    "bol/cömert",
-   "hoşgörülü"
+   "hoşgörülü/ılımlı"
   ],
   "answer": 2,
   "clue_tr": "'a liberal amount' bol veya bolca miktar anlamına gelir; siyasi 'özgürlükçü' anlamı salata malzemesi için kullanılamaz."
@@ -3961,7 +3961,7 @@
   "options": [
    "olumlu",
    "yapıcı",
-   "belirsiz",
+   "belirsiz/muğlak",
    "kesin/emin"
   ],
   "answer": 3,
@@ -3975,9 +3975,9 @@
   "en": "Securing adequate funding is critical for the long-term success of this scientific project.",
   "tr": "Yeterli finansman sağlamak, bu bilimsel projenin uzun vadeli başarısı için hayati önemdedir.",
   "options": [
-   "kusur bulan",
+   "sürekli kusur bulan (sert)",
    "eleştirel",
-   "tarafsız",
+   "yansız/tarafsız",
    "kritik/hayati önemde"
   ],
   "answer": 3,
@@ -3992,8 +3992,8 @@
   "tr": "Köpekler, küçük parçacıkları tespit etmelerini sağlayan keskin bir koku alma duyusuna sahiptir.",
   "options": [
    "keskin/zeki",
-   "kronik",
-   "zayıf",
+   "süregelen",
+   "körelmiş",
    "akut"
   ],
   "answer": 0,
@@ -4007,8 +4007,8 @@
   "en": "The developing country suffers from a chronic shortage of clean drinking water in rural areas.",
   "tr": "Gelişmekte olan ülke, kırsal bölgelerde müzmin bir temiz içme suyu sıkıntısı çekmektedir.",
   "options": [
-   "hafif",
-   "geçici",
+   "etkisi hafif/önemsiz",
+   "kısa geçici",
    "müzmin/süregelen",
    "kronik (hastalık)"
   ],
@@ -4023,10 +4023,10 @@
   "en": "This case is a classic example of how poor communication can ruin business relationships.",
   "tr": "Bu vaka, zayıf iletişimin ticari ilişkileri nasıl mahvedebileceğinin tipik bir örneğidir.",
   "options": [
-   "tarihi",
+   "eski tarihi eser",
    "tipik/örnek teşkil eden",
    "klasik",
-   "modası geçmiş"
+   "modası geçmiş/eski"
   ],
   "answer": 1,
   "clue_tr": "'classic example' tipik, en belirgin örnek anlamına gelir; geleneksel veya eski tarz anlamındaki 'klasik' buraya tam oturmaz."
@@ -4041,8 +4041,8 @@
   "options": [
    "teorik/pratikte önemsiz",
    "akademik",
-   "mali",
-   "bilimsel"
+   "yıllık mali hesap",
+   "bilimsel araştırma"
   ],
   "answer": 0,
   "clue_tr": "Gerçekleşmiş bir olaydan sonraki tartışmanın 'academic' olması, onun sadece teoride kaldığını ve artık önemsiz olduğunu belirtir."
@@ -4057,8 +4057,8 @@
   "options": [
    "pratikte anlamsız/geçersiz",
    "tartışmalı",
-   "kesin",
-   "yasal"
+   "değişmez ve kesin (hukuki karar)",
+   "mahkemece yasal (geçerli kural)"
   ],
   "answer": 0,
   "clue_tr": "'a moot point' davanın düşmesiyle birlikte artık pratikte bir hükmü kalmayan, geçersiz/anlamsız konuyu ifade eder."
@@ -4072,8 +4072,8 @@
   "tr": "Son ekonomik durgunluk nedeniyle şirket, elli işçiyi işten çıkarmak zorunda kaldı.",
   "options": [
    "gereksiz",
-   "yeni",
-   "emekli",
+   "kadroya yeni alınan",
+   "yaştan emekli olmuş",
    "işten çıkarılmış"
   ],
   "answer": 3,
@@ -4088,8 +4088,8 @@
   "tr": "Tasarımda önerilen değişiklikler, verimlilikte yalnızca çok az (önemsiz) bir iyileşme ile sonuçlandı.",
   "options": [
    "çok az/önemsiz",
-   "radikal",
-   "büyük",
+   "radikal/köklü (adım)",
+   "kapsamlı/geniş (artış)",
    "marjinal"
   ],
   "answer": 0,
@@ -4103,9 +4103,9 @@
   "en": "The museum charges only a nominal fee of one dollar for students and senior citizens.",
   "tr": "Müze, öğrenciler ve yaşlı vatandaşlar için yalnızca bir dolarlık çok düşük (göstermelik) bir ücret almaktadır.",
   "options": [
-   "pahalı",
+   "yüksek fiyatlı/pahalı (ücret)",
    "çok düşük/göstermelik",
-   "yasal",
+   "yasayla zorunlu (vergi)",
    "nominal"
   ],
   "answer": 1,
@@ -4121,7 +4121,7 @@
   "options": [
    "jeton/simge",
    "değerli",
-   "gizli",
+   "gizli/sır",
    "göstermelik"
   ],
   "answer": 3,
@@ -4152,9 +4152,9 @@
   "tr": "Ekonomistler, ülkenin ikinci yarıdaki finansal toparlanması konusunda temkinli bir iyimserlik dile getirdiler.",
   "options": [
    "korunan",
-   "güvenli",
+   "emniyetli/güvenli (alan)",
    "temkinli/ihtiyatlı",
-   "şüpheli"
+   "kuşkulu/şüpheli (bakış)"
   ],
   "answer": 2,
   "clue_tr": "'guarded optimism' her ihtimale karşı mesafeli duran, temkinli iyimserliktir; 'korunan' anlamı bu bağlama uymaz."
@@ -4167,8 +4167,8 @@
   "en": "Although his sister is very outgoing, Michael is quiet and reserved in social gatherings.",
   "tr": "Kız kardeşi çok dışa dönük olmasına rağmen, Michael sosyal ortamlarda sessiz ve çekingen biridir.",
   "options": [
-   "gururlu",
-   "sosyal",
+   "gururlu/kibirli",
+   "dışa dönük/sosyal (kişilik)",
    "çekingen/içine kapanık",
    "ayrılmış"
   ],
@@ -4185,8 +4185,8 @@
   "options": [
    "ayırt edilen",
    "ünlü/seçkin",
-   "korunan",
-   "bilinmeyen"
+   "yasayla korunan",
+   "az bilinen/meçhul"
   ],
   "answer": 0,
   "clue_tr": "'can be distinguished' diğerlerinden ayırt edilebilmeyi ifade eder; 'ünlü/seçkin' anlamı buraya uymaz."
@@ -4200,9 +4200,9 @@
   "tr": "Dondurucu ormanda üç gün geçtikten sonra hayatta kalanları bulma ihtimali oldukça azdır.",
   "options": [
    "uzak",
-   "kontrol edilen",
+   "yakın",
    "çok az",
-   "imkansız"
+   "kesin"
   ],
   "answer": 2,
   "clue_tr": "'remote possibility' gerçekleşme şansı çok düşük, zayıf/az ihtimal demektir; mesafe belirten 'uzak' anlamı buraya uymaz."
@@ -4217,8 +4217,8 @@
   "options": [
    "tuhaf",
    "tek (sayı)",
-   "eski",
-   "büyük"
+   "eski/tarihi (ev)",
+   "geniş/iri (yapı)"
   ],
   "answer": 1,
   "clue_tr": "Sayılarda 'odd' tek sayıları (1, 3, 5 gibi) belirtir; 'tuhaf' anlamı sokak numaraları bağlamına oturmaz."
@@ -4231,9 +4231,9 @@
   "en": "The negotiator promised that both parties would receive a square deal in the final agreement.",
   "tr": "Müzakereci, nihai anlaşmada her iki tarafın da dürüst bir anlaşma elde edeceğine söz verdi.",
   "options": [
-   "karlı",
+   "kazançlı",
    "kare/meydan",
-   "zorlu",
+   "çetin/zorlu (iş)",
    "dürüst/adil"
   ],
   "answer": 3,
@@ -4248,8 +4248,8 @@
   "tr": "Şampiyon, tek bir set bile kaybetmeden arka arkaya beş maçı başarıyla kazandı.",
   "options": [
    "düz",
-   "hızlı",
-   "kolay",
+   "süratli/çabuk",
+   "zahmetsiz/kolay",
    "arka arkaya"
   ],
   "answer": 3,
@@ -4263,8 +4263,8 @@
   "en": "Wild horses ran freely across the vast grassy plain under the clear blue sky.",
   "tr": "Yabani atlar, açık mavi gökyüzünün altında uçsuz bucaksız çimenli düzlük boyunca özgürce koştular.",
   "options": [
-   "kurak",
-   "dağlık",
+   "kurak/çorak yer",
+   "dağlık/engebeli",
    "düzlük/ova",
    "sade/açık"
   ],
@@ -4282,7 +4282,7 @@
    "keskin",
    "hevesli",
    "zayıf",
-   "bulanık"
+   "donuk"
   ],
   "answer": 0,
   "clue_tr": "Duyular için 'keen' keskin veya son derece hassas anlamına gelir; 'hevesli' sıfatı görme yeteneği için kullanılmaz."
@@ -4297,7 +4297,7 @@
   "options": [
    "parlak",
    "zeki",
-   "neşeli",
+   "mutlu",
    "ünlü"
   ],
   "answer": 1,
@@ -4314,7 +4314,7 @@
    "sıkıcı",
    "donuk",
    "uzun",
-   "heyecanlı"
+   "canlı"
   ],
   "answer": 0,
   "clue_tr": "Bir film veya belgesel için 'dull' sıkıcı anlamına gelir; 'donuk' (mat renk) anlamı burada kastedilmemiştir."
@@ -4327,8 +4327,8 @@
   "en": "You must arrive at the airport at eight o'clock sharp to catch the morning flight.",
   "tr": "Sabah uçuşunu yakalamak için saat tam sekizde havalimanına varmalısınız.",
   "options": [
-   "erken",
-   "kesin",
+   "erkenden",
+   "kesin/şüphesiz",
    "tam (saat)",
    "keskin"
   ],
@@ -4346,7 +4346,7 @@
    "daire",
    "arazi",
    "düz",
-   "pahalı"
+   "masraflı"
   ],
   "answer": 0,
   "clue_tr": "İngiliz İngilizcesinde 'flat' ev, daire anlamına gelir; pürüzsüz yüzeyleri tanımlayan 'düz' kelimesi buraya uymaz."
@@ -4360,7 +4360,7 @@
   "tr": "Yavaş ve melankolik müzik dinlemek, yağmurlu günlerde onun her zaman biraz hüzünlü hissetmesine neden olur.",
   "options": [
    "mavi",
-   "huzurlu",
+   "huzurlu/sakin",
    "hüzünlü/kederli",
    "heyecanlı"
   ],
@@ -4375,9 +4375,9 @@
   "en": "The manager had to guide the green recruit through every step of the accounting process.",
   "tr": "Müdür, toy acemiye muhasebe sürecinin her adımında rehberlik etmek zorunda kaldı.",
   "options": [
-   "kıskanç",
+   "kıskanç/haset (kişi)",
    "yeşil",
-   "çevre dostu",
+   "çevre dostu/doğacı",
    "toy/deneyimsiz"
   ],
   "answer": 3,
@@ -4392,9 +4392,9 @@
   "tr": "Savaşta kendilerine katılmayı reddettiğinde, askerler onu korkak olmakla suçladı.",
   "options": [
    "korkak",
-   "hain",
+   "vatan haini",
    "sarı",
-   "hasta"
+   "ağır hasta"
   ],
   "answer": 0,
   "clue_tr": "Mecazi anlamda 'yellow' korkak anlamına gelir; renk olan 'sarı' buraya mantıken uymaz."
@@ -4408,9 +4408,9 @@
   "tr": "Öğretmen, küstahça bir yorum yaptıktan sonra öğrenciyi terbiyesiz/arsız olmaması konusunda uyardı.",
   "options": [
    "taze",
-   "akıllı",
+   "akıllıca",
    "küstah/arsız",
-   "temiz"
+   "temiz/bakımlı (yüz)"
   ],
   "answer": 2,
   "clue_tr": "Karakter ve tavır bağlamında 'fresh' küstah, arsız veya saygısızca davranan anlamına gelir; yiyecekler için olan 'taze' buraya uymaz."
@@ -4426,7 +4426,7 @@
    "gelişmek",
    "vadesi dolmak",
    "olgun",
-   "değer kaybetmek"
+   "ucuzlamak"
   ],
   "answer": 1,
   "clue_tr": "Finansal senet veya tahviller için 'mature' vadesinin gelmesi/dolması anlamına gelir; biyolojik veya zihinsel 'olgun' buraya uymaz."
@@ -4440,9 +4440,9 @@
   "tr": "Sürekli sürtünme, kauçuk lastiklerin başlangıçta beklediğimizden çok daha hızlı aşınmasına neden oldu.",
   "options": [
    "giymek",
-   "hızlanmak",
+   "ivme kazanıp hızlanmak",
    "aşınmak/yıpranmak",
-   "patlamak"
+   "basınçla patlamak (lastik)"
   ],
   "answer": 2,
   "clue_tr": "'wear down' veya 'wear' sürtünme sonucu yıpranmayı, aşınmayı ifade eder; 'giymek' eylemi lastikler için kullanılamaz."
@@ -4456,7 +4456,7 @@
   "tr": "İkizler birbirine o kadar benziyor ki kendi anneleri bile onları kolayca ayırt edemiyor.",
   "options": [
    "ayırt etmek",
-   "konuşmak",
+   "yüz yüze konuşmak",
    "karşılaştırmak",
    "söylemek"
   ],
@@ -4472,7 +4472,7 @@
   "tr": "Sonunda, polis kanıt bulduktan sonra şüpheli soygunu itiraf etmek zorunda kaldı.",
   "options": [
    "gizlemek",
-   "satın almak",
+   "peşin satın almak",
    "sahip olmak",
    "itiraf etmek"
   ],
@@ -4488,8 +4488,8 @@
   "tr": "Deneyimli gümrük memuru, kargo bölümündeki şüpheli paketi fark etmeyi başardı.",
   "options": [
    "fark etmek/görmek",
-   "temizlemek",
-   "saklamak",
+   "yüzeyi temizlemek (bakım)",
+   "gözden saklamak",
    "nokta/leke"
   ],
   "answer": 0,
@@ -4505,8 +4505,8 @@
   "options": [
    "hatırlamak (can't place)",
    "yer",
-   "değiştirmek",
-   "ziyaret etmek"
+   "adresini değiştirmek (taşınma)",
+   "yabancı bir yeri ziyaret etmek"
   ],
   "answer": 0,
   "clue_tr": "'cannot place his name' bir ismi veya kişiyi tam olarak hatırlayamamak veya çıkaramamak anlamına gelir; 'yer' ismi buraya uymaz."
@@ -4519,7 +4519,7 @@
   "en": "With her impressive resume, she was able to land a prestigious job at the tech firm.",
   "tr": "Etkileyici özgeçmişi sayesinde, teknoloji firmasında prestijli bir iş kapmayı başardı.",
   "options": [
-   "satın almak",
+   "satmak",
    "bırakmak",
    "kara/toprak",
    "işi kapmak"
@@ -4536,8 +4536,8 @@
   "tr": "Dev şirket, tüm küçük madencilik şirketlerini satın alarak lityum piyasasını tekeline almaya çalıştı.",
   "options": [
    "piyasayı tekeline almak",
-   "yatırım yapmak",
-   "bölmek",
+   "sermaye yatırımı",
+   "pazar payı bölmek",
    "köşe"
   ],
   "answer": 0,
@@ -4567,7 +4567,7 @@
   "en": "When the reporter asked about the scandal, the politician stormed out of the room.",
   "tr": "Muhabir skandalla ilgili soru sorduğunda, politikacı öfkeyle odadan fırlayıp çıktı.",
   "options": [
-   "sakinleşmek",
+   "soğukkanlı sakinleşmek",
    "şüphelenmek",
    "öfkeyle çıkışmak",
    "fırtına"
@@ -4583,10 +4583,10 @@
   "en": "The proud parents showered their daughter with expensive gifts after her graduation ceremony.",
   "tr": "Gururlu ebeveynler, mezuniyet töreninden sonra kızlarını pahalı hediyelere boğdu.",
   "options": [
-   "satın almak",
+   "mağazadan peşin satın almak",
    "duş",
    "yağdırmak (shower with)",
-   "yıkamak"
+   "bol suyla yıkamak (temizlik)"
   ],
   "answer": 2,
   "clue_tr": "'showered with expensive gifts' birini hediyelere boğmak veya yağdırmak anlamına gelir; 'duş' buraya anlamca oturmaz."
@@ -4599,9 +4599,9 @@
   "en": "Thousands of excited fans flooded into the stadium as soon as the gates were opened.",
   "tr": "Kapılar açılır açılmaz binlerce heyecanlı taraftar stadyuma akın etti.",
   "options": [
-   "bilet almak",
+   "maç bileti almak",
    "sel",
-   "boğulmak",
+   "suda boğulmak",
    "akın etmek"
   ],
   "answer": 3,
@@ -4615,9 +4615,9 @@
   "en": "A continuous stream of visitors arrived at the museum to see the famous painting.",
   "tr": "Ünlü tabloyu görmek için müzeye kesintisiz bir ziyaretçi akını geldi.",
   "options": [
-   "rezervasyon",
+   "kayıtlar",
    "akın",
-   "bilet",
+   "biletler",
    "akarsu"
   ],
   "answer": 1,
@@ -4631,10 +4631,10 @@
   "en": "The organization decided to channel all its funds into renewable energy research this year.",
   "tr": "Kuruluş, bu yıl tüm fonlarını yenilenebilir enerji araştırmalarına yönlendirmeye karar verdi.",
   "options": [
-   "yayınlamak",
+   "canlı yayınlamak",
    "kanal",
    "yönlendirmek/aktarmak",
-   "biriktirmek"
+   "kasada biriktirmek"
   ],
   "answer": 2,
   "clue_tr": "'channel all its funds into...' parayı veya kaynakları bir alana yönlendirmek demektir; televizyon kanalı buraya uymaz."
@@ -4648,9 +4648,9 @@
   "tr": "Şirket, Güneydoğu Asya'da büyüyen pazardan yararlanmak için yeni bir strateji tasarladı.",
   "options": [
    "kaynaktan yararlanmak",
-   "ihraç etmek",
+   "yurt dışına ihraç etmek",
    "musluk",
-   "kapatmak"
+   "pazar şubesini kapatmak"
   ],
   "answer": 0,
   "clue_tr": "'tap the growing market' bir pazarın potansiyelinden veya kaynağından yararlanmak demektir; 'musluk' buraya uymaz."
@@ -4665,8 +4665,8 @@
   "options": [
    "durumu sömürmek/sağmak",
    "süt",
-   "satmak",
-   "artırmak"
+   "yüksek bedelle satmak (mal)",
+   "yıllık şirket kârını artırmak"
   ],
   "answer": 0,
   "clue_tr": "'milk the company of its resources' kaynakları haksızca sömürmek anlamına gelir; içecek olan 'süt' buraya uymaz."
@@ -4679,10 +4679,10 @@
   "en": "The human resources team developed a strict test to weed out unqualified applicants early.",
   "tr": "İnsan kaynakları ekibi, niteliksiz adayları erkenden ayıklamak için katı bir test geliştirdi.",
   "options": [
-   "eğitmek",
+   "kursla eğitmek",
    "ayıklamak (weed out)",
    "yabani ot",
-   "işe almak"
+   "kadroya işe almak"
   ],
   "answer": 1,
   "clue_tr": "'weed out unqualified applicants' istenmeyen adayları ayıklamak veya temizlemek anlamına gelir; 'yabani ot' buraya uymaz."
@@ -4695,10 +4695,10 @@
   "en": "The top seed of the tournament was unexpectedly defeated in the very first round.",
   "tr": "Turnuvanın bir numaralı seribaşı, henüz ilk turda beklenmedik bir şekilde yenildi.",
   "options": [
-   "bahçıvan",
+   "saha bakım bahçıvanı (iş)",
    "tohum",
    "seribaşı/favori (spor)",
-   "hakem"
+   "turnuva baş hakemi (spor)"
   ],
   "answer": 2,
   "clue_tr": "'top seed of the tournament' turnuvanın en güçlü, ön sıralardaki oyuncusunu ifade eder; 'tohum' buraya uymaz."
@@ -4711,9 +4711,9 @@
   "en": "Even though I live abroad, I still root for my hometown soccer team every weekend.",
   "tr": "Yurt dışında yaşamama rağmen, her hafta sonu hala memleketimin futbol takımını destekliyorum.",
   "options": [
-   "satın almak",
+   "yerel futbol kulübünün hisselerini satın almak",
    "kök",
-   "araştırmak",
+   "kulübün eski maç geçmişini araştırmak (arşiv)",
    "tezahürat yapmak/desteklemek (root for)"
   ],
   "answer": 3,
@@ -4728,9 +4728,9 @@
   "tr": "Bekleme odasında oturdu ve vakit geçirmek için bir moda dergisine göz attı.",
   "options": [
    "yaprak",
-   "satın almak",
+   "bayiden satın almak",
    "göz atmak (leaf through)",
-   "yırtmak"
+   "sayfaları yırtmak"
   ],
   "answer": 2,
   "clue_tr": "'leafed through a magazine' derginin sayfalarını hızlıca karıştırıp göz atmak demektir; ağaç yaprağı buraya uymaz."
@@ -4743,9 +4743,9 @@
   "en": "The artist's unique talent began to flower during her prolonged stay in Paris.",
   "tr": "Sanatçının benzersiz yeteneği, Paris'teki uzun süreli kalışı sırasında gelişmeye başladı.",
   "options": [
-   "solmak",
+   "sararıp solmak (bitki)",
    "gelişmek/serpilmek",
-   "satılmak",
+   "galeride satılmak (eser)",
    "çiçek"
   ],
   "answer": 1,
@@ -4761,8 +4761,8 @@
   "options": [
    "ortaya çıkmak (crop up)",
    "ekin/ürün",
-   "azalmak",
-   "toplamak"
+   "sayıca azalmak",
+   "tarladan toplamak"
   ],
   "answer": 0,
   "clue_tr": "'issues cropped up' sorunların aniden belirmesini veya ortaya çıkmasını ifade eder; tarımsal 'ekin' buraya uymaz."
@@ -4776,9 +4776,9 @@
   "tr": "Yıllar süren sıkı çalışmanın ardından, bilim insanı nihayet araştırmasının meyvelerini topladı.",
   "options": [
    "hasat",
-   "incelemek",
+   "laboratuvarda incelemek",
    "sonuç/fayda toplamak",
-   "ekmek"
+   "tarlaya tohum ekmek (tarım)"
   ],
   "answer": 2,
   "clue_tr": "'harvested the fruits of research' araştırmanın olumlu sonuçlarını veya faydalarını toplamak demektir; tarımsal 'hasat' buraya uymaz."
@@ -4793,8 +4793,8 @@
   "options": [
    "otobüs (BrE)",
    "antrenör",
-   "uçak",
-   "bilet"
+   "yolcu uçağı (hava)",
+   "gezi tur bileti"
   ],
   "answer": 0,
   "clue_tr": "'boarded a comfortable coach' uzun yol otobüsüne binildiğini gösterir; 'antrenör' buraya uymaz."
@@ -4809,8 +4809,8 @@
   "options": [
    "duruş/tavır",
    "vagon",
-   "taç",
-   "elbise"
+   "kraliyet tacı",
+   "balo elbisesi"
   ],
   "answer": 0,
   "clue_tr": "'carriage and manner' bir kişinin asil veya zarif fiziksel duruşunu ve beden dilini anlatır; tren 'vagonu' buraya uymaz."
@@ -4823,8 +4823,8 @@
   "en": "International agencies work together to prevent the illegal traffic of historical artifacts across borders.",
   "tr": "Uluslararası ajanslar, tarihi eserlerin sınırlar arası yasa dışı ticaretini önlemek için birlikte çalışıyor.",
   "options": [
-   "koruma",
-   "sergileme",
+   "eserleri koruma (bakım)",
+   "müzede sergileme (sanat)",
    "trafik",
    "yasa dışı ticaret"
   ],
@@ -4841,8 +4841,8 @@
   "options": [
    "anlaşma",
    "miktar (a great deal)",
-   "tartışma",
-   "indirim"
+   "hararetli tartışma",
+   "fiyat indirimi"
   ],
   "answer": 1,
   "clue_tr": "'a great deal of attention' çok fazla veya büyük miktarda ilgi anlamına gelir; ticari 'anlaşma' buraya uymaz."
@@ -4856,9 +4856,9 @@
   "tr": "Otel son derece ucuzdu ve üstelik ücretsiz kahvaltı da sundular.",
   "options": [
    "üstelik (into the bargain)",
-   "ücretsiz",
+   "ücretsiz/bedelsiz (otel hizmeti)",
    "pazarlık/kelepir",
-   "indirimli"
+   "sezonluk indirimli (oda fiyatı)"
   ],
   "answer": 0,
   "clue_tr": "'into the bargain' bir şeye ek olarak, üstelik, bir de anlamında kullanılan bir deyimdir; 'pazarlık' buraya uymaz."
@@ -4871,8 +4871,8 @@
   "en": "The sudden change in fortune turned the humble peasant into a powerful landlord.",
   "tr": "Kaderdeki ani değişim, mütevazı köylüyü güçlü bir toprak sahibine dönüştürdü.",
   "options": [
-   "miras",
-   "hazine",
+   "aile mirası (mal)",
+   "altın hazinesi",
    "kader/talih",
    "servet"
   ],
@@ -4888,9 +4888,9 @@
   "tr": "Müteahhit, bir otel inşa etmek için şehir merkezinde boş bir arsa satın aldı.",
   "options": [
    "çok",
-   "izin belgesi",
+   "yapı izin belgesi",
    "arsa/parsel",
-   "bina"
+   "yeni otel binası"
   ],
   "answer": 2,
   "clue_tr": "'purchased an empty lot' boş bir arsa veya parsel satın alındığını belirtir; miktar bildiren 'çok' buraya uymaz."
@@ -4904,7 +4904,7 @@
   "tr": "Tarih boyunca, fakirler genellikle sefil bir yoksulluk durumu içinde yaşamışlardır.",
   "options": [
    "mülk/arazi",
-   "zenginlik",
+   "varlık",
    "sınıf",
    "durum/hâl"
   ],
@@ -4920,8 +4920,8 @@
   "tr": "Zengin hami, büyük bir anıt yapması için yerel bir heykeltıraşı görevlendirmeye karar verdi.",
   "options": [
    "komisyon",
-   "davet etmek",
-   "ödemek",
+   "törene davet etmek",
+   "sanatçıya peşin ödeme yapmak",
    "görevlendirmek/ısmarlamak"
   ],
   "answer": 3,
@@ -4937,7 +4937,7 @@
   "options": [
    "görev/misyon",
    "heyet",
-   "asker",
+   "askerler",
    "antlaşma"
   ],
   "answer": 1,
@@ -4951,8 +4951,8 @@
   "en": "The commander decided to detail five soldiers to guard the entrance of the camp.",
   "tr": "Komutan, kampın girişini korumak üzere beş askeri görevlendirmeye karar verdi.",
   "options": [
-   "göndermek",
-   "cezalandırmak",
+   "cepheye asker göndermek (sevk)",
+   "ağır cezalandırmak",
    "ayrıntı",
    "görevlendirmek (askeri)"
   ],
@@ -4984,8 +4984,8 @@
   "tr": "Gece yarısında, yorgun askerlerin nöbetini devralmak için karakola yeni muhafızlar geldi.",
   "options": [
    "rahatlatmak",
-   "uyandırmak",
-   "tedavi etmek",
+   "uykudan uyandırmak (sabah)",
+   "yaralı askerleri sahada tedavi etmek",
    "görevden almak/nöbeti devralmak"
   ],
   "answer": 3,
@@ -5000,9 +5000,9 @@
   "tr": "İngilizce cümlenizin en sonuna bir nokta koyduğunuzdan emin olun.",
   "options": [
    "nokta (AmE)",
-   "başlık",
+   "metin başlığı",
    "dönem",
-   "virgül"
+   "virgül/ek"
   ],
   "answer": 0,
   "clue_tr": "'place a period' cümlenin sonuna konulan noktalama işaretini ifade eder; zaman dilimi olan 'dönem' buraya uymaz."
@@ -5015,8 +5015,8 @@
   "en": "A cardinal rule of scientific research is to remain objective during data analysis.",
   "tr": "Bilimsel araştırmanın temel bir kuralı, veri analizi sırasında tarafsız kalmaktır.",
   "options": [
-   "zor",
-   "yazılı",
+   "uygulanması zor (karmaşık kural)",
+   "yönetmelikte yazılı (resmi metin)",
    "kardinal",
    "temel/başlıca (cardinal rule)"
   ],
@@ -5031,9 +5031,9 @@
   "en": "The invention of the steam engine led to a profound change in human history.",
   "tr": "Buharlı makinenin icadı, insanlık tarihinde büyük bir değişime yol açtı.",
   "options": [
-   "beklenmedik",
+   "önceden beklenmedik (sürpriz olay)",
    "büyük/köklü (profound change)",
-   "yavaş",
+   "yavaş ilerleyen (kademeli süreç)",
    "derin"
   ],
   "answer": 1,
@@ -5047,8 +5047,8 @@
   "en": "She wore a stunning dress of deep red that caught everyone's attention immediately.",
   "tr": "Herkesin dikkatini hemen çeken, koyu kırmızı renkte göz alıcı bir elbise giydi.",
   "options": [
-   "parlak",
-   "ipek",
+   "parlak/canlı (ton)",
+   "dokuma ipek kumaş",
    "koyu (renk)",
    "derin"
   ],
@@ -5064,8 +5064,8 @@
   "tr": "Sindirim sorunlarını önlemek için gece geç saatlerde ağır tatlılar yemekten kaçınmalısınız.",
   "options": [
    "zengin",
-   "tatlı",
-   "pahalı",
+   "şerbetli tatlı",
+   "pahalı/lüks (menü)",
    "ağır (yemek)"
   ],
   "answer": 3,
@@ -5080,8 +5080,8 @@
   "tr": "Öğrencinin final sınavındaki zayıf performansı öğretmenlerini önemli ölçüde şaşırttı.",
   "options": [
    "fakir",
-   "üzücü",
-   "beklenmeyen",
+   "üzücü ve kırıcı (duygusal durum)",
+   "önceden beklenmeyen (sınav sonucu)",
    "zayıf/yetersiz (poor quality)"
   ],
   "answer": 3,
@@ -5095,9 +5095,9 @@
   "en": "His cheap remarks during the serious meeting showed a total lack of professional respect.",
   "tr": "Ciddi toplantı sırasındaki değersiz sözleri, profesyonel saygısının tamamen eksik olduğunu gösterdi.",
   "options": [
-   "komik",
+   "komik/eğlenceli",
    "ucuz",
-   "akıllıca",
+   "akıllıca/zekice",
    "değersiz/adi"
   ],
   "answer": 3,
@@ -5112,8 +5112,8 @@
   "tr": "Kumaşın kalitesi olağanüstü olsa da, fiyatı bizim için oldukça pahalı.",
   "options": [
    "sevgili",
-   "ucuz",
-   "uygun",
+   "ucuz/hesaplı (mal)",
+   "uygun/makul (fiyat)",
    "pahalı (BrE)"
   ],
   "answer": 3,
@@ -5127,8 +5127,8 @@
   "en": "The young entrepreneur received a handsome sum of money from his very first investor.",
   "tr": "Genç girişimci, ilk yatırımcısından hatırı sayılır miktarda para aldı.",
   "options": [
-   "borç",
-   "küçük",
+   "faizli banka kredi borcu",
+   "küçük/sembolik para miktarı (düşük bütçe)",
    "yakışıklı",
    "büyük/hatırı sayılır (a handsome sum)"
   ],
@@ -5143,8 +5143,8 @@
   "en": "The prestigious university decided to admit only those applicants with outstanding academic profiles.",
   "tr": "Prestijli üniversite, sadece olağanüstü akademik profile sahip olan başvuru sahiplerini kabul etmeye karar verdi.",
   "options": [
-   "reddetmek",
-   "cezalandırmak",
+   "başvuruyu reddetmek (ret)",
+   "kurulca cezalandırmak (ceza)",
    "itiraf etmek",
    "içeri almak/kabul etmek"
   ],
@@ -5159,10 +5159,10 @@
   "en": "To fit in with the local aristocrats, the young merchant affected a very sophisticated accent.",
   "tr": "Yerel aristokratlara uyum sağlamak için genç tüccar çok sofistike bir aksan takındı.",
   "options": [
-   "reddetmek",
+   "teklifi reddetmek",
    "numara yapmak/tavır takınmak",
    "etkilemek",
-   "satın almak"
+   "yüksek bedelle satın almak (mal)"
   ],
   "answer": 1,
   "clue_tr": "'affected a very sophisticated accent' bir aksan takınmak, numara yapmak anlamına gelir; 'etkilemek' fiili bu bağlama oturmaz."
@@ -5177,8 +5177,8 @@
   "options": [
    "iş birliği yapmak/aynı çizgide olmak",
    "hizalamak",
-   "karşı çıkmak",
-   "uzaklaşmak"
+   "iklim politikalarına karşı çıkmak (ret)",
+   "uluslararası kurumlardan uzaklaşmak (kopuş)"
   ],
   "answer": 0,
   "clue_tr": "'align with global agencies' küresel kurumlarla aynı çizgide olmayı, iş birliği yapmayı anlatır; fiziksel 'hizalamak' buraya uymaz."
@@ -5192,8 +5192,8 @@
   "tr": "Hükümet, yeni yeşil enerji girişimi için milyarlarca dolar bütçe ayırmaya karar verdi.",
   "options": [
    "bütçe ayırmak/el koymak",
-   "iptal etmek",
-   "satışa çıkarmak",
+   "enerji projesini iptal etmek",
+   "açık artırmayla satışa çıkarmak",
    "uygun"
   ],
   "answer": 0,
@@ -5209,8 +5209,8 @@
   "options": [
    "sav/iddia",
    "tartışma",
-   "kanıt",
-   "yanılgı"
+   "somut kanıt",
+   "bilgi yanılgısı"
   ],
   "answer": 0,
   "clue_tr": "'presented a compelling argument' ifadesi ikna edici bir sav/tez sunmayı anlatır; 'tartışma' ismi buraya uymaz."
@@ -5224,8 +5224,8 @@
   "tr": "Tarihçiler genellikle imparatorluğun çöküşünü hızlı ekonomik gerilemeye ve yolsuzluğa yorarlar.",
   "options": [
    "özellik/nitelik",
-   "önlemek",
-   "kanıtlamak",
+   "çöküşü önceden önlemek",
+   "tarihsel olarak kanıtlamak",
    "-e yormak/atfetmek"
   ],
   "answer": 3,
@@ -5240,9 +5240,9 @@
   "tr": "İnsan kaynakları departmanı, iş teklifi yapmadan önce onun eğitim geçmişini dikkatlice araştırdı.",
   "options": [
    "arka plan",
-   "beceri",
+   "teknik iş becerisi",
    "geçmiş/köken",
-   "gelecek planı"
+   "gelecek hedef planı"
   ],
   "answer": 2,
   "clue_tr": "'educational background' bir kişinin eğitim geçmişini/kökenini ifade eder; bilgisayar veya resimdeki 'arka plan' buraya uymaz."
@@ -5256,8 +5256,8 @@
   "tr": "Yeni yönetmelikler, şirketlerin arıtılmamış kimyasal atıkları nehre dökmesini engelleyecek.",
   "options": [
    "bar/çubuk",
-   "izin vermek",
-   "teşvik etmek",
+   "yasal izin vermek",
+   "sanayiyi atığa teşvik etmek",
    "engel olmak/hariç tutmak"
   ],
   "answer": 3,
@@ -5271,10 +5271,10 @@
   "en": "The young scientist could not help but beam when she received the international award.",
   "tr": "Genç bilim insanı, uluslararası ödülü aldığında neşeyle gülümsemeden edemedi.",
   "options": [
-   "şaşırmak",
+   "ödül karşısında şaşırmak",
    "neşeyle gülümsemek",
    "ışın",
-   "ağlamak"
+   "sessizce ağlamak"
   ],
   "answer": 1,
   "clue_tr": "'could not help but beam' neşeyle gülümsemeyi, sevinçten ışıldamayı anlatır; 'ışın' ismi bu fiil bağlamına uymaz."
@@ -5288,8 +5288,8 @@
   "tr": "Güvenlik görevlileri, kalabalığı kontrol etmek için dar geçidi engellemek zorunda kaldı.",
   "options": [
    "blok",
-   "inşa etmek",
-   "genişletmek",
+   "duvar inşa etmek",
+   "yolu genişletmek",
    "engellemek/bloke etmek"
   ],
   "answer": 3,
@@ -5303,9 +5303,9 @@
   "en": "His broad shoulders and athletic build made him suitable for high-intensity physical contact sports.",
   "tr": "Geniş omuzları ve atletik bünyesi, onu yüksek yoğunluklu fiziksel temas sporları için uygun kılıyordu.",
   "options": [
-   "hedef",
+   "sportif hedef (amaç)",
    "inşa etmek",
-   "giysi",
+   "spor giysi",
    "yapılış/bünye"
   ],
   "answer": 3,
@@ -5321,8 +5321,8 @@
   "options": [
    "şampiyon",
    "savunmak/mücadele etmek",
-   "görmezden gelmek",
-   "yenmek"
+   "hakları görmezden gelmek (ihmal)",
+   "rakiplerini yenmek"
   ],
   "answer": 1,
   "clue_tr": "'champion the rights' hakları hararetle savunmayı veya desteklemeyi anlatır; 'şampiyon' ismi bu fiil konumuna uymaz."
@@ -5336,8 +5336,8 @@
   "tr": "Merkez bankası, enflasyonun hızlı büyümesini sınırlandırmak için faiz oranlarını artırdı.",
   "options": [
    "sınırlandırmak/dizginlemek",
-   "desteklemek",
-   "açıklamak",
+   "mali olarak desteklemek",
+   "kamuoyuna açıklamak",
    "kontrol etmek"
   ],
   "answer": 0,
@@ -5353,8 +5353,8 @@
   "options": [
    "temize çıkarmak/aklamak",
    "net/açık",
-   "suçlamak",
-   "tutuklamak"
+   "delilsiz suçlamak",
+   "mahkeme kararıyla tutuklamak"
   ],
   "answer": 0,
   "clue_tr": "'clear the suspect of charges' birini suçlamalardan aklamayı ifade eder; sıfat olan 'net/açık' buraya uymaz."
@@ -5369,7 +5369,7 @@
   "options": [
    "yağmur yağdırmak",
    "gölge düşürmek/bulandırmak",
-   "netleştirmek",
+   "konuyu netleştirmek",
    "bulut"
   ],
   "answer": 1,
@@ -5399,10 +5399,10 @@
   "en": "Before delivering his presentation, he took a deep breath to collect his thoughts.",
   "tr": "Sunumunu yapmadan önce, düşüncelerini toplamak (kendine gelmek) için derin bir nefes aldı.",
   "options": [
-   "dağıtmak",
+   "düşünceleri çevreye dağıtmak",
    "toplamak",
    "sakinleşmek/kendine gelmek",
-   "satmak"
+   "sunum notlarını satmak (ticari)"
   ],
   "answer": 2,
   "clue_tr": "'collect one's thoughts' zihnini ve düşüncelerini toparlayıp sakinleşmeyi anlatır; nesne 'toplamak' buraya uymaz."
@@ -5416,9 +5416,9 @@
   "tr": "Müttefik güçler, çatışma bölgesine insani yardım ulaştırmak için uyum içinde (birlikte) hareket etti.",
   "options": [
    "uyum/birliktelik",
-   "rekabet",
+   "yoğun ticari rekabet",
    "konser",
-   "kargaşa"
+   "iç kargaşa"
   ],
   "answer": 0,
   "clue_tr": "'acted in concert' kalıbı birlikte, ortaklaşa veya uyum içinde hareket etmeyi anlatır; müzik etkinliği olan 'konser' buraya uymaz."
@@ -5432,8 +5432,8 @@
   "tr": "Büyük öneme (itibara) sahip bir akademisyen olarak, teorilerine Avrupa çapında büyük saygı duyuluyordu.",
   "options": [
    "önem/itibar",
-   "maliyet",
-   "belirsizlik",
+   "yüksek maliyet",
+   "teorik belirsizlik",
    "sonuç"
   ],
   "answer": 0,
@@ -5447,8 +5447,8 @@
   "en": "To understand the archaic words in the text, you must consult a dictionary.",
   "tr": "Metindeki eski kelimeleri anlamak için bir sözlüğe bakmalısınız (sözlükten yararlanmalısınız).",
   "options": [
-   "ezberlemek",
-   "satın almak",
+   "eski sözcükleri ezberlemek",
+   "sözlük satın almak",
    "sözlüğe/haritaya bakmak",
    "danışmak"
   ],
@@ -5464,8 +5464,8 @@
   "tr": "Hükümet, virüsün yayılmasını kontrol altına almaya yardımcı olmak için askeri birimler görevlendirdi.",
   "options": [
    "kontrol altına almak/sınırlamak",
-   "üretmek",
-   "bulaştırmak",
+   "laboratuvarda yeni ilaç üretmek (tıp)",
+   "salgını çevreye bulaştırmak (yayılım)",
    "içermek"
   ],
   "answer": 0,
@@ -5479,9 +5479,9 @@
   "en": "Skipping safety inspections is extremely dangerous and simply courts disaster in the future.",
   "tr": "Güvenlik denetimlerini atlamak son derece tehlikelidir ve gelecekte adeta belaya davetiye çıkarır.",
   "options": [
-   "engellemek",
+   "denetimle kazayı engellemek",
    "bela davet etmek/istemek",
-   "yargılamak",
+   "ağır ceza mahkemesinde yargılamak",
    "mahkeme/oyun alanı"
   ],
   "answer": 1,
@@ -5495,8 +5495,8 @@
   "en": "I find it very hard to credit his claims about discovering a new planet.",
   "tr": "Yeni bir gezegen keşfettiğine dair iddialarına inanmayı oldukça zor buluyorum.",
   "options": [
-   "reddetmek",
-   "borç almak",
+   "bilimsel iddiayı reddetmek (ret)",
+   "bankadan faizle borç almak (mali)",
    "inanmak/itibar etmek/atfetmek",
    "kredi"
   ],
@@ -5511,10 +5511,10 @@
   "en": "The sharp decline in voter turnout deeply worried the leaders of the democratic party.",
   "tr": "Seçmen katılımındaki keskin düşüş, demokratik partinin liderlerini derinden endişelendirdi.",
   "options": [
-   "artış",
+   "beklenmedik yüksek artış",
    "azalmak/reddetmek",
    "iniş/düşüş/gerileme",
-   "karar"
+   "seçim kararı"
   ],
   "answer": 2,
   "clue_tr": "'sharp decline in voter turnout' seçmen katılımındaki keskin düşüşü/gerilemeyi anlatır; fiil olan 'reddetmek' buraya uymaz."
@@ -5529,8 +5529,8 @@
   "options": [
    "tasarım",
    "amaç/niyet",
-   "tesadüf",
-   "çizim/proje"
+   "tesadüfi durum",
+   "teknik çizim"
   ],
   "answer": 1,
   "clue_tr": "'driven by a deliberate design' kasıtlı bir niyetle/amaçla yapıldığını belirtir; görsel 'tasarım' buraya uymaz."
@@ -5543,9 +5543,9 @@
   "en": "Market forces, rather than government policies, should dictate the prices of consumer goods.",
   "tr": "Tüketici ürünlerinin fiyatlarını, hükümet politikalarından ziyade piyasa güçleri belirlemelidir.",
   "options": [
-   "yasaklamak",
+   "yasayla yasaklamak",
    "belirlemek/şekillendirmek",
-   "yazmak",
+   "kâğıda yazmak (not)",
    "dikte etmek"
   ],
   "answer": 1,
@@ -5561,8 +5561,8 @@
   "options": [
    "yönetmek/yönlendirmek",
    "doğrudan",
-   "açıklamak",
-   "iptal etmek"
+   "bulguları açıkça açıklamak",
+   "projeyi iptal etmek"
   ],
   "answer": 0,
   "clue_tr": "'direct the global study' bir çalışmayı yönetmek, yönlendirmek demektir; zarf/sıfat olan 'doğrudan' buraya uymaz."
@@ -5576,9 +5576,9 @@
   "tr": "Bilim insanları, bu kuşların nadir göç kalıplarını birkaç yıl boyunca belgelemeyi başardılar.",
   "options": [
    "belge",
-   "saklamak",
+   "kayıtları saklamak",
    "belgelemek/kanıtlamak",
-   "yok etmek"
+   "veriyi yok etmek"
   ],
   "answer": 2,
   "clue_tr": "'to document the rare patterns' göç yollarını belgelemek, kayda geçirmek anlamına gelir; isim olan 'belge' buraya uymaz."
@@ -5591,9 +5591,9 @@
   "en": "Her inner drive to succeed helped her overcome numerous obstacles during her education.",
   "tr": "İçindeki başarılı olma dürtüsü (istek/çaba), eğitimi boyunca sayısız engeli aşmasına yardımcı oldu.",
   "options": [
-   "yetenek",
+   "doğal yetenek",
    "dürtü/istek/çaba",
-   "kaygı",
+   "sınav kaygısı",
    "araba sürmek"
   ],
   "answer": 1,
@@ -5609,8 +5609,8 @@
   "options": [
    "ekonomi",
    "tasarruf/idareli kullanma",
-   "bütçe",
-   "zenginlik"
+   "yıllık mali bütçe",
+   "maddi zenginlik/varlık"
   ],
   "answer": 1,
   "clue_tr": "'economy of language' dilde tasarruf, yani az kelimeyle çok şey anlatmayı ifade eder; finansal 'ekonomi' buraya uymaz."
@@ -5623,10 +5623,10 @@
   "en": "The homeless people were left completely exposed to the harsh elements during winter.",
   "tr": "Evsiz insanlar, kış boyunca çetin hava koşullarına tamamen maruz kaldılar.",
   "options": [
-   "bakteriler",
+   "zararlı bakteriler",
    "eleman",
    "hava koşulları",
-   "yasalar"
+   "katı devlet yasaları"
   ],
   "answer": 2,
   "clue_tr": "'exposed to the harsh elements' (özellikle rüzgar, yağmur gibi) doğa olaylarına/hava koşullarına maruz kalmayı anlatır."
@@ -5640,9 +5640,9 @@
   "tr": "Eski metni analiz etmek için araştırmacılar gelişmiş dilbilimsel yöntemler kullanmak zorunda kaldılar.",
   "options": [
    "yöntemi/tekniği kullanmak",
-   "kovmak",
+   "personeli işten kovmak (çıkarma)",
    "işe almak",
-   "tasarlamak"
+   "yeni yöntem tasarlamak"
   ],
   "answer": 0,
   "clue_tr": "'employ advanced linguistic methods' yöntemleri veya teknikleri uygulamak/kullanmak anlamına gelir; 'işe almak' buraya uymaz."
@@ -5656,8 +5656,8 @@
   "tr": "Yüzünü çok iyi biliyorum ama ismi bir türlü aklıma gelmiyor (hatırlayamıyorum).",
   "options": [
    "kaçmak",
-   "korkutmak",
-   "şaşırtmak",
+   "karşıdakini korkutmak (ürkütme)",
+   "karşıdakini şaşırtmak (hayret)",
    "hatırlanamamak/akla gelmemek"
   ],
   "answer": 3,
@@ -5671,9 +5671,9 @@
   "en": "The prosecutor produced DNA evidence to establish the suspect's presence at the scene.",
   "tr": "Savcı, şüphelinin olay yerindeki varlığını kanıtlamak için DNA kanıtı sundu.",
   "options": [
-   "azaltmak",
+   "delil etkisini azaltmak (düşüş)",
    "kanıtlamak/kabul ettirmek",
-   "gizlemek",
+   "suç delillerini gizlemek (örtbas)",
    "kurmak"
   ],
   "answer": 1,
@@ -5687,9 +5687,9 @@
   "en": "The military command plans to execute the operation under the cover of darkness.",
   "tr": "Askeri komuta, operasyonu karanlığın örtüsü altında gerçekleştirmeyi (yürütmeyi) planlıyor.",
   "options": [
-   "engellemek",
+   "askeri harekâtı engellemek",
    "yürütmek/gerçekleştirmek",
-   "iptal etmek",
+   "planlanan görevi iptal etmek",
    "idam etmek"
   ],
   "answer": 1,
@@ -5706,7 +5706,7 @@
    "temizlemek",
    "tüketmek/yormak",
    "egzoz",
-   "üretmek"
+   "güç üretmek"
   ],
   "answer": 1,
   "clue_tr": "'exhaust all your mental energy' enerjiyi tamamen tüketmeyi/bitirmeyi ifade eder; 'egzoz' gazı ismi buraya uymaz."
@@ -5735,8 +5735,8 @@
   "en": "Developing nations must face the immediate consequences of global climate change.",
   "tr": "Gelişmekte olan ülkeler, küresel iklim değişikliğinin acil sonuçlarıyla karşı karşıya kalmalıdır (yüzleşmelidir).",
   "options": [
-   "kaçınmak",
-   "görmezden gelmek",
+   "sorumluluktan kaçınmak (uzak durma)",
+   "iklim tehlikesini görmezden gelmek",
    "yüz",
    "yüzleşmek/karşı karşıya kalmak"
   ],
@@ -5751,10 +5751,10 @@
   "en": "The next issue of the magazine will feature an interview with the leading immunologist.",
   "tr": "Derginin bir sonraki sayısı, önde gelen immünolog ile yapılan bir söyleşiye yer verecek.",
   "options": [
-   "saklamak",
+   "okuyucudan saklamak",
    "özellik",
    "yer vermek/ön plana çıkarmak",
-   "eleştirmek"
+   "sert biçimde eleştirmek"
   ],
   "answer": 2,
   "clue_tr": "'will feature an interview' söyleşiyi ön plana çıkarmak, ona geniş yer ayırmak anlamına gelir; isim olan 'özellik' buraya uymaz."
@@ -5767,8 +5767,8 @@
   "en": "Light began to filter through the heavy curtains, signaling the arrival of dawn.",
   "tr": "Ağır perdelerin arasından süzülerek giren ışık, şafağın söküşünü müjdeliyordu.",
   "options": [
-   "parlamak",
-   "kaybolmak",
+   "güneş gibi parlamak",
+   "karanlıkta kaybolmak",
    "filtre",
    "süzülerek geçmek"
   ],
@@ -5785,7 +5785,7 @@
   "options": [
    "uygun/sağlıklı",
    "hareket",
-   "uyum",
+   "anlaşma",
    "kriz/nöbet"
   ],
   "answer": 3,
@@ -5800,9 +5800,9 @@
   "tr": "Eski ticaret yasası, kıtanın birkaç kıyı bölgesinde hâlâ yürürlüktedir.",
   "options": [
    "güç",
-   "ordu",
+   "düzenli kara ordusu",
    "yürürlükte olmak",
-   "baskı yapmak"
+   "zorla baskı yapmak"
   ],
   "answer": 2,
   "clue_tr": "'in force' ifadesi yasanın yürürlükte olmasını ifade eder; 'güç' ismi buraya uymaz."
@@ -5816,9 +5816,9 @@
   "tr": "Dün gece Fransız büyükelçiliğindeki resmi bir davete tüm kıdemli diplomatlar davet edildi.",
   "options": [
    "fonksiyon",
-   "işlev",
+   "teknik işlev (rol)",
    "tören/davet",
-   "görev"
+   "diplomatik görev"
   ],
   "answer": 2,
   "clue_tr": "'formal function' resmi bir davet/tören anlamındadır; matematiksel veya teknik 'fonksiyon' buraya oturmaz."
@@ -5831,8 +5831,8 @@
   "en": "The rapid generation of electricity from wind farms has significantly reduced our dependence on coal.",
   "tr": "Rüzgar santrallerinden hızlı elektrik üretimi, kömüre olan bağımlılığımızı önemli ölçüde azalttı.",
   "options": [
-   "çağ",
-   "tüketim",
+   "tarihsel çağ/devir",
+   "harcanma",
    "nesil",
    "üretme/üretim"
   ],
@@ -5849,8 +5849,8 @@
   "options": [
    "lütuf/zarafet",
    "süslemek/onurlandırmak",
-   "bağışlamak",
-   "affetmek"
+   "müzeye bağışlamak",
+   "kusuru affetmek"
   ],
   "answer": 1,
   "clue_tr": "'grace the wall' duvarı süslemek veya onurlandırmak anlamına gelir; 'zarafet' ismi fiil olarak buraya uymaz."
@@ -5879,8 +5879,8 @@
   "en": "The medical researchers discovered a host of unexpected side effects during the clinical trials.",
   "tr": "Tıbbi araştırmacılar, klinik deneyler sırasında beklenmedik çok sayıda yan etki keşfettiler.",
   "options": [
-   "bağışçı",
-   "konuk etmek",
+   "cömert bağışçı",
+   "evde konuk etmek",
    "çok sayıda",
    "ev sahibi"
   ],
@@ -5895,10 +5895,10 @@
   "en": "The strategic decisions made during the conference were of great import for regional stability.",
   "tr": "Konferans sırasında alınan stratejik kararlar, bölgesel istikrar için büyük öneme sahipti.",
   "options": [
-   "dış alım",
+   "dış ticari alım",
    "ithal etmek",
    "önem/mana",
-   "ihracat"
+   "mal ihracatı"
   ],
   "answer": 2,
   "clue_tr": "'of great import' büyük öneme sahip demektir; ticaret terimi olan 'ithal etmek' buraya uymaz."
@@ -5912,8 +5912,8 @@
   "tr": "Genç çırak, katıksız bir çalışkanlık ve sürekli ders çalışma sayesinde akademik hedeflerine ulaştı.",
   "options": [
    "sanayi",
-   "fabrika",
-   "tembellik",
+   "üretim fabrikası (tesis)",
+   "tembellik/üşengeçlik",
    "çalışkanlık/gayret"
   ],
   "answer": 3,
@@ -5927,7 +5927,7 @@
   "en": "The military alliance was designed specifically to defend the territorial integrity of member states.",
   "tr": "Askeri ittifak, özellikle üye devletlerin toprak bütünlüğünü savunmak amacıyla tasarlanmıştı.",
   "options": [
-   "parçalama",
+   "sınır parçalama",
    "bütünlük/bölünmezlik",
    "güvenilirlik",
    "dürüstlük"
@@ -5943,9 +5943,9 @@
   "en": "Leaving precious equipment completely unattended on the street will certainly invite theft or vandalism.",
   "tr": "Değerli ekipmanları sokakta tamamen başıboş bırakmak, kesinlikle hırsızlığa veya vandalizme davetiye çıkaracaktır.",
   "options": [
-   "engellemek",
+   "güvenlik önlemiyle engellemek",
    "yol açmak/davetiye çıkarmak",
-   "çağırmak",
+   "konukları yemeğe çağırmak (davet)",
    "davet etmek"
   ],
   "answer": 1,
@@ -5960,9 +5960,9 @@
   "tr": "Karmaşık bir yabancı dilde ustalaşmak, yıllarca süren adanmış günlük pratik gerektirir.",
   "options": [
    "usta",
-   "hükmetmek",
+   "zorla hükmetmek",
    "hâkim olmak/ustalaşmak",
-   "öğretmek"
+   "sınıfta öğrencilere öğretmek"
   ],
   "answer": 2,
   "clue_tr": "'master a foreign language' yabancı dilde ustalaşmak demektir; isim olan 'usta' fiil konumuna uymaz."
@@ -5976,7 +5976,7 @@
   "tr": "Sendika temsilcileri, maaş artışları ve sağlık sigortasını içeren cömert bir toplu anlaşmayı kabul etti.",
   "options": [
    "toplu anlaşma",
-   "kargo kutusu",
+   "kargo kutusu (koli)",
    "paket",
    "posta göndermek"
   ],
@@ -5991,7 +5991,7 @@
   "en": "Tourism in the Mediterranean region usually peaks during the warm summer months of July and August.",
   "tr": "Akdeniz bölgesindeki turizm genellikle temmuz ve ağustosun sıcak yaz aylarında doruğa ulaşır.",
   "options": [
-   "azalmak",
+   "kışın azalmak (düşüş)",
    "zirve",
    "dağ tepesi",
    "doruğa ulaşmak"
@@ -6042,7 +6042,7 @@
    "küresel",
    "kutupsal",
    "tamamen zıt",
-   "soğuk/buzul"
+   "buzul/kar"
   ],
   "answer": 2,
   "clue_tr": "'polar views' taban tabana zıt görüşler anlamına gelir; coğrafi 'kutupsal' anlamı buraya uymaz."
@@ -6058,7 +6058,7 @@
    "duruş",
    "tavır/tutum",
    "fiziksel pozisyon",
-   "hareket"
+   "bedensel hareket"
   ],
   "answer": 1,
   "clue_tr": "'foreign posture' dış tutum/tavır anlamına gelir; fiziksel 'duruş' buraya uymaz."
@@ -6071,8 +6071,8 @@
   "en": "Organic vegetables are sold at a premium because their production requires more labor and care.",
   "tr": "Organik sebzeler, üretimleri daha fazla emek ve özen gerektirdiği için yüksek fiyattan satılmaktadır.",
   "options": [
-   "ucuzluk",
-   "sigorta ücreti",
+   "mevsimlik ucuzluk (indirim)",
+   "aylık sigorta ücreti (poliçe)",
    "yüksek kalite/fiyat",
    "prim"
   ],
@@ -6087,10 +6087,10 @@
   "en": "The dramatic rise in global oil prices prompted the board to adjust their annual budget.",
   "tr": "Küresel petrol fiyatlarındaki çarpıcı artış, yönetim kurulunu yıllık bütçelerini ayarlamaya teşvik etti.",
   "options": [
-   "çabuk",
+   "çabuk/vaktinde (zamanlama)",
    "teşvik etmek/neden olmak",
    "hızlı",
-   "ertelemek"
+   "bütçe toplantısını ertelemek"
   ],
   "answer": 1,
   "clue_tr": "Fiil olarak 'prompted' teşvik etmek veya bir şeye yol açmak demektir; 'hızlı' sıfatı buraya uymaz."
@@ -6122,7 +6122,7 @@
    "kayıt yaptırmak",
    "fark etmek/göstermek",
    "kaydolmak",
-   "unutmak"
+   "kısa sürede unutmak (hafıza)"
   ],
   "answer": 1,
   "clue_tr": "Yüzün duygu 'göstermesi/yansıtması' kastedilmiştir; kayıt olmak anlamındaki 'kaydolmak' buraya uymaz."
@@ -6135,10 +6135,10 @@
   "en": "After a brief technical delay, the scientific experiment will resume at nine tomorrow morning.",
   "tr": "Kısa bir teknik gecikmenin ardından, bilimsel deney yarın sabah saat dokuzda kaldığı yerden devam edecek.",
   "options": [
-   "iş başvurusu",
+   "iş başvurusu (belge)",
    "özgeçmiş",
    "kaldığı yerden devam etmek",
-   "sonlandırmak"
+   "deneyi sonlandırmak"
   ],
   "answer": 2,
   "clue_tr": "Eylem olarak 'resume' kaldığı yerden devam etmek demektir; isim olan 'özgeçmiş' buraya uymaz."
@@ -6152,8 +6152,8 @@
   "tr": "Derin ormandaki sessiz kulübe, yorgun yazar için mükemmel bir sığınak sağladı.",
   "options": [
    "inziva/sığınak",
-   "kaçmak",
-   "savaş meydanı",
+   "tehlikeden kaçmak",
+   "kanlı savaş meydanı",
    "geri çekilmek"
   ],
   "answer": 0,
@@ -6168,7 +6168,7 @@
   "tr": "Dünya, Güneş etrafındaki bir tam dönüşünü yaklaşık üç yüz altmış beş günde tamamlar.",
   "options": [
    "devrim",
-   "ayaklanma",
+   "halk ayaklanması",
    "gelişim",
    "dönüş/devir"
   ],
@@ -6184,9 +6184,9 @@
   "tr": "Genç diplomat, her iki ülkenin de yararına olan bir anlaşmayı güvence altına almayı/elde etmeyi başardı.",
   "options": [
    "güvenli",
-   "kilitlemek",
+   "kapıyı kilitlemek (emniyet)",
    "elde etmek/sağlamak",
-   "korumak"
+   "sınırları özenle korumak"
   ],
   "answer": 2,
   "clue_tr": "'secure an agreement' bir anlaşmayı elde etmek/güvenceye almak demektir; sıfat olan 'güvenli' buraya uymaz."
@@ -6199,10 +6199,10 @@
   "en": "Undercover police officers were ordered to shadow the suspicious man throughout his visit.",
   "tr": "Gizli polis memurlarına, şüpheli adamı ziyareti boyunca takip etmeleri emredildi.",
   "options": [
-   "gölgelemek",
+   "ışığı gölgelemek",
    "takip etmek",
    "gölge",
-   "karanlık"
+   "zifiri karanlık"
   ],
   "answer": 1,
   "clue_tr": "Eylem olarak 'shadow' birini gizlice takip etmek demektir; isim olan 'gölge' buraya uymaz."
@@ -6215,8 +6215,8 @@
   "en": "Media outlets have immense power to shape public opinion during democratic elections.",
   "tr": "Medya kuruluşları, demokratik seçimler sırasında kamuoyunu şekillendirmek için muazzam bir güce sahiptir.",
   "options": [
-   "biçim",
-   "çizmek",
+   "dış biçim (geometri)",
+   "taslak resim çizmek",
    "şekillendirmek",
    "şekil"
   ],
@@ -6232,9 +6232,9 @@
   "tr": "Araba anahtarlarını ofiste bıraktığı aniden aklına geldi (ani farkındalık uyandırdı).",
   "options": [
    "ani farkındalık uyandırmak",
-   "iş bırakmak",
+   "iş bırakmak (grev)",
    "grev/vurmak",
-   "çatışmak"
+   "silahlı çatışmak"
   ],
   "answer": 0,
   "clue_tr": "'it suddenly struck her' aniden aklına gelmek/fark etmek demektir; 'grev' veya darbe vurmak buraya uymaz."
@@ -6248,8 +6248,8 @@
   "tr": "Uzun konuşma güzelce sunuldu ancak gerçek bir özden veya politika önerilerinden yoksundu.",
   "options": [
    "önem/öz",
-   "zenginlik",
-   "kimyasal ürün",
+   "mülk",
+   "kimya",
    "madde"
   ],
   "answer": 0,
@@ -6264,8 +6264,8 @@
   "tr": "Sürücü, herhangi bir ciddi yaralanmaya maruz kalmadan (zarar görmeden) kazadan kurtulduğu için inanılmaz derecede şanslıydı.",
   "options": [
    "zarar görmek/uğramak",
-   "korumak",
-   "desteklemek",
+   "kazadan özenle korumak",
+   "maddi olarak desteklemek",
    "sürdürmek"
   ],
   "answer": 0,
@@ -6279,10 +6279,10 @@
   "en": "The laboratory analysis detected only trace amounts of the chemical inside the water sample.",
   "tr": "Laboratuvar analizi, su örneğinin içinde yalnızca çok az miktarda kimyasal tespit etti.",
   "options": [
-   "izlemek",
+   "uzaktan izlemek",
    "çok az miktar",
    "iz",
-   "ipucu"
+   "suç ipucu"
   ],
   "answer": 1,
   "clue_tr": "'trace amounts' çok az/eser miktarda demektir; isim/fiil olan 'iz' anlamı buraya uymaz."
@@ -6295,9 +6295,9 @@
   "en": "We hope our increased investments will translate into better educational opportunities for children.",
   "tr": "Artan yatırımlarımızın, çocuklar için daha iyi eğitim fırsatlarına dönüşmesini umuyoruz.",
   "options": [
-   "tercüme etmek",
+   "başka dile tercüme etmek",
    "dönüşmek/sonuçlanmak",
-   "açıklamak",
+   "ayrıntılı olarak açıklamak",
    "çevirmek"
   ],
   "answer": 1,
@@ -6313,8 +6313,8 @@
   "options": [
    "duruşma/mahkeme",
    "deneme",
-   "yargılama",
-   "ceza davası"
+   "yargı",
+   "dava"
   ],
   "answer": 1,
   "clue_tr": "'free trial version' ücretsiz deneme sürümü demektir; mahkemedeki 'duruşma' buraya uymaz."
@@ -6343,8 +6343,8 @@
   "en": "The temperature must remain uniform throughout the entire baking process for the cake to rise.",
   "tr": "Kekin kabarması için tüm pişirme süreci boyunca sıcaklığın tekdüze (aynı) kalması gerekir.",
   "options": [
-   "farklı",
-   "resmi kıyafet",
+   "farklı/değişken",
+   "iş giysisi",
    "tekdüze/aynı",
    "üniforma"
   ],
@@ -6360,9 +6360,9 @@
   "tr": "Bu kuş türünün kendine has mavi tüyleri tropikal adalara özgüdür.",
   "options": [
    "benzersiz",
-   "tek/nadir",
+   "nadir",
    "özgü/has",
-   "yaygın"
+   "yaygın/olağan"
   ],
   "answer": 2,
   "clue_tr": "'unique to tropical islands' buralara özgü/has demektir; 'benzersiz' anlamı buraya tam oturmaz."
@@ -6376,9 +6376,9 @@
   "tr": "Komite üyeleri, bütçenin nasıl dağıtılması gerektiği konusunda farklı görüşler dile getirdi.",
   "options": [
    "görüş/bakış açısı",
-   "görünüm",
+   "dış fiziksel görünüm",
    "manzara",
-   "bakmak"
+   "pencereden dışarı bakmak"
   ],
   "answer": 0,
   "clue_tr": "'expressed different views' farklı görüşler/bakış açıları demektir; manzara anlamı buraya uymaz."
@@ -6391,8 +6391,8 @@
   "en": "The legal contract becomes completely void if any party fails to sign it before the deadline.",
   "tr": "Taraflardan herhangi biri son tarihten önce imzalamazsa, yasal sözleşme tamamen geçersiz/hükümsüz hale gelir.",
   "options": [
-   "uzay boşluğu",
-   "iptal etmek",
+   "karanlık uzay boşluğu",
+   "sözleşmeyi iptal etmek",
    "geçersiz/hükümsüz",
    "boşluk"
   ],
