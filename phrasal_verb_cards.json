@@ -12539,8 +12539,8 @@
     "verb_form": "looked",
     "tr_sentence": "Geriye baktığında kariyerindeki tüm zor kararları anımsadı.",
     "tr_hi": "Geriye baktığında",
-    "en_full": "When she looked back, she remembered all tough career decisions.",
-    "en_prompt": "When she ___ ___, she remembered all tough career decisions.",
+    "en_full": "When she looked back, she remembered all the tough career decisions.",
+    "en_prompt": "When she ___ ___, she remembered all the tough career decisions.",
     "answer_sense": "geriye bakmak / geçmişi anmak",
     "answer_syn": "reflect, reminisce",
     "distractor_verbs": [
@@ -12555,7 +12555,7 @@
     ],
     "tokens": [
       "When she",
-      "she remembered all tough career decisions"
+      "she remembered all the tough career decisions"
     ],
     "senses": [
       {
@@ -15513,7 +15513,7 @@
     "tr_hi": "gezip tozdu",
     "en_full": "During his gap year, he knocked about several countries in South America.",
     "en_prompt": "During his gap year, he ___ ___ several countries in South America.",
-    "answer_sense": "(bir yerlerde) sürt, gezin",
+    "answer_sense": "(bir yerlerde) sürtmek, gezinmek",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -15531,7 +15531,7 @@
     ],
     "senses": [
       {
-        "tr": "(bir yerlerde) sürten, gezin",
+        "tr": "(bir yerlerde) sürtmek, gezinmek",
         "ex": "",
         "syn": ""
       },
@@ -17328,7 +17328,7 @@
     "tr_hi": "emir yağdırdı",
     "en_full": "The senior supervisor bossed around the new interns all morning.",
     "en_prompt": "The senior supervisor ___ ___ the new interns all morning.",
-    "answer_sense": "sağa sola koştur, emir yağdır",
+    "answer_sense": "emir yağdır, hükmet",
     "answer_syn": "",
     "distractor_verbs": [
       "giggled",
@@ -17346,7 +17346,7 @@
     ],
     "senses": [
       {
-        "tr": "sağa sola koştur, emir yağdır",
+        "tr": "emir yağdır, hükmet",
         "ex": "",
         "syn": ""
       },
@@ -17823,7 +17823,7 @@
     "tr_hi": "emir yağdırdı",
     "en_full": "He ordered around his staff so harshly that two people quit.",
     "en_prompt": "He ___ ___ his staff so harshly that two people quit.",
-    "answer_sense": "emir yağdır, koştur dur",
+    "answer_sense": "emir yağdır, hükmet",
     "answer_syn": "",
     "distractor_verbs": [
       "walked",
@@ -17841,7 +17841,7 @@
     ],
     "senses": [
       {
-        "tr": "emir yağdır, koştur dur",
+        "tr": "emir yağdır, hükmet",
         "ex": "",
         "syn": ""
       },
@@ -17861,7 +17861,7 @@
     "similar": [
       {
         "pv": "boss around",
-        "tr": "sağa sola koşturmak",
+        "tr": "emir yağdırmak, hükmetmek",
         "diff": ""
       },
       {
@@ -18226,7 +18226,7 @@
     "similar": [
       {
         "pv": "boss around",
-        "tr": "sağa sola koşturmak",
+        "tr": "emir yağdırmak, hükmetmek",
         "diff": ""
       },
       {
@@ -21096,7 +21096,7 @@
     "tr_hi": "aşındırdı",
     "en_full": "Acidic rainwater ate away the decorative iron fence over many decades.",
     "en_prompt": "Acidic rainwater ___ ___ the decorative iron fence over many decades.",
-    "answer_sense": "kemir, aşındır, oy",
+    "answer_sense": "kemirmek, aşındırmak, oymak",
     "answer_syn": "",
     "distractor_verbs": [
       "bit",
@@ -21114,7 +21114,7 @@
     ],
     "senses": [
       {
-        "tr": "kemir, aşındır, oy",
+        "tr": "kemirmek, aşındırmak, oymak",
         "ex": "",
         "syn": ""
       },
@@ -24290,7 +24290,7 @@
     "tr_hi": "üzerine abandı",
     "en_full": "The storm bore down on the coastal town.",
     "en_prompt": "The storm ___ ___ on the coastal town.",
-    "answer_sense": "üstüne yüklenmek, bastırmak",
+    "answer_sense": "üzerine gelmek, tehditkâr biçimde yaklaşmak",
     "answer_syn": "",
     "distractor_verbs": [
       "slept",
@@ -24308,7 +24308,7 @@
     ],
     "senses": [
       {
-        "tr": "üstüne yüklenmek, bastırmak",
+        "tr": "üzerine gelmek, tehditkâr biçimde yaklaşmak",
         "ex": "",
         "syn": ""
       }
@@ -38793,13 +38793,7 @@
         "syn": ""
       }
     ],
-    "family": [
-      {
-        "pv": "black out (power)",
-        "tr": "elektrik kesilmek / kararmak",
-        "ex": ""
-      }
-    ],
+    "family": [],
     "similar": [
       {
         "pv": "pass out",
@@ -50231,7 +50225,7 @@
     "tr_hi": "karşı tartılacak",
     "en_full": "All the financial risks will be weighed against the benefits.",
     "en_prompt": "All the financial risks will be ___ ___ the benefits.",
-    "answer_sense": "aleyhine tart; -e karşı değerlendir",
+    "answer_sense": "karşılaştırıp tart; -e karşı değerlendir",
     "answer_syn": "",
     "distractor_verbs": [
       "guarded",
@@ -50249,7 +50243,7 @@
     ],
     "senses": [
       {
-        "tr": "aleyhine tart; -e karşı değerlendir",
+        "tr": "karşılaştırıp tart; -e karşı değerlendir",
         "ex": "",
         "syn": ""
       }
@@ -52043,7 +52037,7 @@
     "level": "B2",
     "freq": 3,
     "verb_form": "tagged",
-    "tr_sentence": "Küçük kardeşimiz alışveriş gezimize peşimize takıldı.",
+    "tr_sentence": "Küçük kardeşimiz alışveriş gezimizde peşimize takıldı.",
     "tr_hi": "peşimize takıldı",
     "en_full": "Our little brother tagged along on our shopping trip.",
     "en_prompt": "Our little brother ___ ___ on our shopping trip.",
@@ -64604,7 +64598,7 @@
     ],
     "family": [
       {
-        "pv": "look up",
+        "pv": "look up to",
         "tr": "hayranlık duymak / aramak",
         "ex": "I always look up to my elder sister."
       },
@@ -68427,7 +68421,7 @@
     "level": "C1",
     "freq": 3,
     "verb_form": "penciled",
-    "tr_sentence": "Gelecek Salı günü için toplantıyı geçici olarak programa not ettik.",
+    "tr_sentence": "Gelecek salı günü için toplantıyı geçici olarak programa not ettik.",
     "tr_hi": "geçici olarak programa not ettik",
     "en_full": "We penciled in the meeting for next Tuesday.",
     "en_prompt": "We ___ ___ the meeting for next Tuesday.",
@@ -70174,11 +70168,6 @@
         "pv": "count out",
         "tr": "hariç tutmak",
         "ex": "If it involves swimming, count me out."
-      },
-      {
-        "pv": "fill in",
-        "tr": "doldurmak (form)",
-        "ex": "Fill in your details here."
       }
     ],
     "similar": [
@@ -79315,7 +79304,7 @@
     "en_full": "She tried on the black jacket at the store before buying it.",
     "en_prompt": "She ___ ___ the black jacket at the store before buying it.",
     "answer_sense": "(giysiyi) üzerine denemek",
-    "answer_syn": "yok",
+    "answer_syn": "test the fit",
     "distractor_verbs": [
       "baked",
       "sang",
@@ -79335,7 +79324,7 @@
       {
         "tr": "(giysiyi) üzerine denemek",
         "ex": "Can I try on these shoes in size 38?",
-        "syn": "yok"
+        "syn": "test the fit"
       }
     ],
     "family": [
@@ -79600,7 +79589,7 @@
         "eid": "dawn_on/b",
         "en_full": "Has it ever dawned on you that you talk too much?",
         "en_prompt": "Has it ever ___ ___ you that you talk too much?",
-        "tr_sentence": "Çok konuştuğun hiç sana dank etti mi?",
+        "tr_sentence": "Çok konuştuğun hiç dank etti mi sana?",
         "tr_hi": "dank etti mi",
         "verb_form": "dawned",
         "distractor_verbs": [
@@ -84100,7 +84089,7 @@
     "tr_hi": "istemeye istemeye uzattı",
     "en_full": "He reluctantly forked over the cash to the mechanic.",
     "en_prompt": "He reluctantly ___ ___ the cash to the mechanic.",
-    "answer_sense": "(parayı) istemeye istemeye ödemek, sökülmek",
+    "answer_sense": "(parayı) istemeye istemeye ödemek, para dökmek",
     "answer_syn": "hand over money",
     "distractor_verbs": [
       "painted",
@@ -84118,7 +84107,7 @@
     ],
     "senses": [
       {
-        "tr": "(parayı) istemeye istemeye ödemek, sökülmek",
+        "tr": "(parayı) istemeye istemeye ödemek, para dökmek",
         "ex": "I had to fork over fifty dollars for a parking ticket.",
         "syn": "cough up"
       }
@@ -94762,7 +94751,7 @@
     "tr_hi": "bilgi saklama",
     "en_full": "I know you have the answer, so don't hold out on me.",
     "en_prompt": "I know you have the answer, so don't ___ ___ me.",
-    "answer_sense": "(bilgiyi) sakla, esirge, çıtlatma",
+    "answer_sense": "(bilgiyi) sakla, esirge",
     "answer_syn": "",
     "distractor_verbs": [
       "bake",
@@ -94783,7 +94772,7 @@
     ],
     "senses": [
       {
-        "tr": "(bilgiyi) sakla, esirge, çıtlatma",
+        "tr": "(bilgiyi) sakla, esirge",
         "ex": "",
         "syn": ""
       }
@@ -95428,8 +95417,8 @@
     ],
     "similar": [
       {
-        "pv": "be transferred to",
-        "tr": "-e nakledilmek",
+        "pv": "pass on to",
+        "tr": "-e geçmek, bulaşmak",
         "diff": ""
       }
     ],
@@ -95851,7 +95840,7 @@
     "similar": [
       {
         "pv": "associate with",
-        "tr": "-le ilişkilendirmek; -le takılmak",
+        "tr": "-le haşır neşir olmak; -le takılmak",
         "diff": ""
       }
     ],
@@ -96948,7 +96937,7 @@
     "tr_hi": "ikna oldu",
     "en_full": "After much discussion, he eventually came round to our point of view.",
     "en_prompt": "After much discussion, he eventually ___ ___ our point of view.",
-    "answer_sense": "(fikre) yavaş yavaş ısın, gel",
+    "answer_sense": "(fikre) yavaş yavaş ısınmak, gelmek",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -96966,7 +96955,7 @@
     ],
     "senses": [
       {
-        "tr": "(fikre) yavaş yavaş ısın, gel",
+        "tr": "(fikre) yavaş yavaş ısınmak, gelmek",
         "ex": "",
         "syn": ""
       }
@@ -97814,7 +97803,7 @@
     "similar": [
       {
         "pv": "associate with",
-        "tr": "-le ilişkilendirmek; -le takılmak",
+        "tr": "-le haşır neşir olmak; -le takılmak",
         "diff": ""
       }
     ],
@@ -99883,14 +99872,14 @@
       },
       {
         "pv": "fork out",
-        "tr": "bayılmak / para saçmak",
+        "tr": "istemeye istemeye para ödemek / para dökmek",
         "ex": "I forked out a lot of money for these shoes."
       }
     ],
     "similar": [
       {
         "pv": "fork over",
-        "tr": "sökülmek (para)",
+        "tr": "zorla vermek / pamuk eller cebe (para)",
         "diff": "Fork over baskı veya tehdit altında vermeyi vurgular."
       }
     ],
@@ -101049,11 +101038,11 @@
     "level": "C1",
     "freq": 3,
     "verb_form": "jacked",
-    "tr_sentence": "Açgözlü tüccarlar kriz sırasında fiyatlarını aşırı fırlattılar.",
-    "tr_hi": "fiyatlarını aşırı fırlattılar",
+    "tr_sentence": "Açgözlü tüccarlar kriz sırasında fiyatlarını fahiş biçimde artırdılar.",
+    "tr_hi": "fiyatlarını fahiş biçimde artırdılar",
     "en_full": "The greedy merchants jacked up their prices during the crisis.",
     "en_prompt": "The greedy merchants ___ ___ their prices during the crisis.",
-    "answer_sense": "(fiyatı/maliyeti) fırlatmak",
+    "answer_sense": "(fiyatı/maliyeti) fahiş artırmak",
     "answer_syn": "raise sharply",
     "distractor_verbs": [
       "baked",
@@ -101071,7 +101060,7 @@
     ],
     "senses": [
       {
-        "tr": "(fiyatı/maliyeti) fırlatmak",
+        "tr": "(fiyatı/maliyeti) fahiş artırmak",
         "ex": "Hotels jack up prices during holiday seasons.",
         "syn": "increase sharply"
       },
@@ -101132,8 +101121,8 @@
         "eid": "jack_up/a",
         "en_full": "The airline jacked up ticket prices before the festival.",
         "en_prompt": "The airline ___ ___ ticket prices before the festival.",
-        "tr_sentence": "Havayolu şirketi festivalden önce bilet fiyatlarını fırlattı.",
-        "tr_hi": "bilet fiyatlarını fırlattı",
+        "tr_sentence": "Havayolu şirketi festivalden önce bilet fiyatlarını fahiş biçimde artırdı.",
+        "tr_hi": "bilet fiyatlarını fahiş biçimde artırdı",
         "verb_form": "jacked",
         "distractor_verbs": [
           "baked",
@@ -101149,8 +101138,8 @@
         "eid": "jack_up/b",
         "en_full": "Landlords are jacking up rents across the city again.",
         "en_prompt": "Landlords are ___ ___ rents across the city again.",
-        "tr_sentence": "Ev sahipleri şehir genelinde kiraları yine fırlatıyor.",
-        "tr_hi": "kiraları yine fırlatıyor",
+        "tr_sentence": "Ev sahipleri şehir genelinde kiraları yine fahiş biçimde artırıyor.",
+        "tr_hi": "kiraları yine fahiş biçimde artırıyor",
         "verb_form": "jacking",
         "distractor_verbs": [
           "baking",
@@ -103342,7 +103331,7 @@
       },
       {
         "pv": "happen upon",
-        "tr": "rast gele denk gelmek",
+        "tr": "rast gelmek / denk gelmek",
         "diff": ""
       }
     ],
@@ -108055,7 +108044,7 @@
     ],
     "similar": [
       {
-        "pv": "cashing in",
+        "pv": "cash in",
         "tr": "fırsatı nakde çevirmek"
       },
       {
@@ -117867,8 +117856,8 @@
     "level": "B1",
     "freq": 3,
     "verb_form": "called",
-    "tr_sentence": "Hemşire bekleme salonunda onun adını seslendi.",
-    "tr_hi": "seslendi",
+    "tr_sentence": "Hemşire bekleme salonunda onun adını yüksek sesle okudu.",
+    "tr_hi": "yüksek sesle okudu",
     "en_full": "The nurse called out his name in the waiting room.",
     "en_prompt": "The nurse ___ ___ his name in the waiting room.",
     "answer_sense": "yüksek sesle seslenmek",
@@ -119488,7 +119477,7 @@
     "tr_hi": "yüzleşmeli",
     "en_full": "He must face up to his problems instead of ignoring them.",
     "en_prompt": "He must ___ ___ his problems instead of ignoring them.",
-    "answer_sense": "-e yüzleşmek, kabullenmek",
+    "answer_sense": "-le yüzleşmek, kabullenmek",
     "answer_syn": "confront",
     "distractor_verbs": [
       "paint",
@@ -119506,7 +119495,7 @@
     ],
     "senses": [
       {
-        "tr": "-e yüzleşmek, kabullenmek",
+        "tr": "-le yüzleşmek, kabullenmek",
         "ex": "You have to face up to the facts.",
         "syn": "confront"
       }
