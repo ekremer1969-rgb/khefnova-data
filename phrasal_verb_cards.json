@@ -7300,6 +7300,11 @@
         "tr": "(ısı/ışık/ses) yaymak",
         "ex": "The old heater gives out very little warmth.",
         "syn": "emit, radiate"
+      },
+      {
+        "tr": "tükenmek, bitmek",
+        "ex": "Our food supplies finally gave out.",
+        "syn": "run out"
       }
     ],
     "family": [
@@ -14988,7 +14993,7 @@
     "tr_hi": "neden oldu",
     "en_full": "The new economic reforms brought about significant improvements in the country.",
     "en_prompt": "The new economic reforms ___ ___ significant improvements in the country.",
-    "answer_sense": "(yol aç) gerçekleştir, neden ol",
+    "answer_sense": "(yol açmak) gerçekleştirmek, neden olmak",
     "answer_syn": "",
     "distractor_verbs": [
       "carried",
@@ -15006,7 +15011,7 @@
     ],
     "senses": [
       {
-        "tr": "(yol aç) gerçekleştir, neden ol",
+        "tr": "(yol açmak) gerçekleştirmek, neden olmak",
         "ex": "",
         "syn": ""
       },
@@ -15114,7 +15119,7 @@
     "tr_hi": "meydana geldiğini",
     "en_full": "Can you explain how this unexpected situation came about so quickly?",
     "en_prompt": "Can you explain how this unexpected situation ___ ___ so quickly?",
-    "answer_sense": "(nasıl) ol, meydana gel",
+    "answer_sense": "(nasıl) olmak, meydana gelmek",
     "answer_syn": "",
     "distractor_verbs": [
       "brought",
@@ -15132,7 +15137,7 @@
     ],
     "senses": [
       {
-        "tr": "(nasıl) ol, meydana gel",
+        "tr": "(nasıl) olmak, meydana gelmek",
         "ex": "",
         "syn": ""
       },
@@ -15224,7 +15229,7 @@
     "tr_hi": "girişti",
     "en_full": "She went about her daily duties with great enthusiasm.",
     "en_prompt": "She ___ ___ her daily duties with great enthusiasm.",
-    "answer_sense": "(işe) giriş, yürüt; dolaş",
+    "answer_sense": "(işe) girişmek, yürütmek; dolaşmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -15242,7 +15247,7 @@
     ],
     "senses": [
       {
-        "tr": "(işe) giriş, yürüt; dolaş",
+        "tr": "(işe) girişmek, yürütmek; dolaşmak",
         "ex": "",
         "syn": ""
       },
@@ -15340,7 +15345,7 @@
     "tr_hi": "koyuldular",
     "en_full": "They set about repairing the damaged roof before the rain started.",
     "en_prompt": "They ___ ___ repairing the damaged roof before the rain started.",
-    "answer_sense": "(işe) koyul, başla; girişimde bulun",
+    "answer_sense": "(işe) koyulmak, başlamak; girişimde bulunmak",
     "answer_syn": "",
     "distractor_verbs": [
       "brought",
@@ -15358,7 +15363,7 @@
     ],
     "senses": [
       {
-        "tr": "(işe) koyul, başla; girişimde bulun",
+        "tr": "(işe) koyulmak, başlamak; girişimde bulunmak",
         "ex": "",
         "syn": ""
       },
@@ -15449,7 +15454,7 @@
     "tr_hi": "gezindi",
     "en_full": "The patient moved about the room slowly after the operation.",
     "en_prompt": "The patient ___ ___ the room slowly after the operation.",
-    "answer_sense": "oradan oraya dolan, kımılda",
+    "answer_sense": "oradan oraya dolanmak, kımıldamak",
     "answer_syn": "",
     "distractor_verbs": [
       "came",
@@ -15467,7 +15472,7 @@
     ],
     "senses": [
       {
-        "tr": "oradan oraya dolan, kımılda",
+        "tr": "oradan oraya dolanmak, kımıldamak",
         "ex": "",
         "syn": ""
       },
@@ -15566,7 +15571,7 @@
     "tr_hi": "aylaklık etti",
     "en_full": "A group of teenagers hung about near the entrance of the shopping mall.",
     "en_prompt": "A group of teenagers ___ ___ near the entrance of the shopping mall.",
-    "answer_sense": "aylaklık et, oyalan, sallan",
+    "answer_sense": "aylaklık etmek, oyalanmak, sallanmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -15584,7 +15589,7 @@
     ],
     "senses": [
       {
-        "tr": "aylaklık et, oyalan, sallan",
+        "tr": "aylaklık etmek, oyalanmak, sallanmak",
         "ex": "",
         "syn": ""
       },
@@ -15801,7 +15806,7 @@
     "tr_hi": "tembellik etti",
     "en_full": "Instead of studying for the exam, he lay about the living room all afternoon.",
     "en_prompt": "Instead of studying for the exam, he ___ ___ the living room all afternoon.",
-    "answer_sense": "ortalıkta sürün; tembellik et",
+    "answer_sense": "ortalıkta sürünmek; tembellik etmek",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -15819,7 +15824,7 @@
     ],
     "senses": [
       {
-        "tr": "ortalıkta sürün; tembellik et",
+        "tr": "ortalıkta sürünmek; tembellik etmek",
         "ex": "",
         "syn": ""
       },
@@ -15924,7 +15929,7 @@
     "tr_hi": "yayıldı",
     "en_full": "News of the manager's sudden resignation quickly got about the office.",
     "en_prompt": "News of the manager's sudden resignation quickly ___ ___ the office.",
-    "answer_sense": "(haber) yayıl; gezip dolaş",
+    "answer_sense": "(haber) yayılmak; gezip dolaşmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -15942,7 +15947,7 @@
     ],
     "senses": [
       {
-        "tr": "(haber) yayıl; gezip dolaş",
+        "tr": "(haber) yayılmak; gezip dolaşmak",
         "ex": "",
         "syn": ""
       },
@@ -16047,7 +16052,7 @@
     "tr_hi": "söylentiler yaydı",
     "en_full": "Someone put about false rumors regarding the company's financial state.",
     "en_prompt": "Someone ___ ___ false rumors regarding the company's financial state.",
-    "answer_sense": "(söylenti) yay, dağıt",
+    "answer_sense": "(söylenti) yaymak, dağıtmak",
     "answer_syn": "",
     "distractor_verbs": [
       "ironed",
@@ -16065,7 +16070,7 @@
     ],
     "senses": [
       {
-        "tr": "(söylenti) yay, dağıt",
+        "tr": "(söylenti) yaymak, dağıtmak",
         "ex": "",
         "syn": ""
       },
@@ -16160,7 +16165,7 @@
     "tr_hi": "devam etti",
     "en_full": "The board went ahead with the construction project despite local objections.",
     "en_prompt": "The board ___ ___ with the construction project despite local objections.",
-    "answer_sense": "başla, devam et; öne geç",
+    "answer_sense": "başlamak, devam etmek; öne geçmek",
     "answer_syn": "",
     "distractor_verbs": [
       "looked",
@@ -16178,7 +16183,7 @@
     ],
     "senses": [
       {
-        "tr": "başla, devam et; öne geç",
+        "tr": "başlamak, devam etmek; öne geçmek",
         "ex": "",
         "syn": ""
       },
@@ -16288,7 +16293,7 @@
     "tr_hi": "öne geçmek",
     "en_full": "She worked overtime every weekend to get ahead in her career.",
     "en_prompt": "She worked overtime every weekend to ___ ___ in her career.",
-    "answer_sense": "öne geç, ilerle, sivril",
+    "answer_sense": "öne geçmek, ilerlemek, sivrilmek",
     "answer_syn": "",
     "distractor_verbs": [
       "sing",
@@ -16306,7 +16311,7 @@
     ],
     "senses": [
       {
-        "tr": "öne geç, ilerle, sivril",
+        "tr": "öne geçmek, ilerlemek, sivrilmek",
         "ex": "",
         "syn": ""
       },
@@ -16411,7 +16416,7 @@
     "tr_hi": "ilerledi",
     "en_full": "The negotiations moved ahead smoothly after both parties reached a compromise.",
     "en_prompt": "The negotiations ___ ___ smoothly after both parties reached a compromise.",
-    "answer_sense": "ileri git, ilerle",
+    "answer_sense": "ileri gitmek, ilerlemek",
     "answer_syn": "",
     "distractor_verbs": [
       "read",
@@ -16429,7 +16434,7 @@
     ],
     "senses": [
       {
-        "tr": "ileri git, ilerle",
+        "tr": "ileri gitmek, ilerlemek",
         "ex": "",
         "syn": ""
       },
@@ -16534,7 +16539,7 @@
     "tr_hi": "azimle sürdürdü",
     "en_full": "The government pushed ahead with economic reforms despite widespread criticism.",
     "en_prompt": "The government ___ ___ with economic reforms despite widespread criticism.",
-    "answer_sense": "(azimle) ilerle, sür",
+    "answer_sense": "(azimle) ilerlemek, sürmek",
     "answer_syn": "",
     "distractor_verbs": [
       "planned",
@@ -16552,7 +16557,7 @@
     ],
     "senses": [
       {
-        "tr": "(azimle) ilerle, sür",
+        "tr": "(azimle) ilerlemek, sürmek",
         "ex": "",
         "syn": ""
       },
@@ -16665,7 +16670,7 @@
     "tr_hi": "önceden plan yapar",
     "en_full": "Successful entrepreneurs always plan ahead to minimize potential financial risks.",
     "en_prompt": "Successful entrepreneurs always ___ ___ to minimize potential financial risks.",
-    "answer_sense": "önceden planla, ileriyi düşün",
+    "answer_sense": "önceden planlamak, ileriyi düşünmek",
     "answer_syn": "",
     "distractor_verbs": [
       "paint",
@@ -16683,7 +16688,7 @@
     ],
     "senses": [
       {
-        "tr": "önceden planla, ileriyi düşün",
+        "tr": "önceden planlamak, ileriyi düşünmek",
         "ex": "",
         "syn": ""
       },
@@ -16776,7 +16781,7 @@
     "tr_hi": "İleriyi düşünmeli",
     "en_full": "We must look ahead and anticipate upcoming changes in the global market.",
     "en_prompt": "We must ___ ___ and anticipate upcoming changes in the global market.",
-    "answer_sense": "ileriyi düşün, geleceğe bak",
+    "answer_sense": "ileriyi düşünmek, geleceğe bakmak",
     "answer_syn": "",
     "distractor_verbs": [
       "paint",
@@ -16794,7 +16799,7 @@
     ],
     "senses": [
       {
-        "tr": "ileriyi düşün, geleceğe bak",
+        "tr": "ileriyi düşünmek, geleceğe bakmak",
         "ex": "",
         "syn": ""
       },
@@ -16902,7 +16907,7 @@
     "tr_hi": "hızla ilerledi",
     "en_full": "The company forged ahead with its expansion plans despite the economic downturn.",
     "en_prompt": "The company ___ ___ with its expansion plans despite the economic downturn.",
-    "answer_sense": "hızla ilerle, öne fırla",
+    "answer_sense": "hızla ilerlemek, öne fırlamak",
     "answer_syn": "",
     "distractor_verbs": [
       "thought",
@@ -16920,7 +16925,7 @@
     ],
     "senses": [
       {
-        "tr": "hızla ilerle, öne fırla",
+        "tr": "hızla ilerlemek, öne fırlamak",
         "ex": "",
         "syn": ""
       },
@@ -17008,7 +17013,7 @@
     "tr_hi": "kararlılıkla sürdürdü",
     "en_full": "Scientists pressed ahead with the clinical trials despite initial difficulties.",
     "en_prompt": "Scientists ___ ___ with the clinical trials despite initial difficulties.",
-    "answer_sense": "kararlılıkla sürdür, devam et",
+    "answer_sense": "kararlılıkla sürdürmek, devam etmek",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -17026,7 +17031,7 @@
     ],
     "senses": [
       {
-        "tr": "kararlılıkla sürdür, devam et",
+        "tr": "kararlılıkla sürdürmek, devam etmek",
         "ex": "",
         "syn": ""
       },
@@ -17134,7 +17139,7 @@
     "tr_hi": "önüne geçti",
     "en_full": "The marathon runner pulled ahead of her competitors in the final kilometer.",
     "en_prompt": "The marathon runner ___ ___ of her competitors in the final kilometer.",
-    "answer_sense": "(yarışta) öne geç, açıl",
+    "answer_sense": "(yarışta) öne geçmek, açılmak",
     "answer_syn": "",
     "distractor_verbs": [
       "looked",
@@ -17152,7 +17157,7 @@
     ],
     "senses": [
       {
-        "tr": "(yarışta) öne geç, açıl",
+        "tr": "(yarışta) öne geçmek, açılmak",
         "ex": "",
         "syn": ""
       },
@@ -17256,7 +17261,7 @@
     "tr_hi": "ileriyi düşünür",
     "en_full": "Good chess players always think ahead before making their next move.",
     "en_prompt": "Good chess players always ___ ___ before making their next move.",
-    "answer_sense": "ileriyi düşün, önceden hesapla",
+    "answer_sense": "ileriyi düşünmek, önceden hesaplamak",
     "answer_syn": "",
     "distractor_verbs": [
       "run",
@@ -17274,7 +17279,7 @@
     ],
     "senses": [
       {
-        "tr": "ileriyi düşün, önceden hesapla",
+        "tr": "ileriyi düşünmek, önceden hesaplamak",
         "ex": "",
         "syn": ""
       },
@@ -17382,7 +17387,7 @@
     "tr_hi": "herkese sordum",
     "en_full": "I asked around to see if anyone had found my missing notebook.",
     "en_prompt": "I ___ ___ to see if anyone had found my missing notebook.",
-    "answer_sense": "(herkese) sor, soruştur",
+    "answer_sense": "(herkese) sormak, soruşturmak",
     "answer_syn": "",
     "distractor_verbs": [
       "yawned",
@@ -17400,7 +17405,7 @@
     ],
     "senses": [
       {
-        "tr": "(herkese) sor, soruştur",
+        "tr": "(herkese) sormak, soruşturmak",
         "ex": "",
         "syn": ""
       },
@@ -17498,7 +17503,7 @@
     "tr_hi": "emir yağdırdı",
     "en_full": "The senior supervisor bossed around the new interns all morning.",
     "en_prompt": "The senior supervisor ___ ___ the new interns all morning.",
-    "answer_sense": "emir yağdır, hükmet",
+    "answer_sense": "emir yağdırmak, hükmetmek",
     "answer_syn": "",
     "distractor_verbs": [
       "giggled",
@@ -17516,7 +17521,7 @@
     ],
     "senses": [
       {
-        "tr": "emir yağdır, hükmet",
+        "tr": "emir yağdırmak, hükmetmek",
         "ex": "",
         "syn": ""
       },
@@ -17615,7 +17620,7 @@
     "tr_hi": "ayılttı",
     "en_full": "The paramedics brought around the unconscious driver after a few minutes.",
     "en_prompt": "The paramedics ___ ___ the unconscious driver after a few minutes.",
-    "answer_sense": "(bayılanı) ayılt; ikna et",
+    "answer_sense": "(bayılanı) ayıltmak; ikna etmek",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -17633,7 +17638,7 @@
     ],
     "senses": [
       {
-        "tr": "(bayılanı) ayılt; ikna et",
+        "tr": "(bayılanı) ayıltmak; ikna etmek",
         "ex": "",
         "syn": ""
       },
@@ -17741,7 +17746,7 @@
     "tr_hi": "boş boş takıldı",
     "en_full": "The teenagers fooled around in the park instead of doing their homework.",
     "en_prompt": "The teenagers ___ ___ in the park instead of doing their homework.",
-    "answer_sense": "boş boş takıl, dalga geç",
+    "answer_sense": "boş boş takılmak, dalga geçmek",
     "answer_syn": "",
     "distractor_verbs": [
       "came",
@@ -17759,7 +17764,7 @@
     ],
     "senses": [
       {
-        "tr": "boş boş takıl, dalga geç",
+        "tr": "boş boş takılmak, dalga geçmek",
         "ex": "",
         "syn": ""
       },
@@ -17857,7 +17862,7 @@
     "tr_hi": "tartıştı",
     "en_full": "The board members kicked around several strategies during the afternoon meeting.",
     "en_prompt": "The board members ___ ___ several strategies during the afternoon meeting.",
-    "answer_sense": "(fikri) evir çevir tart; oyala",
+    "answer_sense": "(fikri) evirip çevirip tartmak; oyalamak",
     "answer_syn": "",
     "distractor_verbs": [
       "shivered",
@@ -17875,7 +17880,7 @@
     ],
     "senses": [
       {
-        "tr": "(fikri) evir çevir tart; oyala",
+        "tr": "(fikri) evirip çevirip tartmak; oyalamak",
         "ex": "",
         "syn": ""
       },
@@ -17993,7 +17998,7 @@
     "tr_hi": "emir yağdırdı",
     "en_full": "He ordered around his staff so harshly that two people quit.",
     "en_prompt": "He ___ ___ his staff so harshly that two people quit.",
-    "answer_sense": "emir yağdır, hükmet",
+    "answer_sense": "emir yağdırmak, hükmetmek",
     "answer_syn": "",
     "distractor_verbs": [
       "walked",
@@ -18011,7 +18016,7 @@
     ],
     "senses": [
       {
-        "tr": "emir yağdır, hükmet",
+        "tr": "emir yağdırmak, hükmetmek",
         "ex": "",
         "syn": ""
       },
@@ -18111,7 +18116,7 @@
     "tr_hi": "oyalandılar",
     "en_full": "Instead of studying for the exam, they played around all evening.",
     "en_prompt": "Instead of studying for the exam, they ___ ___ all evening.",
-    "answer_sense": "oyalan, çapkınlık et; kurcala",
+    "answer_sense": "oyalanmak, çapkınlık etmek; kurcalamak",
     "answer_syn": "",
     "distractor_verbs": [
       "showed",
@@ -18129,7 +18134,7 @@
     ],
     "senses": [
       {
-        "tr": "oyalan, çapkınlık et; kurcala",
+        "tr": "oyalanmak, çapkınlık etmek; kurcalamak",
         "ex": "",
         "syn": ""
       },
@@ -18232,7 +18237,7 @@
     "tr_hi": "karıştırdı",
     "en_full": "The journalist poked around in the old library archives for hidden documents.",
     "en_prompt": "The journalist ___ ___ in the old library archives for hidden documents.",
-    "answer_sense": "karıştır, eşele, araştır",
+    "answer_sense": "karıştırmak, eşelemek, araştırmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -18250,7 +18255,7 @@
     ],
     "senses": [
       {
-        "tr": "karıştır, eşele, araştır",
+        "tr": "karıştırmak, eşelemek, araştırmak",
         "ex": "",
         "syn": ""
       },
@@ -18348,7 +18353,7 @@
     "tr_hi": "ezmeye çalıştı",
     "en_full": "The bully pushed around the younger students in the playground.",
     "en_prompt": "The bully ___ ___ the younger students in the playground.",
-    "answer_sense": "ezmeye çalış, zorbalık et",
+    "answer_sense": "ezmeye çalışmak, zorbalık etmek",
     "answer_syn": "",
     "distractor_verbs": [
       "trembled",
@@ -18366,7 +18371,7 @@
     ],
     "senses": [
       {
-        "tr": "ezmeye çalış, zorbalık et",
+        "tr": "ezmeye çalışmak, zorbalık etmek",
         "ex": "",
         "syn": ""
       },
@@ -18479,7 +18484,7 @@
     "tr_hi": "oradan oraya koşturdu",
     "en_full": "The assistants ran around all day trying to prepare the conference room.",
     "en_prompt": "The assistants ___ ___ all day trying to prepare the conference room.",
-    "answer_sense": "oradan oraya koştur",
+    "answer_sense": "oradan oraya koşturmak",
     "answer_syn": "",
     "distractor_verbs": [
       "sang",
@@ -18497,7 +18502,7 @@
     ],
     "senses": [
       {
-        "tr": "oradan oraya koştur",
+        "tr": "oradan oraya koşturmak",
         "ex": "",
         "syn": ""
       },
@@ -18601,7 +18606,7 @@
     "tr_hi": "önüne gelenle yattı",
     "en_full": "He slept around during his youth before deciding to settle down.",
     "en_prompt": "He ___ ___ during his youth before deciding to settle down.",
-    "answer_sense": "önüne gelenle yat",
+    "answer_sense": "önüne gelenle yatmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -18619,7 +18624,7 @@
     ],
     "senses": [
       {
-        "tr": "önüne gelenle yat",
+        "tr": "önüne gelenle yatmak",
         "ex": "",
         "syn": ""
       },
@@ -18715,7 +18720,7 @@
     "tr_hi": "oralarda takıldılar",
     "en_full": "They stuck around after the concert to meet the band members.",
     "en_prompt": "They ___ ___ after the concert to meet the band members.",
-    "answer_sense": "oralarda takıl, bekle",
+    "answer_sense": "oralarda takılmak, beklemek",
     "answer_syn": "",
     "distractor_verbs": [
       "passed",
@@ -18733,7 +18738,7 @@
     ],
     "senses": [
       {
-        "tr": "oralarda takıl, bekle",
+        "tr": "oralarda takılmak, beklemek",
         "ex": "",
         "syn": ""
       },
@@ -18841,7 +18846,7 @@
     "tr_hi": "para savurdu",
     "en_full": "He threw around money at the club as if he were a billionaire.",
     "en_prompt": "He ___ ___ money at the club as if he were a billionaire.",
-    "answer_sense": "(para/laf) savur; ortalığa saç",
+    "answer_sense": "(para/laf) savurmak; ortalığa saçmak",
     "answer_syn": "",
     "distractor_verbs": [
       "spent",
@@ -18859,7 +18864,7 @@
     ],
     "senses": [
       {
-        "tr": "(para/laf) savur; ortalığa saç",
+        "tr": "(para/laf) savurmak; ortalığa saçmak",
         "ex": "",
         "syn": ""
       },
@@ -18958,7 +18963,7 @@
     "tr_hi": "boşuna bekledik",
     "en_full": "We waited around in the lobby for two hours for the manager to arrive.",
     "en_prompt": "We ___ ___ in the lobby for two hours for the manager to arrive.",
-    "answer_sense": "boşuna bekle, oyalan",
+    "answer_sense": "boşuna beklemek, oyalanmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -18976,7 +18981,7 @@
     ],
     "senses": [
       {
-        "tr": "boşuna bekle, oyalan",
+        "tr": "boşuna beklemek, oyalanmak",
         "ex": "",
         "syn": ""
       },
@@ -19080,7 +19085,7 @@
     "tr_hi": "etrafından dolandı",
     "en_full": "The engineering team worked around the software bug to launch the app on time.",
     "en_prompt": "The engineering team ___ ___ the software bug to launch the app on time.",
-    "answer_sense": "(engeli) etrafından dolan, çöz",
+    "answer_sense": "(engeli) etrafından dolanmak, çözmek",
     "answer_syn": "",
     "distractor_verbs": [
       "pushed",
@@ -19098,7 +19103,7 @@
     ],
     "senses": [
       {
-        "tr": "(engeli) etrafından dolan, çöz",
+        "tr": "(engeli) etrafından dolanmak, çözmek",
         "ex": "",
         "syn": ""
       },
@@ -19202,7 +19207,7 @@
     "tr_hi": "boş boş oturdular",
     "en_full": "They sat around all Sunday afternoon watching television.",
     "en_prompt": "They ___ ___ all Sunday afternoon watching television.",
-    "answer_sense": "boş boş otur, tembellik et",
+    "answer_sense": "boş boş oturmak, tembellik etmek",
     "answer_syn": "",
     "distractor_verbs": [
       "painted",
@@ -19220,7 +19225,7 @@
     ],
     "senses": [
       {
-        "tr": "boş boş otur, tembellik et",
+        "tr": "boş boş oturmak, tembellik etmek",
         "ex": "",
         "syn": ""
       },
@@ -19328,7 +19333,7 @@
     "tr_hi": "etrafına toplandı",
     "en_full": "The children gathered around the campfire to listen to scary stories.",
     "en_prompt": "The children ___ ___ the campfire to listen to scary stories.",
-    "answer_sense": "çevresine topla(n), etrafına üşüş",
+    "answer_sense": "çevresine toplanmak, etrafına üşüşmek",
     "answer_syn": "",
     "distractor_verbs": [
       "sang",
@@ -19346,7 +19351,7 @@
     ],
     "senses": [
       {
-        "tr": "çevresine topla(n), etrafına üşüş",
+        "tr": "çevresine toplanmak, etrafına üşüşmek",
         "ex": "",
         "syn": ""
       },
@@ -19438,7 +19443,7 @@
     "tr_hi": "amaçsızca dolandı",
     "en_full": "Anxious passengers milled around the terminal waiting for news about their flight.",
     "en_prompt": "Anxious passengers ___ ___ the terminal waiting for news about their flight.",
-    "answer_sense": "(kalabalık) amaçsız dolan",
+    "answer_sense": "(kalabalık) amaçsız dolanmak",
     "answer_syn": "",
     "distractor_verbs": [
       "showed",
@@ -19456,7 +19461,7 @@
     ],
     "senses": [
       {
-        "tr": "(kalabalık) amaçsız dolan",
+        "tr": "(kalabalık) amaçsız dolanmak",
         "ex": "",
         "syn": ""
       },
@@ -19550,7 +19555,7 @@
     "tr_hi": "elden ele dolaştırdı",
     "en_full": "She passed around the photo album so everyone could see the pictures.",
     "en_prompt": "She ___ ___ the photo album so everyone could see the pictures.",
-    "answer_sense": "elden ele dolaştır, dağıt",
+    "answer_sense": "elden ele dolaştırmak, dağıtmak",
     "answer_syn": "",
     "distractor_verbs": [
       "sang",
@@ -19568,7 +19573,7 @@
     ],
     "senses": [
       {
-        "tr": "elden ele dolaştır, dağıt",
+        "tr": "elden ele dolaştırmak, dağıtmak",
         "ex": "",
         "syn": ""
       },
@@ -19678,7 +19683,7 @@
     "tr_hi": "dağınık halde yattı",
     "en_full": "Old clothes lay around on the floor until someone finally cleaned the room.",
     "en_prompt": "Old clothes ___ ___ on the floor until someone finally cleaned the room.",
-    "answer_sense": "ortalıkta sürün; aylaklık et",
+    "answer_sense": "ortalıkta sürünmek; aylaklık etmek",
     "answer_syn": "",
     "distractor_verbs": [
       "yawned",
@@ -19696,7 +19701,7 @@
     ],
     "senses": [
       {
-        "tr": "ortalıkta sürün; aylaklık et",
+        "tr": "ortalıkta sürünmek; aylaklık etmek",
         "ex": "",
         "syn": ""
       },
@@ -19802,7 +19807,7 @@
     "tr_hi": "kenara ayırırlar",
     "en_full": "They set aside some money every month for emergency medical expenses.",
     "en_prompt": "They ___ ___ some money every month for emergency medical expenses.",
-    "answer_sense": "bir kenara ayır, sakla; göz ardı et",
+    "answer_sense": "bir kenara ayırmak, saklamak; göz ardı etmek",
     "answer_syn": "",
     "distractor_verbs": [
       "brush",
@@ -19820,7 +19825,7 @@
     ],
     "senses": [
       {
-        "tr": "bir kenara ayır, sakla; göz ardı et",
+        "tr": "bir kenara ayırmak, saklamak; göz ardı etmek",
         "ex": "",
         "syn": ""
       },
@@ -19925,7 +19930,7 @@
     "tr_hi": "bir yana koydu",
     "en_full": "She put aside her personal disagreements to focus on completing the project.",
     "en_prompt": "She ___ ___ her personal disagreements to focus on completing the project.",
-    "answer_sense": "bir yana koy; (para) ayır; unut",
+    "answer_sense": "bir yana koymak; (para) ayırmak; unutmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -19943,7 +19948,7 @@
     ],
     "senses": [
       {
-        "tr": "bir yana koy; (para) ayır; unut",
+        "tr": "bir yana koymak; (para) ayırmak; unutmak",
         "ex": "",
         "syn": ""
       },
@@ -20055,7 +20060,7 @@
     "tr_hi": "bir kenara itti",
     "en_full": "The manager brushed aside all suggestions regarding safety improvements during the meeting.",
     "en_prompt": "The manager ___ ___ all suggestions regarding safety improvements during the meeting.",
-    "answer_sense": "(öneriyi) bir kenara it, geç",
+    "answer_sense": "(öneriyi) bir kenara itmek, geçmek",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -20073,7 +20078,7 @@
     ],
     "senses": [
       {
-        "tr": "(öneriyi) bir kenara it, geç",
+        "tr": "(öneriyi) bir kenara itmek, geçmek",
         "ex": "",
         "syn": ""
       },
@@ -20187,7 +20192,7 @@
     "tr_hi": "bir kenara attı",
     "en_full": "He cast aside his old doubts and confidently accepted the team leadership position.",
     "en_prompt": "He ___ ___ his old doubts and confidently accepted the team leadership position.",
-    "answer_sense": "bir kenara at, terk et",
+    "answer_sense": "bir kenara atmak, terk etmek",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -20205,7 +20210,7 @@
     ],
     "senses": [
       {
-        "tr": "bir kenara at, terk et",
+        "tr": "bir kenara atmak, terk etmek",
         "ex": "",
         "syn": ""
       },
@@ -20300,7 +20305,7 @@
     "tr_hi": "görevinden kenara çekildi",
     "en_full": "The senior director stepped aside to let a younger leader manage the department.",
     "en_prompt": "The senior director ___ ___ to let a younger leader manage the department.",
-    "answer_sense": "kenara çekil; görevi bırak",
+    "answer_sense": "kenara çekilmek; görevi bırakmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -20318,7 +20323,7 @@
     ],
     "senses": [
       {
-        "tr": "kenara çekil; görevi bırak",
+        "tr": "kenara çekilmek; görevi bırakmak",
         "ex": "",
         "syn": ""
       },
@@ -20416,7 +20421,7 @@
     "tr_hi": "bir kenara koydu",
     "en_full": "She laid aside her knitting needles and answered the ringing telephone.",
     "en_prompt": "She ___ ___ her knitting needles and answered the ringing telephone.",
-    "answer_sense": "bir kenara koy, bırak; sakla",
+    "answer_sense": "bir kenara koymak, bırakmak; saklamak",
     "answer_syn": "",
     "distractor_verbs": [
       "turned",
@@ -20434,7 +20439,7 @@
     ],
     "senses": [
       {
-        "tr": "bir kenara koy, bırak; sakla",
+        "tr": "bir kenara koymak, bırakmak; saklamak",
         "ex": "",
         "syn": ""
       },
@@ -20538,7 +20543,7 @@
     "tr_hi": "bir köşeye çekti",
     "en_full": "The teacher took aside the student to discuss his recent academic progress in private.",
     "en_prompt": "The teacher ___ ___ the student to discuss his recent academic progress in private.",
-    "answer_sense": "(konuşmak için) bir köşeye çek",
+    "answer_sense": "(konuşmak için) bir köşeye çekmek",
     "answer_syn": "",
     "distractor_verbs": [
       "walked",
@@ -20556,7 +20561,7 @@
     ],
     "senses": [
       {
-        "tr": "(konuşmak için) bir köşeye çek",
+        "tr": "(konuşmak için) bir köşeye çekmek",
         "ex": "",
         "syn": ""
       },
@@ -20667,7 +20672,7 @@
     "tr_hi": "kenara itti",
     "en_full": "He pushed aside his heavy workload and took a short coffee break.",
     "en_prompt": "He ___ ___ his heavy workload and took a short coffee break.",
-    "answer_sense": "itip kenara çek; göz ardı et",
+    "answer_sense": "itip kenara çekmek; göz ardı etmek",
     "answer_syn": "",
     "distractor_verbs": [
       "waved",
@@ -20685,7 +20690,7 @@
     ],
     "senses": [
       {
-        "tr": "itip kenara çek; göz ardı et",
+        "tr": "itip kenara çekmek; göz ardı etmek",
         "ex": "",
         "syn": ""
       },
@@ -20789,7 +20794,7 @@
     "tr_hi": "bir çırpıda geçti",
     "en_full": "The committee swept aside all objections and voted in favor of the expansion plan.",
     "en_prompt": "The committee ___ ___ all objections and voted in favor of the expansion plan.",
-    "answer_sense": "(itiraz) bir çırpıda geç, kale alma",
+    "answer_sense": "(itiraz) bir çırpıda geçmek, kale almamak",
     "answer_syn": "",
     "distractor_verbs": [
       "walked",
@@ -20807,7 +20812,7 @@
     ],
     "senses": [
       {
-        "tr": "(itiraz) bir çırpıda geç, kale alma",
+        "tr": "(itiraz) bir çırpıda geçmek, kale almamak",
         "ex": "",
         "syn": ""
       },
@@ -20912,7 +20917,7 @@
     "tr_hi": "kenara çekildi",
     "en_full": "The pedestrians moved aside quickly to let the ambulance pass through the crowded street.",
     "en_prompt": "The pedestrians ___ ___ quickly to let the ambulance pass through the crowded street.",
-    "answer_sense": "kenara çekil, yol ver",
+    "answer_sense": "kenara çekilmek, yol vermek",
     "answer_syn": "",
     "distractor_verbs": [
       "swept",
@@ -20930,7 +20935,7 @@
     ],
     "senses": [
       {
-        "tr": "kenara çekil, yol ver",
+        "tr": "kenara çekilmek, yol vermek",
         "ex": "",
         "syn": ""
       },
@@ -21027,7 +21032,7 @@
     "tr_hi": "yavaş yavaş aşındırdı",
     "en_full": "The constant ocean waves chipped away at the steep cliffs over many centuries.",
     "en_prompt": "The constant ocean waves ___ ___ at the steep cliffs over many centuries.",
-    "answer_sense": "(yavaş yavaş) yont, aşındır",
+    "answer_sense": "(yavaş yavaş) yontmak, aşındırmak",
     "answer_syn": "",
     "distractor_verbs": [
       "faded",
@@ -21045,7 +21050,7 @@
     ],
     "senses": [
       {
-        "tr": "(yavaş yavaş) yont, aşındır",
+        "tr": "(yavaş yavaş) yontmak, aşındırmak",
         "ex": "",
         "syn": ""
       },
@@ -21133,7 +21138,7 @@
     "tr_hi": "topladı",
     "en_full": "The waiter cleared away the dirty plates after all guests finished their meal.",
     "en_prompt": "The waiter ___ ___ the dirty plates after all guests finished their meal.",
-    "answer_sense": "topla, kaldır, temizle",
+    "answer_sense": "toplamak, kaldırmak, temizlemek",
     "answer_syn": "",
     "distractor_verbs": [
       "threw",
@@ -21151,7 +21156,7 @@
     ],
     "senses": [
       {
-        "tr": "topla, kaldır, temizle",
+        "tr": "toplamak, kaldırmak, temizlemek",
         "ex": "",
         "syn": ""
       },
@@ -21386,7 +21391,7 @@
     "tr_hi": "dosyalayıp kaldırdı",
     "en_full": "The clerk filed away the signed contracts in the central document cabinet.",
     "en_prompt": "The clerk ___ ___ the signed contracts in the central document cabinet.",
-    "answer_sense": "dosyala, kaldır; zihne not et",
+    "answer_sense": "dosyalamak, kaldırmak; zihne not etmek",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -21404,7 +21409,7 @@
     ],
     "senses": [
       {
-        "tr": "dosyala, kaldır; zihne not et",
+        "tr": "dosyalamak, kaldırmak; zihne not etmek",
         "ex": "",
         "syn": ""
       }
@@ -21498,7 +21503,7 @@
     "tr_hi": "inzivaya çekildi",
     "en_full": "The famous author hid away in a quiet mountain cabin to write her novel.",
     "en_prompt": "The famous author ___ ___ in a quiet mountain cabin to write her novel.",
-    "answer_sense": "saklan, inzivaya çekil; sakla",
+    "answer_sense": "saklanmak, inzivaya çekilmek; saklamak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -21516,7 +21521,7 @@
     ],
     "senses": [
       {
-        "tr": "saklan, inzivaya çekil; sakla",
+        "tr": "saklanmak, inzivaya çekilmek; saklamak",
         "ex": "",
         "syn": ""
       }
@@ -21606,7 +21611,7 @@
     "tr_hi": "kilit altına aldı",
     "en_full": "She locked away her valuable heirloom jewelry inside the wall safe.",
     "en_prompt": "She ___ ___ her valuable heirloom jewelry inside the wall safe.",
-    "answer_sense": "kilit altına al; hapse tık",
+    "answer_sense": "kilit altına almak; hapse tıkmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -21624,7 +21629,7 @@
     ],
     "senses": [
       {
-        "tr": "kilit altına al; hapse tık",
+        "tr": "kilit altına almak; hapse tıkmak",
         "ex": "",
         "syn": ""
       }
@@ -21726,7 +21731,7 @@
     "tr_hi": "toplayıp kaldırdık",
     "en_full": "We packed away all the heavy winter coats as soon as warm spring arrived.",
     "en_prompt": "We ___ ___ all the heavy winter coats as soon as warm spring arrived.",
-    "answer_sense": "topla, yerine kaldır",
+    "answer_sense": "toplamak, yerine kaldırmak",
     "answer_syn": "",
     "distractor_verbs": [
       "sang",
@@ -21744,7 +21749,7 @@
     ],
     "senses": [
       {
-        "tr": "topla, yerine kaldır",
+        "tr": "toplamak, yerine kaldırmak",
         "ex": "",
         "syn": ""
       },
@@ -21853,7 +21858,7 @@
     "tr_hi": "çekinmedi",
     "en_full": "The confident manager never shied away from making difficult business decisions.",
     "en_prompt": "The confident manager never ___ ___ from making difficult business decisions.",
-    "answer_sense": "çekin, kaçın, ürk",
+    "answer_sense": "çekinmek, kaçınmak, ürkmek",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -21871,7 +21876,7 @@
     ],
     "senses": [
       {
-        "tr": "çekin, kaçın, ürk",
+        "tr": "çekinmek, kaçınmak, ürkmek",
         "ex": "",
         "syn": ""
       }
@@ -21959,7 +21964,7 @@
     "tr_hi": "saklayıp istifledi",
     "en_full": "He tucked away a substantial sum of money in a secret bank account.",
     "en_prompt": "He ___ ___ a substantial sum of money in a secret bank account.",
-    "answer_sense": "(bir köşeye) sakla, istifle; ye",
+    "answer_sense": "(bir köşeye) saklamak, istiflemek; yemek",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -21977,7 +21982,7 @@
     ],
     "senses": [
       {
-        "tr": "(bir köşeye) sakla, istifle; ye",
+        "tr": "(bir köşeye) saklamak, istiflemek; yemek",
         "ex": "",
         "syn": ""
       },
@@ -22079,7 +22084,7 @@
     "tr_hi": "küstahça karşılık verdi",
     "en_full": "The teenager answered back when his parents asked him to clean his room.",
     "en_prompt": "The teenager ___ ___ when his parents asked him to clean his room.",
-    "answer_sense": "(küstahça) karşılık ver, laf yetiştir",
+    "answer_sense": "(küstahça) karşılık vermek, laf yetiştirmek",
     "answer_syn": "",
     "distractor_verbs": [
       "climbed",
@@ -22097,7 +22102,7 @@
     ],
     "senses": [
       {
-        "tr": "(küstahça) karşılık ver, laf yetiştir",
+        "tr": "(küstahça) karşılık vermek, laf yetiştirmek",
         "ex": "",
         "syn": ""
       }
@@ -22117,12 +22122,12 @@
     "similar": [
       {
         "pv": "retort",
-        "tr": "sert/hazırcevap karşılık ver",
+        "tr": "sert/hazırcevap karşılık vermek",
         "diff": "Retort zekice ve sert tek bir karşılıktır; answer back saygısızca laf yetiştirmeyi vurgular."
       },
       {
         "pv": "talk back",
-        "tr": "ters ters cevap ver",
+        "tr": "ters ters cevap vermek",
         "diff": "İkisi de küstah karşılıktır; talk back özellikle otoriteye (öğretmen/ebeveyn) dik dik konuşmaktır, answer back her türlü saygısız yanıtı kapsar."
       }
     ],
@@ -22191,7 +22196,7 @@
     "tr_hi": "toparlandı",
     "en_full": "The economy bounced back faster than expected after the crisis.",
     "en_prompt": "The economy ___ ___ faster than expected after the crisis.",
-    "answer_sense": "(zorluktan) toparlan, çabuk düzel",
+    "answer_sense": "(zorluktan) toparlanmak, çabuk düzelmek",
     "answer_syn": "",
     "distractor_verbs": [
       "carried",
@@ -22209,7 +22214,7 @@
     ],
     "senses": [
       {
-        "tr": "(zorluktan) toparlan, çabuk düzel",
+        "tr": "(zorluktan) toparlanmak, çabuk düzelmek",
         "ex": "",
         "syn": ""
       }
@@ -22234,12 +22239,12 @@
     "similar": [
       {
         "pv": "recover",
-        "tr": "iyileş, toparlan",
+        "tr": "iyileşmek, toparlanmak",
         "diff": "Recover genel ve kademeli iyileşmedir; bounce back beklenenden hızlı ve güçlü toparlanmayı vurgular."
       },
       {
         "pv": "rebound",
-        "tr": "geri sıçra, toparlan",
+        "tr": "geri sıçramak, toparlanmak",
         "diff": "Rebound daha çok piyasa/fiyat için teknik bir sıçramadır; bounce back kişi ya da durumun zorluktan sonra düzelmesidir."
       }
     ],
@@ -22308,7 +22313,7 @@
     "tr_hi": "temposunu ağırdan aldı",
     "en_full": "The runner eased back on her pace during the final lap.",
     "en_prompt": "The runner ___ ___ on her pace during the final lap.",
-    "answer_sense": "(tempoyu) düşür, ağırdan al",
+    "answer_sense": "(tempoyu) düşürmek, ağırdan almak",
     "answer_syn": "",
     "distractor_verbs": [
       "walked",
@@ -22326,7 +22331,7 @@
     ],
     "senses": [
       {
-        "tr": "(tempoyu) düşür, ağırdan al",
+        "tr": "(tempoyu) düşürmek, ağırdan almak",
         "ex": "",
         "syn": ""
       }
@@ -22351,12 +22356,12 @@
     "similar": [
       {
         "pv": "slow down",
-        "tr": "yavaşla, hızını kes",
+        "tr": "yavaşlamak, hızını kesmek",
         "diff": "Slow down genel hız azaltmadır; ease back kademeli ve kontrollü biçimde geri çekmeyi/gevşetmeyi anlatır."
       },
       {
         "pv": "let up",
-        "tr": "hafifle, azal",
+        "tr": "hafiflemek, azalmak",
         "diff": "Let up bir şeyin şiddetinin kendiliğinden azalmasıdır; ease back kişinin bilerek temposunu düşürmesidir."
       }
     ],
@@ -22439,7 +22444,7 @@
     "tr_hi": "geri çekildi",
     "en_full": "The troops fell back to safer positions after the heavy rain started.",
     "en_prompt": "The troops ___ ___ to safer positions after the heavy rain started.",
-    "answer_sense": "geri çekil; azal",
+    "answer_sense": "geri çekilmek; azalmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -22457,7 +22462,7 @@
     ],
     "senses": [
       {
-        "tr": "geri çekil; azal",
+        "tr": "geri çekilmek; azalmak",
         "ex": "",
         "syn": ""
       }
@@ -22482,12 +22487,12 @@
     "similar": [
       {
         "pv": "retreat",
-        "tr": "geri çekil",
+        "tr": "geri çekilmek",
         "diff": "Retreat resmi/askeri bir geri çekilmedir; fall back daha güvenli bir konuma planlı çekilmeyi anlatır."
       },
       {
         "pv": "fall back on",
-        "tr": "-e (yedek olarak) başvur",
+        "tr": "-e (yedek olarak) başvurmak",
         "diff": "Fall back on bir yedeğe veya kaynağa başvurmaktır; fall back (on eki olmadan) geri çekilmek ya da azalmaktır."
       }
     ],
@@ -22551,7 +22556,7 @@
     "tr_hi": "geri bildirdi",
     "en_full": "The team fed back their survey findings to the management board.",
     "en_prompt": "The team ___ ___ their survey findings to the management board.",
-    "answer_sense": "geri bildirim ver",
+    "answer_sense": "geri bildirim vermek",
     "answer_syn": "",
     "distractor_verbs": [
       "told",
@@ -22569,7 +22574,7 @@
     ],
     "senses": [
       {
-        "tr": "geri bildirim ver",
+        "tr": "geri bildirim vermek",
         "ex": "",
         "syn": ""
       }
@@ -22589,12 +22594,12 @@
     "similar": [
       {
         "pv": "respond",
-        "tr": "yanıt ver, tepki ver",
+        "tr": "yanıt vermek, tepki vermek",
         "diff": "Respond genel bir tepki vermektir; feed back alınan bilgiye dair değerlendirme döndürmektir."
       },
       {
         "pv": "report back",
-        "tr": "sonucu geri bildir",
+        "tr": "sonucu geri bildirmek",
         "diff": "Report back görev sonucunu resmi olarak iletmektir; feed back genelde görüş ve değerlendirme geri bildirimidir."
       }
     ],
@@ -22663,7 +22668,7 @@
     "tr_hi": "tekrar aradım",
     "en_full": "I was busy when she called, so I phoned back an hour later.",
     "en_prompt": "I was busy when she called, so I ___ ___ an hour later.",
-    "answer_sense": "tekrar ara, geri dön",
+    "answer_sense": "tekrar aramak, geri dönmek",
     "answer_syn": "",
     "distractor_verbs": [
       "swam",
@@ -22681,7 +22686,7 @@
     ],
     "senses": [
       {
-        "tr": "tekrar ara, geri dön",
+        "tr": "tekrar aramak, geri dönmek",
         "ex": "",
         "syn": ""
       }
@@ -22701,12 +22706,12 @@
     "similar": [
       {
         "pv": "call up",
-        "tr": "arayıp ulaş",
+        "tr": "arayıp ulaşmak",
         "diff": "Call up ilk kez telefonla aramaktır; phone back gelen bir aramaya karşılık tekrar aramaktır."
       },
       {
         "pv": "get back to",
-        "tr": "-e sonra dön",
+        "tr": "-e sonra dönmek",
         "diff": "Get back to telefon, e-posta veya mesajla sonradan dönmektir; phone back özellikle telefonla geri aramaktır."
       }
     ],
@@ -22780,7 +22785,7 @@
     "tr_hi": "geri dönüp rapor verdi",
     "en_full": "The investigator reported back to the committee with new evidence.",
     "en_prompt": "The investigator ___ ___ to the committee with new evidence.",
-    "answer_sense": "(bilgi) geri bildir, rapor et",
+    "answer_sense": "(bilgi) geri bildirmek, rapor etmek",
     "answer_syn": "",
     "distractor_verbs": [
       "washed",
@@ -22798,7 +22803,7 @@
     ],
     "senses": [
       {
-        "tr": "(bilgi) geri bildir, rapor et",
+        "tr": "(bilgi) geri bildirmek, rapor etmek",
         "ex": "",
         "syn": ""
       }
@@ -22813,12 +22818,12 @@
     "similar": [
       {
         "pv": "feed back",
-        "tr": "geri bildirim ver",
+        "tr": "geri bildirim vermek",
         "diff": "Feed back değerlendirme ve görüş döndürmektir; report back toplanan bilgiyi/sonucu resmi olarak iletmektir."
       },
       {
         "pv": "check in",
-        "tr": "durum bildir, haber ver",
+        "tr": "durum bildirmek, haber vermek",
         "diff": "Check in kısa bir \"iyiyim/buradayım\" bildirimidir; report back ayrıntılı bilgi iletmektir."
       }
     ],
@@ -22881,7 +22886,7 @@
     "tr_hi": "kıstı",
     "en_full": "The company scaled back its marketing budget due to low sales.",
     "en_prompt": "The company ___ ___ its marketing budget due to low sales.",
-    "answer_sense": "küçült, azalt, kıs",
+    "answer_sense": "küçültmek, azaltmak, kısmak",
     "answer_syn": "",
     "distractor_verbs": [
       "sang",
@@ -22899,7 +22904,7 @@
     ],
     "senses": [
       {
-        "tr": "küçült, azalt, kıs",
+        "tr": "küçültmek, azaltmak, kısmak",
         "ex": "",
         "syn": ""
       }
@@ -22914,12 +22919,12 @@
     "similar": [
       {
         "pv": "cut back",
-        "tr": "kıs, azalt",
+        "tr": "kısmak, azaltmak",
         "diff": "Cut back özellikle harcama/tüketimi kısmaktır; scale back bir faaliyetin ölçeğini/kapsamını daraltmaktır."
       },
       {
         "pv": "scale down",
-        "tr": "küçült, ölçeğini düşür",
+        "tr": "küçültmek, ölçeğini düşürmek",
         "diff": "Scale down boyutu kademeli küçültmektir; scale back etkinlik düzeyini/kapsamı geri çekmektir."
       }
     ],
@@ -23001,7 +23006,7 @@
     "tr_hi": "aksattı",
     "en_full": "The unexpected technical issue set back the production schedule by two weeks.",
     "en_prompt": "The unexpected technical issue ___ ___ the production schedule by two weeks.",
-    "answer_sense": "geciktir, aksat; (paraya) mal ol",
+    "answer_sense": "geciktirmek, aksatmak; (paraya) mal olmak",
     "answer_syn": "",
     "distractor_verbs": [
       "bought",
@@ -23019,7 +23024,7 @@
     ],
     "senses": [
       {
-        "tr": "geciktir, aksat; (paraya) mal ol",
+        "tr": "geciktirmek, aksatmak; (paraya) mal olmak",
         "ex": "",
         "syn": ""
       }
@@ -23039,12 +23044,12 @@
     "similar": [
       {
         "pv": "hold up",
-        "tr": "geciktir, aksat",
+        "tr": "geciktirmek, aksatmak",
         "diff": "Hold up bir şeyi bir süre bekletip geciktirmektir; set back planı/takvimi geriye atacak biçimde aksatmaktır."
       },
       {
         "pv": "delay",
-        "tr": "ertele, geciktir",
+        "tr": "ertelemek, geciktirmek",
         "diff": "Delay bir şeyi ileri bir tarihe atmaktır; set back mevcut ilerlemeyi geriye götürerek geciktirmektir."
       }
     ],
@@ -23121,7 +23126,7 @@
     "tr_hi": "ters ters cevap verdi",
     "en_full": "The angry student talked back to his teacher during the lesson.",
     "en_prompt": "The angry student ___ ___ to his teacher during the lesson.",
-    "answer_sense": "ters ters cevap ver",
+    "answer_sense": "ters ters cevap vermek",
     "answer_syn": "",
     "distractor_verbs": [
       "slept",
@@ -23139,7 +23144,7 @@
     ],
     "senses": [
       {
-        "tr": "ters ters cevap ver",
+        "tr": "ters ters cevap vermek",
         "ex": "",
         "syn": ""
       }
@@ -23154,12 +23159,12 @@
     "similar": [
       {
         "pv": "answer back",
-        "tr": "küstahça karşılık ver",
+        "tr": "küstahça karşılık vermek",
         "diff": "İkisi de saygısız yanıttır; answer back bir soru/talimata karşılık verirken, talk back özellikle otoriteye dik dik konuşmayı vurgular."
       },
       {
         "pv": "snap back",
-        "tr": "ters/sert cevap ver",
+        "tr": "ters/sert cevap vermek",
         "diff": "Snap back ani ve sinirli tek bir karşılıktır; talk back sürekli saygısız konuşma tutumudur."
       }
     ],
@@ -28579,7 +28584,7 @@
     "tr_hi": "içeride tuttu",
     "en_full": "The teacher kept in the students after the final bell rang.",
     "en_prompt": "The teacher ___ ___ the students after the final bell rang.",
-    "answer_sense": "içeride tut; (duyguyu) bastır",
+    "answer_sense": "içeride tutmak; (duyguyu) bastırmak",
     "answer_syn": "",
     "distractor_verbs": [
       "painted",
@@ -28597,7 +28602,7 @@
     ],
     "senses": [
       {
-        "tr": "içeride tut; (duyguyu) bastır",
+        "tr": "içeride tutmak; (duyguyu) bastırmak",
         "ex": "",
         "syn": ""
       }
@@ -28701,7 +28706,7 @@
     "tr_hi": "içeri aldı",
     "en_full": "The guard let in the visitors after checking their identification cards.",
     "en_prompt": "The guard ___ ___ the visitors after checking their identification cards.",
-    "answer_sense": "içeri al; (su/ışık) geçir",
+    "answer_sense": "içeri almak; (su/ışık) geçirmek",
     "answer_syn": "",
     "distractor_verbs": [
       "painted",
@@ -28719,7 +28724,7 @@
     ],
     "senses": [
       {
-        "tr": "içeri al; (su/ışık) geçir",
+        "tr": "içeri almak; (su/ışık) geçirmek",
         "ex": "",
         "syn": ""
       }
@@ -28817,7 +28822,7 @@
     "tr_hi": "kilit altına aldı",
     "en_full": "The store owner locked in the valuable jewelry before leaving for the night.",
     "en_prompt": "The store owner ___ ___ the valuable jewelry before leaving for the night.",
-    "answer_sense": "(içeri) kilitle; sabitle",
+    "answer_sense": "(içeri) kilitlemek; sabitlemek",
     "answer_syn": "",
     "distractor_verbs": [
       "pulled",
@@ -28835,7 +28840,7 @@
     ],
     "senses": [
       {
-        "tr": "(içeri) kilitle; sabitle",
+        "tr": "(içeri) kilitlemek; sabitlemek",
         "ex": "",
         "syn": ""
       }
@@ -28935,7 +28940,7 @@
     "tr_hi": "oturum açtı",
     "en_full": "The user logged in quickly to check his unread email messages.",
     "en_prompt": "The user ___ ___ quickly to check his unread email messages.",
-    "answer_sense": "(oturum) aç, giriş yap",
+    "answer_sense": "(oturum) açmak, giriş yapmak",
     "answer_syn": "",
     "distractor_verbs": [
       "drank",
@@ -28953,7 +28958,7 @@
     ],
     "senses": [
       {
-        "tr": "(oturum) aç, giriş yap",
+        "tr": "(oturum) açmak, giriş yapmak",
         "ex": "",
         "syn": ""
       }
@@ -29041,7 +29046,7 @@
     "tr_hi": "eve taşındı",
     "en_full": "The new tenants moved in over the weekend with all their belongings.",
     "en_prompt": "The new tenants ___ ___ over the weekend with all their belongings.",
-    "answer_sense": "(yeni eve) taşın, yerleş",
+    "answer_sense": "(yeni eve) taşınmak, yerleşmek",
     "answer_syn": "",
     "distractor_verbs": [
       "drove",
@@ -29059,7 +29064,7 @@
     ],
     "senses": [
       {
-        "tr": "(yeni eve) taşın, yerleş",
+        "tr": "(yeni eve) taşınmak, yerleşmek",
         "ex": "",
         "syn": ""
       }
@@ -29147,7 +29152,7 @@
     "tr_hi": "prize taktı",
     "en_full": "She plugged in the laptop charger before starting her work.",
     "en_prompt": "She ___ ___ the laptop charger before starting her work.",
-    "answer_sense": "(fişe) tak, prize sok",
+    "answer_sense": "(fişe) takmak, prize sokmak",
     "answer_syn": "",
     "distractor_verbs": [
       "ran",
@@ -29165,7 +29170,7 @@
     ],
     "senses": [
       {
-        "tr": "(fişe) tak, prize sok",
+        "tr": "(fişe) takmak, prize sokmak",
         "ex": "",
         "syn": ""
       }
@@ -29254,7 +29259,7 @@
     "tr_hi": "istasyona girdi",
     "en_full": "The passenger train pulled in on time despite the heavy snow.",
     "en_prompt": "The passenger train ___ ___ on time despite the heavy snow.",
-    "answer_sense": "(araç) yanaş, dur; (para) kazan",
+    "answer_sense": "(araç) yanaşmak, durmak; (para) kazanmak",
     "answer_syn": "",
     "distractor_verbs": [
       "swam",
@@ -29272,7 +29277,7 @@
     ],
     "senses": [
       {
-        "tr": "(araç) yanaş, dur; (para) kazan",
+        "tr": "(araç) yanaşmak, durmak; (para) kazanmak",
         "ex": "",
         "syn": ""
       }
@@ -29360,7 +29365,7 @@
     "tr_hi": "harcadı",
     "en_full": "He put in extra effort to finish the demanding project on time.",
     "en_prompt": "He ___ ___ extra effort to finish the demanding project on time.",
-    "answer_sense": "(içine) koy; (emek/başvuru) ver",
+    "answer_sense": "(içine) koymak; (emek/başvuru) vermek",
     "answer_syn": "",
     "distractor_verbs": [
       "sang",
@@ -29378,7 +29383,7 @@
     ],
     "senses": [
       {
-        "tr": "(içine) koy; (emek/başvuru) ver",
+        "tr": "(içine) koymak; (emek/başvuru) vermek",
         "ex": "",
         "syn": ""
       }
@@ -29481,7 +29486,7 @@
     "tr_hi": "sindirilmesi",
     "en_full": "The tragic news took several minutes to sink in completely.",
     "en_prompt": "The tragic news took several minutes to ___ ___ completely.",
-    "answer_sense": "(anlam) iyice yerleş, sindiril",
+    "answer_sense": "(anlam) iyice yerleşmek, sindirilmek",
     "answer_syn": "",
     "distractor_verbs": [
       "cook",
@@ -29499,7 +29504,7 @@
     ],
     "senses": [
       {
-        "tr": "(anlam) iyice yerleş, sindiril",
+        "tr": "(anlam) iyice yerleşmek, sindirilmek",
         "ex": "",
         "syn": ""
       }
@@ -29583,7 +29588,7 @@
     "tr_hi": "evde kaldık",
     "en_full": "We stayed in during the thunderstorm and watched movies together.",
     "en_prompt": "We ___ ___ during the thunderstorm and watched movies together.",
-    "answer_sense": "evde kal, dışarı çıkma",
+    "answer_sense": "evde kalmak, dışarı çıkmamak",
     "answer_syn": "",
     "distractor_verbs": [
       "carried",
@@ -29601,7 +29606,7 @@
     ],
     "senses": [
       {
-        "tr": "evde kal, dışarı çıkma",
+        "tr": "evde kalmak, dışarı çıkmamak",
         "ex": "",
         "syn": ""
       }
@@ -36899,7 +36904,7 @@
     "answer_sense": "katılmamayı tercih etmek / çekilmek",
     "answer_syn": "",
     "distractor_verbs": [
-      "pulled",
+      "painted",
       "wrote",
       "cooked"
     ],
@@ -40491,7 +40496,7 @@
     "tr_hi": "öne eğildi",
     "en_full": "The gymnast bent over to touch her toes gracefully.",
     "en_prompt": "The gymnast ___ ___ to touch her toes gracefully.",
-    "answer_sense": "öne eğil",
+    "answer_sense": "öne eğilmek",
     "answer_syn": "",
     "distractor_verbs": [
       "threw",
@@ -40509,7 +40514,7 @@
     ],
     "senses": [
       {
-        "tr": "öne eğil",
+        "tr": "öne eğilmek",
         "ex": "",
         "syn": ""
       }
@@ -40517,19 +40522,19 @@
     "family": [
       {
         "pv": "bend down",
-        "tr": "aşağı eğil",
+        "tr": "aşağı eğilmek",
         "ex": ""
       },
       {
         "pv": "bend back",
-        "tr": "geriye bükül",
+        "tr": "geriye bükülmek",
         "ex": ""
       }
     ],
     "similar": [
       {
         "pv": "lean forward",
-        "tr": "öne doğru eğil",
+        "tr": "öne doğru eğilmek",
         "diff": ""
       },
       {
@@ -40597,7 +40602,7 @@
     "tr_hi": "şaşkına çevirdi",
     "en_full": "The singer's magnificent voice bowled over the audience.",
     "en_prompt": "The singer's magnificent voice ___ ___ the audience.",
-    "answer_sense": "şaşkına çevir, çarp; devir",
+    "answer_sense": "şaşkına çevirmek, çarpmak; devirmek",
     "answer_syn": "",
     "distractor_verbs": [
       "stayed",
@@ -40615,7 +40620,7 @@
     ],
     "senses": [
       {
-        "tr": "şaşkına çevir, çarp; devir",
+        "tr": "şaşkına çevirmek, çarpmak; devirmek",
         "ex": "",
         "syn": ""
       }
@@ -40700,7 +40705,7 @@
     "tr_hi": "dolup taştı",
     "en_full": "Her eyes brimmed over with tears of happiness.",
     "en_prompt": "Her eyes ___ ___ with tears of happiness.",
-    "answer_sense": "taşacak kadar dol, taş",
+    "answer_sense": "taşacak kadar dolmak, taşmak",
     "answer_syn": "",
     "distractor_verbs": [
       "bought",
@@ -40718,7 +40723,7 @@
     ],
     "senses": [
       {
-        "tr": "taşacak kadar dol, taş",
+        "tr": "taşacak kadar dolmak, taşmak",
         "ex": "",
         "syn": ""
       }
@@ -40801,7 +40806,7 @@
     "tr_hi": "taşıyordu",
     "en_full": "The children bubbled over with excitement on Christmas morning.",
     "en_prompt": "The children ___ ___ with excitement on Christmas morning.",
-    "answer_sense": "(coşkuyla) taş, kabar",
+    "answer_sense": "(coşkuyla) taşmak, kabarmak",
     "answer_syn": "",
     "distractor_verbs": [
       "cooked",
@@ -40819,7 +40824,7 @@
     ],
     "senses": [
       {
-        "tr": "(coşkuyla) taş, kabar",
+        "tr": "(coşkuyla) taşmak, kabarmak",
         "ex": "",
         "syn": ""
       }
@@ -40902,7 +40907,7 @@
     "tr_hi": "üstünkörü geçiştirdi",
     "en_full": "The report glossed over the company's financial mistakes.",
     "en_prompt": "The report ___ ___ the company's financial mistakes.",
-    "answer_sense": "üstünkörü geç, geçiştir",
+    "answer_sense": "üstünkörü geçmek, geçiştirmek",
     "answer_syn": "",
     "distractor_verbs": [
       "rang",
@@ -40920,7 +40925,7 @@
     ],
     "senses": [
       {
-        "tr": "üstünkörü geç, geçiştir",
+        "tr": "üstünkörü geçmek, geçiştirmek",
         "ex": "",
         "syn": ""
       }
@@ -41013,7 +41018,7 @@
     "tr_hi": "asılı duruyordu",
     "en_full": "A cloud of uncertainty hung over the future of the project.",
     "en_prompt": "A cloud of uncertainty ___ ___ the future of the project.",
-    "answer_sense": "(tehdit) üstünde asılı dur",
+    "answer_sense": "(tehdit) üstünde asılı durmak",
     "answer_syn": "",
     "distractor_verbs": [
       "washed",
@@ -41031,7 +41036,7 @@
     ],
     "senses": [
       {
-        "tr": "(tehdit) üstünde asılı dur",
+        "tr": "(tehdit) üstünde asılı durmak",
         "ex": "",
         "syn": ""
       }
@@ -41119,7 +41124,7 @@
     "tr_hi": "yığılıp kaldı",
     "en_full": "The exhausted marathon runner keeled over after crossing the finish line.",
     "en_prompt": "The exhausted marathon runner ___ ___ after crossing the finish line.",
-    "answer_sense": "devrilip düş; bayıl",
+    "answer_sense": "devrilip düşmek; bayılmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -41137,7 +41142,7 @@
     ],
     "senses": [
       {
-        "tr": "devrilip düş; bayıl",
+        "tr": "devrilip düşmek; bayılmak",
         "ex": "",
         "syn": ""
       }
@@ -41236,7 +41241,7 @@
     "tr_hi": "dikkatle inceledi",
     "en_full": "The detective pored over the old documents for hours.",
     "en_prompt": "The detective ___ ___ the old documents for hours.",
-    "answer_sense": "(dikkatle) incele, kara kara oku",
+    "answer_sense": "(dikkatle) incelemek, kara kara okumak",
     "answer_syn": "",
     "distractor_verbs": [
       "drove",
@@ -41254,7 +41259,7 @@
     ],
     "senses": [
       {
-        "tr": "(dikkatle) incele, kara kara oku",
+        "tr": "(dikkatle) incelemek, kara kara okumak",
         "ex": "",
         "syn": ""
       }
@@ -41342,7 +41347,7 @@
     "tr_hi": "taştı",
     "en_full": "The argument in the meeting room spilled over into the hallway.",
     "en_prompt": "The argument in the meeting room ___ ___ into the hallway.",
-    "answer_sense": "taş; (başka alana) sıçra",
+    "answer_sense": "taşmak; (başka alana) sıçramak",
     "answer_syn": "",
     "distractor_verbs": [
       "wrote",
@@ -41360,7 +41365,7 @@
     ],
     "senses": [
       {
-        "tr": "taş; (başka alana) sıçra",
+        "tr": "taşmak; (başka alana) sıçramak",
         "ex": "",
         "syn": ""
       }
@@ -41444,7 +41449,7 @@
     "tr_hi": "devrildi",
     "en_full": "The tall vase tipped over when the cat bumped into it.",
     "en_prompt": "The tall vase ___ ___ when the cat bumped into it.",
-    "answer_sense": "devril, yan yat",
+    "answer_sense": "devrilmek, yan yatmak",
     "answer_syn": "",
     "distractor_verbs": [
       "painted",
@@ -41462,7 +41467,7 @@
     ],
     "senses": [
       {
-        "tr": "devril, yan yat",
+        "tr": "devrilmek, yan yatmak",
         "ex": "",
         "syn": ""
       }
@@ -41544,7 +41549,7 @@
     "tr_hi": "gerçekleştirdi",
     "en_full": "The team carried through the complex project despite all financial difficulties.",
     "en_prompt": "The team ___ ___ the complex project despite all financial difficulties.",
-    "answer_sense": "(sonuna) götür, gerçekleştir",
+    "answer_sense": "(sonuna) götürmek, gerçekleştirmek",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -41562,7 +41567,7 @@
     ],
     "senses": [
       {
-        "tr": "(sonuna) götür, gerçekleştir",
+        "tr": "(sonuna) götürmek, gerçekleştirmek",
         "ex": "",
         "syn": ""
       },
@@ -41677,7 +41682,7 @@
     "tr_hi": "yararak geçtik",
     "en_full": "We cut through the narrow alley to reach the station on time.",
     "en_prompt": "We ___ ___ the narrow alley to reach the station on time.",
-    "answer_sense": "(engeli) yararak geç, kes at",
+    "answer_sense": "(engeli) yararak geçmek, kesip atmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -41695,7 +41700,7 @@
     ],
     "senses": [
       {
-        "tr": "(engeli) yararak geç, kes at",
+        "tr": "(engeli) yararak geçmek, kesip atmak",
         "ex": "",
         "syn": ""
       },
@@ -41792,7 +41797,7 @@
     "tr_hi": "getirdi",
     "en_full": "He made ambitious promises and followed through until the end.",
     "en_prompt": "He made ambitious promises and ___ ___ until the end.",
-    "answer_sense": "sonuna kadar götür, tamamla",
+    "answer_sense": "sonuna kadar götürmek, tamamlamak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -41810,7 +41815,7 @@
     ],
     "senses": [
       {
-        "tr": "sonuna kadar götür, tamamla",
+        "tr": "sonuna kadar götürmek, tamamlamak",
         "ex": "",
         "syn": ""
       },
@@ -41902,7 +41907,7 @@
     "tr_hi": "yaşayıp atlattı",
     "en_full": "Older generations lived through economic crises and wars.",
     "en_prompt": "Older generations ___ ___ economic crises and wars.",
-    "answer_sense": "(zor dönemi) yaşayıp atlat",
+    "answer_sense": "(zor dönemi) yaşayıp atlatmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -41920,7 +41925,7 @@
     ],
     "senses": [
       {
-        "tr": "(zor dönemi) yaşayıp atlat",
+        "tr": "(zor dönemi) yaşayıp atlatmak",
         "ex": "",
         "syn": ""
       },
@@ -42018,7 +42023,7 @@
     "tr_hi": "idare ederek geçirdi",
     "en_full": "Despite having no clear plan, the company muddled through the year.",
     "en_prompt": "Despite having no clear plan, the company ___ ___ the year.",
-    "answer_sense": "kem küm ederek idare et, sürükle",
+    "answer_sense": "kem küm ederek idare etmek, sürüklemek",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -42036,7 +42041,7 @@
     ],
     "senses": [
       {
-        "tr": "kem küm ederek idare et, sürükle",
+        "tr": "kem küm ederek idare etmek, sürüklemek",
         "ex": "",
         "syn": ""
       },
@@ -42123,7 +42128,7 @@
     "tr_hi": "zorlukla okuyup bitirdi",
     "en_full": "She ploughed through hundreds of pages of legal documents before the meeting.",
     "en_prompt": "She ___ ___ hundreds of pages of legal documents before the meeting.",
-    "answer_sense": "(zorlukla) bitir, sök",
+    "answer_sense": "(zorlukla) bitirmek, sökmek",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -42141,7 +42146,7 @@
     ],
     "senses": [
       {
-        "tr": "(zorlukla) bitir, sök",
+        "tr": "(zorlukla) bitirmek, sökmek",
         "ex": "",
         "syn": ""
       },
@@ -42234,7 +42239,7 @@
     "tr_hi": "kabulünü sağladı",
     "en_full": "The government pushed through the new tax reform legislation yesterday.",
     "en_prompt": "The government ___ ___ the new tax reform legislation yesterday.",
-    "answer_sense": "(kabulünü) sağla, geçir",
+    "answer_sense": "(kabulünü) sağlamak, geçirmek",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -42252,7 +42257,7 @@
     ],
     "senses": [
       {
-        "tr": "(kabulünü) sağla, geçir",
+        "tr": "(kabulünü) sağlamak, geçirmek",
         "ex": "",
         "syn": ""
       },
@@ -42356,7 +42361,7 @@
     "tr_hi": "bağladı",
     "en_full": "The secretary put through the call to the regional manager immediately.",
     "en_prompt": "The secretary ___ ___ the call to the regional manager immediately.",
-    "answer_sense": "(telefonu) bağla; (zorluğa) sok",
+    "answer_sense": "(telefonu) bağlamak; (zorluğa) sokmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -42374,7 +42379,7 @@
     ],
     "senses": [
       {
-        "tr": "(telefonu) bağla; (zorluğa) sok",
+        "tr": "(telefonu) bağlamak; (zorluğa) sokmak",
         "ex": "",
         "syn": ""
       },
@@ -42477,7 +42482,7 @@
     "tr_hi": "baştan sona okuyun",
     "en_full": "Please read through the instructions before installing the software.",
     "en_prompt": "Please ___ ___ the instructions before installing the software.",
-    "answer_sense": "baştan sona oku",
+    "answer_sense": "baştan sona okumak",
     "answer_syn": "",
     "distractor_verbs": [
       "sing",
@@ -42495,7 +42500,7 @@
     ],
     "senses": [
       {
-        "tr": "baştan sona oku",
+        "tr": "baştan sona okumak",
         "ex": "",
         "syn": ""
       },
@@ -42592,7 +42597,7 @@
     "tr_hi": "sonuna kadar oturduk",
     "en_full": "We sat through the entire boring presentation out of respect.",
     "en_prompt": "We ___ ___ the entire boring presentation out of respect.",
-    "answer_sense": "(sıkılsa da) sonuna kadar otur",
+    "answer_sense": "(sıkılsa da) sonuna kadar oturmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -42610,7 +42615,7 @@
     ],
     "senses": [
       {
-        "tr": "(sıkılsa da) sonuna kadar otur",
+        "tr": "(sıkılsa da) sonuna kadar oturmak",
         "ex": "",
         "syn": ""
       },
@@ -45344,13 +45349,7 @@
         "syn": ""
       }
     ],
-    "family": [
-      {
-        "pv": "heat",
-        "tr": "ısıtmak (düz fiil)",
-        "ex": ""
-      }
-    ],
+    "family": [],
     "similar": [
       {
         "pv": "warm up",
@@ -47936,7 +47935,7 @@
     "tr_hi": "araştırdı",
     "en_full": "Desperate for a solution, the executive cast about for new business strategies.",
     "en_prompt": "Desperate for a solution, the executive ___ ___ for new business strategies.",
-    "answer_sense": "(çare/fikir) araştır, arayış içine gir",
+    "answer_sense": "(çare/fikir) araştırmak, arayış içine girmek",
     "answer_syn": "",
     "distractor_verbs": [
       "painted",
@@ -47954,7 +47953,7 @@
     ],
     "senses": [
       {
-        "tr": "(çare/fikir) araştır, arayış içine gir",
+        "tr": "(çare/fikir) araştırmak, arayış içine girmek",
         "ex": "",
         "syn": ""
       }
@@ -48046,7 +48045,7 @@
     "tr_hi": "boş boş oyalandı",
     "en_full": "The teenagers fooled about in the park instead of doing their homework.",
     "en_prompt": "The teenagers ___ ___ in the park instead of doing their homework.",
-    "answer_sense": "boş boş oyalan, dalga geç",
+    "answer_sense": "boş boş oyalanmak, dalga geçmek",
     "answer_syn": "",
     "distractor_verbs": [
       "brought",
@@ -48064,7 +48063,7 @@
     ],
     "senses": [
       {
-        "tr": "boş boş oyalan, dalga geç",
+        "tr": "boş boş oyalanmak, dalga geçmek",
         "ex": "",
         "syn": ""
       }
@@ -48162,7 +48161,7 @@
     "tr_hi": "telaşla koşturdu",
     "en_full": "She fussed about the kitchen preparing dinner for her important guests.",
     "en_prompt": "She ___ ___ the kitchen preparing dinner for her important guests.",
-    "answer_sense": "telaşla koştur, ortalıkta dört dön",
+    "answer_sense": "telaşla koşturmak, ortalıkta dört dönmek",
     "answer_syn": "",
     "distractor_verbs": [
       "mailed",
@@ -48180,7 +48179,7 @@
     ],
     "senses": [
       {
-        "tr": "telaşla koştur, ortalıkta dört dön",
+        "tr": "telaşla koşturmak, ortalıkta dört dönmek",
         "ex": "",
         "syn": ""
       }
@@ -48263,7 +48262,7 @@
     "tr_hi": "öylece atıl durmuştu",
     "en_full": "An old pair of boots had kicked about in the attic for years.",
     "en_prompt": "An old pair of boots had ___ ___ in the attic for years.",
-    "answer_sense": "(bir yerlerde) atıl dur, öylece dolan",
+    "answer_sense": "(bir yerlerde) atıl durmak, öylece dolanmak",
     "answer_syn": "",
     "distractor_verbs": [
       "cooked",
@@ -48281,7 +48280,7 @@
     ],
     "senses": [
       {
-        "tr": "(bir yerlerde) atıl dur, öylece dolan",
+        "tr": "(bir yerlerde) atıl durmak, öylece dolanmak",
         "ex": "",
         "syn": ""
       }
@@ -48374,7 +48373,7 @@
     "tr_hi": "oyalanarak",
     "en_full": "We spent the entire afternoon messing about down by the river.",
     "en_prompt": "We spent the entire afternoon ___ ___ down by the river.",
-    "answer_sense": "oyalan, vakit öldür; kafaya al",
+    "answer_sense": "oyalanmak, vakit öldürmek; kafaya almak",
     "answer_syn": "",
     "distractor_verbs": [
       "cooking",
@@ -48392,7 +48391,7 @@
     ],
     "senses": [
       {
-        "tr": "oyalan, vakit öldür; kafaya al",
+        "tr": "oyalanmak, vakit öldürmek; kafaya almak",
         "ex": "",
         "syn": ""
       }
@@ -48486,7 +48485,7 @@
     "tr_hi": "aptal aptal takıldı",
     "en_full": "The children mucked about in the garden until it started raining.",
     "en_prompt": "The children ___ ___ in the garden until it started raining.",
-    "answer_sense": "aptal aptal takıl, oyalan",
+    "answer_sense": "aptal aptal takılmak, oyalanmak",
     "answer_syn": "",
     "distractor_verbs": [
       "sang",
@@ -48504,7 +48503,7 @@
     ],
     "senses": [
       {
-        "tr": "aptal aptal takıl, oyalan",
+        "tr": "aptal aptal takılmak, oyalanmak",
         "ex": "",
         "syn": ""
       }
@@ -48587,7 +48586,7 @@
     "tr_hi": "oyalandı",
     "en_full": "He pottered about the garage all morning fixing small tools.",
     "en_prompt": "He ___ ___ the garage all morning fixing small tools.",
-    "answer_sense": "(keyifle) ufak işlerle oyalan",
+    "answer_sense": "(keyifle) ufak işlerle oyalanmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -48605,7 +48604,7 @@
     ],
     "senses": [
       {
-        "tr": "(keyifle) ufak işlerle oyalan",
+        "tr": "(keyifle) ufak işlerle oyalanmak",
         "ex": "",
         "syn": ""
       }
@@ -48694,7 +48693,7 @@
     "tr_hi": "dolaştı",
     "en_full": "Wild animals roamed about the vast countryside freely.",
     "en_prompt": "Wild animals ___ ___ the vast countryside freely.",
-    "answer_sense": "amaçsızca dolaş, gezin",
+    "answer_sense": "amaçsızca dolaşmak, gezinmek",
     "answer_syn": "",
     "distractor_verbs": [
       "cooked",
@@ -48712,7 +48711,7 @@
     ],
     "senses": [
       {
-        "tr": "amaçsızca dolaş, gezin",
+        "tr": "amaçsızca dolaşmak, gezinmek",
         "ex": "",
         "syn": ""
       }
@@ -48819,7 +48818,7 @@
     "tr_hi": "parasını saçıp savurdu",
     "en_full": "The wealthy heir threw about his money without any financial restraint.",
     "en_prompt": "The wealthy heir ___ ___ his money without any financial restraint.",
-    "answer_sense": "(parayı/lafı) saçıp savur, ortaya at",
+    "answer_sense": "(parayı/lafı) saçıp savurmak, ortaya atmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -48837,7 +48836,7 @@
     ],
     "senses": [
       {
-        "tr": "(parayı/lafı) saçıp savur, ortaya at",
+        "tr": "(parayı/lafı) saçıp savurmak, ortaya atmak",
         "ex": "",
         "syn": ""
       }
@@ -48936,7 +48935,7 @@
     "tr_hi": "başıboş dolaştık",
     "en_full": "We spent hours wandering about the narrow streets of the old town.",
     "en_prompt": "We spent hours ___ ___ the narrow streets of the old town.",
-    "answer_sense": "başıboş dolaş, gezin",
+    "answer_sense": "başıboş dolaşmak, gezinmek",
     "answer_syn": "",
     "distractor_verbs": [
       "bringing",
@@ -48954,7 +48953,7 @@
     ],
     "senses": [
       {
-        "tr": "başıboş dolaş, gezin",
+        "tr": "başıboş dolaşmak, gezinmek",
         "ex": "",
         "syn": ""
       }
@@ -49051,7 +49050,7 @@
     "tr_hi": "hatırını sordu",
     "en_full": "He asked after your health when I met him at the conference yesterday.",
     "en_prompt": "He ___ ___ your health when I met him at the conference yesterday.",
-    "answer_sense": "(birinin) hatırını sor",
+    "answer_sense": "(birinin) hatırını sormak",
     "answer_syn": "",
     "distractor_verbs": [
       "called",
@@ -49069,7 +49068,7 @@
     ],
     "senses": [
       {
-        "tr": "(birinin) hatırını sor",
+        "tr": "(birinin) hatırını sormak",
         "ex": "",
         "syn": ""
       }
@@ -49161,7 +49160,7 @@
     "tr_hi": "peşinden koştu",
     "en_full": "The playful dog chased after the rolling ball across the green lawn.",
     "en_prompt": "The playful dog ___ ___ the rolling ball across the green lawn.",
-    "answer_sense": "peşinden koş, kovala",
+    "answer_sense": "peşinden koşmak, kovalamak",
     "answer_syn": "",
     "distractor_verbs": [
       "cooked",
@@ -49179,7 +49178,7 @@
     ],
     "senses": [
       {
-        "tr": "peşinden koş, kovala",
+        "tr": "peşinden koşmak, kovalamak",
         "ex": "",
         "syn": ""
       }
@@ -49273,7 +49272,7 @@
     "tr_hi": "peşine düştü",
     "en_full": "The angry security guard came after the intruder who jumped the fence.",
     "en_prompt": "The angry security guard ___ ___ the intruder who jumped the fence.",
-    "answer_sense": "peşine düş; ardından gel; izle",
+    "answer_sense": "peşine düşmek; ardından gelmek; izlemek",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -49291,7 +49290,7 @@
     ],
     "senses": [
       {
-        "tr": "peşine düş; ardından gel; izle",
+        "tr": "peşine düşmek; ardından gelmek; izlemek",
         "ex": "",
         "syn": ""
       }
@@ -49383,7 +49382,7 @@
     "tr_hi": "peşinden gitti",
     "en_full": "She went after her dream of becoming a commercial pilot with great determination.",
     "en_prompt": "She ___ ___ her dream of becoming a commercial pilot with great determination.",
-    "answer_sense": "peşine düş, ardından git; hedefle",
+    "answer_sense": "peşine düşmek, ardından gitmek; hedeflemek",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -49401,7 +49400,7 @@
     ],
     "senses": [
       {
-        "tr": "peşine düş, ardından git; hedefle",
+        "tr": "peşine düşmek, ardından gitmek; hedeflemek",
         "ex": "",
         "syn": ""
       }
@@ -49501,7 +49500,7 @@
     "tr_hi": "özlemini çekti",
     "en_full": "During the cold winter months, he hankered after the warm coastal beaches.",
     "en_prompt": "During the cold winter months, he ___ ___ the warm coastal beaches.",
-    "answer_sense": "-in özlemini çek, canı çek",
+    "answer_sense": "-in özlemini çekmek, canı çekmek",
     "answer_syn": "",
     "distractor_verbs": [
       "sang",
@@ -49519,7 +49518,7 @@
     ],
     "senses": [
       {
-        "tr": "-in özlemini çek, canı çek",
+        "tr": "-in özlemini çekmek, canı çekmek",
         "ex": "",
         "syn": ""
       }
@@ -49602,7 +49601,7 @@
     "tr_hi": "göz kulak oldu",
     "en_full": "She looked after her elderly neighbor while the family was away on vacation.",
     "en_prompt": "She ___ ___ her elderly neighbor while the family was away on vacation.",
-    "answer_sense": "-e bak, ilgilen, göz kulak ol",
+    "answer_sense": "-e bakmak, ilgilenmek, göz kulak olmak",
     "answer_syn": "",
     "distractor_verbs": [
       "painted",
@@ -49620,7 +49619,7 @@
     ],
     "senses": [
       {
-        "tr": "-e bak, ilgilen, göz kulak ol",
+        "tr": "-e bakmak, ilgilenmek, göz kulak olmak",
         "ex": "",
         "syn": ""
       }
@@ -49713,7 +49712,7 @@
     "tr_hi": "adı verildi",
     "en_full": "Their newborn daughter was named after her beloved grandmother.",
     "en_prompt": "Their newborn daughter was ___ ___ her beloved grandmother.",
-    "answer_sense": "(birinin) adını ver, adına koy",
+    "answer_sense": "(birinin) adını vermek, adına koymak",
     "answer_syn": "",
     "distractor_verbs": [
       "painted",
@@ -49731,7 +49730,7 @@
     ],
     "senses": [
       {
-        "tr": "(birinin) adını ver, adına koy",
+        "tr": "(birinin) adını vermek, adına koymak",
         "ex": "",
         "syn": ""
       }
@@ -49809,7 +49808,7 @@
     "tr_hi": "peşinden koştu",
     "en_full": "The child ran after the colorful butterfly across the sunny garden.",
     "en_prompt": "The child ___ ___ the colorful butterfly across the sunny garden.",
-    "answer_sense": "peşinden koş, kovala; ardında ol",
+    "answer_sense": "peşinden koşmak, kovalamak; ardında olmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -49827,7 +49826,7 @@
     ],
     "senses": [
       {
-        "tr": "peşinden koş, kovala; ardında ol",
+        "tr": "peşinden koşmak, kovalamak; ardında olmak",
         "ex": "",
         "syn": ""
       }
@@ -49926,7 +49925,7 @@
     "tr_hi": "çekti",
     "en_full": "In both artistic talent and temperament, he took after his father.",
     "en_prompt": "In both artistic talent and temperament, he ___ ___ his father.",
-    "answer_sense": "(birine) çek, benze",
+    "answer_sense": "(birine) çekmek, benzemek",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -49944,7 +49943,7 @@
     ],
     "senses": [
       {
-        "tr": "(birine) çek, benze",
+        "tr": "(birine) çekmek, benzemek",
         "ex": "",
         "syn": ""
       }
@@ -50038,7 +50037,7 @@
     "tr_hi": "peşinde oldu",
     "en_full": "The ancient philosopher sought after wisdom rather than material wealth.",
     "en_prompt": "The ancient philosopher ___ ___ wisdom rather than material wealth.",
-    "answer_sense": "ara, peşinde ol, talep et",
+    "answer_sense": "aramak, peşinde olmak, talep etmek",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -50056,7 +50055,7 @@
     ],
     "senses": [
       {
-        "tr": "ara, peşinde ol, talep et",
+        "tr": "aramak, peşinde olmak, talep etmek",
         "ex": "",
         "syn": ""
       }
@@ -50138,7 +50137,7 @@
     "tr_hi": "ters düşüyor",
     "en_full": "His recent decisions go against everything the company stands for.",
     "en_prompt": "His recent decisions ___ ___ everything the company stands for.",
-    "answer_sense": "-e karşı çık; -e ters düş; aleyhine ol",
+    "answer_sense": "-e karşı çıkmak; -e ters düşmek; aleyhine olmak",
     "answer_syn": "",
     "distractor_verbs": [
       "walk",
@@ -50156,7 +50155,7 @@
     ],
     "senses": [
       {
-        "tr": "-e karşı çık; -e ters düş; aleyhine ol",
+        "tr": "-e karşı çıkmak; -e ters düşmek; aleyhine olmak",
         "ex": "",
         "syn": ""
       }
@@ -50176,12 +50175,12 @@
     "similar": [
       {
         "pv": "oppose",
-        "tr": "karşı çık",
+        "tr": "karşı çıkmak",
         "diff": "Oppose açıkça karşı durmaktır; go against bir ilke/beklentiyle çelişmek ya da ona ters düşmektir."
       },
       {
         "pv": "turn against",
-        "tr": "-e düşman kesil",
+        "tr": "-e düşman kesilmek",
         "diff": "Turn against önceden desteklerken karşı tarafa geçmektir; go against baştan beri bir şeye ters düşmektir."
       }
     ],
@@ -50245,7 +50244,7 @@
     "tr_hi": "yüzüne vurulmadı",
     "en_full": "The old mistake was never held against him.",
     "en_prompt": "The old mistake was never ___ ___ him.",
-    "answer_sense": "(kusuru) yüzüne vur, kin tut",
+    "answer_sense": "(kusuru) yüzüne vurmak, kin tutmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -50263,7 +50262,7 @@
     ],
     "senses": [
       {
-        "tr": "(kusuru) yüzüne vur, kin tut",
+        "tr": "(kusuru) yüzüne vurmak, kin tutmak",
         "ex": "",
         "syn": ""
       }
@@ -50283,12 +50282,12 @@
     "similar": [
       {
         "pv": "blame for",
-        "tr": "-den dolayı suçla",
+        "tr": "-den dolayı suçlamak",
         "diff": "Blame for bir olay için sorumlu tutmaktır; hold against o kusuru unutmayıp kişiye karşı kin/olumsuzluk beslemektir."
       },
       {
         "pv": "resent",
-        "tr": "içerle, gücenmek",
+        "tr": "içerlemek, gücenmek",
         "diff": "Resent içten içe gücenmektir; hold against o gücenmeyi kişinin aleyhine sürekli akılda tutmaktır."
       }
     ],
@@ -50350,7 +50349,7 @@
     "tr_hi": "aleyhine işleyebilir",
     "en_full": "Her lack of experience might count against her during the interview.",
     "en_prompt": "Her lack of experience might ___ ___ her during the interview.",
-    "answer_sense": "aleyhine işle, olumsuz say",
+    "answer_sense": "aleyhine işlemek, olumsuz saymak",
     "answer_syn": "",
     "distractor_verbs": [
       "guard",
@@ -50368,7 +50367,7 @@
     ],
     "senses": [
       {
-        "tr": "aleyhine işle, olumsuz say",
+        "tr": "aleyhine işlemek, olumsuz saymak",
         "ex": "",
         "syn": ""
       }
@@ -50383,7 +50382,7 @@
     "similar": [
       {
         "pv": "work against",
-        "tr": "aleyhine işle",
+        "tr": "aleyhine işlemek",
         "diff": "Work against sürekli bir engel/dezavantaj oluşturmaktır; count against bir değerlendirmede eksi puan olarak sayılmaktır."
       },
       {
@@ -50450,7 +50449,7 @@
     "tr_hi": "karşı tartılacak",
     "en_full": "All the financial risks will be weighed against the benefits.",
     "en_prompt": "All the financial risks will be ___ ___ the benefits.",
-    "answer_sense": "karşılaştırıp tart; -e karşı değerlendir",
+    "answer_sense": "karşılaştırıp tartmak; -e karşı değerlendirmek",
     "answer_syn": "",
     "distractor_verbs": [
       "guarded",
@@ -50468,7 +50467,7 @@
     ],
     "senses": [
       {
-        "tr": "karşılaştırıp tart; -e karşı değerlendir",
+        "tr": "karşılaştırıp tartmak; -e karşı değerlendirmek",
         "ex": "",
         "syn": ""
       }
@@ -50488,12 +50487,12 @@
     "similar": [
       {
         "pv": "balance against",
-        "tr": "-e karşı tart/dengele",
+        "tr": "-e karşı tartmak/dengelemek",
         "diff": "Balance against iki tarafı denge içinde değerlendirmektir; weigh against bir tarafın ağırlığını diğerine karşı ölçmektir."
       },
       {
         "pv": "offset",
-        "tr": "dengele, telafi et",
+        "tr": "dengelemek, telafi etmek",
         "diff": "Offset bir olumsuzluğu bir olumluyla dengelemektir; weigh against artı ve eksileri karşılaştırıp tartmaktır."
       }
     ],
@@ -50556,7 +50555,7 @@
     "tr_hi": "düşman kesilmesine",
     "en_full": "The harsh rumors caused the public to turn against the politician.",
     "en_prompt": "The harsh rumors caused the public to ___ ___ the politician.",
-    "answer_sense": "-e düşman kesil; -e karşı kışkırt",
+    "answer_sense": "-e düşman kesilmek; -e karşı kışkırtmak",
     "answer_syn": "",
     "distractor_verbs": [
       "move",
@@ -50574,7 +50573,7 @@
     ],
     "senses": [
       {
-        "tr": "-e düşman kesil; -e karşı kışkırt",
+        "tr": "-e düşman kesilmek; -e karşı kışkırtmak",
         "ex": "",
         "syn": ""
       }
@@ -50594,12 +50593,12 @@
     "similar": [
       {
         "pv": "go against",
-        "tr": "-e ters düş, karşı çık",
+        "tr": "-e ters düşmek, karşı çıkmak",
         "diff": "Go against baştan beri bir şeyle çelişmektir; turn against önceden destekleyip sonradan karşı tarafa geçmektir."
       },
       {
         "pv": "rebel against",
-        "tr": "-e başkaldır",
+        "tr": "-e başkaldırmak",
         "diff": "Rebel against otoriteye açıkça isyan etmektir; turn against tutumun düşmanlığa dönmesidir."
       }
     ],
@@ -50662,7 +50661,7 @@
     "tr_hi": "karşı tedbir alacak",
     "en_full": "The new software is designed to guard against cyber attacks.",
     "en_prompt": "The new software is designed to ___ ___ cyber attacks.",
-    "answer_sense": "-e karşı tedbir al, sakın",
+    "answer_sense": "-e karşı tedbir almak, sakınmak",
     "answer_syn": "",
     "distractor_verbs": [
       "bake",
@@ -50680,7 +50679,7 @@
     ],
     "senses": [
       {
-        "tr": "-e karşı tedbir al, sakın",
+        "tr": "-e karşı tedbir almak, sakınmak",
         "ex": "",
         "syn": ""
       }
@@ -50695,12 +50694,12 @@
     "similar": [
       {
         "pv": "protect against",
-        "tr": "-e karşı koru",
+        "tr": "-e karşı korumak",
         "diff": "Protect against zaten gelen bir zarardan korumaktır; guard against olası bir tehlikeye karşı önceden tedbir almaktır."
       },
       {
         "pv": "ward off",
-        "tr": "savuştur, uzak tut",
+        "tr": "savuşturmak, uzak tutmak",
         "diff": "Ward off yaklaşan bir tehdidi/hastalığı uzak tutmaktır; guard against ona karşı sürekli tetikte olup önlem almaktır."
       }
     ],
@@ -50763,7 +50762,7 @@
     "tr_hi": "aleyhine çalıştı",
     "en_full": "The tight deadline worked against our team throughout the project.",
     "en_prompt": "The tight deadline ___ ___ our team throughout the project.",
-    "answer_sense": "aleyhine çalış, engel oluştur",
+    "answer_sense": "aleyhine çalışmak, engel oluşturmak",
     "answer_syn": "",
     "distractor_verbs": [
       "guarded",
@@ -50781,7 +50780,7 @@
     ],
     "senses": [
       {
-        "tr": "aleyhine çalış, engel oluştur",
+        "tr": "aleyhine çalışmak, engel oluşturmak",
         "ex": "",
         "syn": ""
       }
@@ -50801,12 +50800,12 @@
     "similar": [
       {
         "pv": "count against",
-        "tr": "aleyhine say",
+        "tr": "aleyhine saymak",
         "diff": "Count against bir değerlendirmede eksi olarak sayılmaktır; work against süreç boyunca sürekli engel oluşturmaktır."
       },
       {
         "pv": "hinder",
-        "tr": "engelle, sekteye uğrat",
+        "tr": "engellemek, sekteye uğratmak",
         "diff": "Hinder ilerlemeyi yavaşlatmaktır; work against bir etkenin sürekli aleyhte çalışmasıdır."
       }
     ],
@@ -50869,7 +50868,7 @@
     "tr_hi": "karşısına rakip olarak çıkmaya",
     "en_full": "She decided to run against the incumbent mayor in the upcoming election.",
     "en_prompt": "She decided to ___ ___ the incumbent mayor in the upcoming election.",
-    "answer_sense": "(rakip olarak) karşısına çık; ters düş",
+    "answer_sense": "(rakip olarak) karşısına çıkmak; ters düşmek",
     "answer_syn": "",
     "distractor_verbs": [
       "sing",
@@ -50887,7 +50886,7 @@
     ],
     "senses": [
       {
-        "tr": "(rakip olarak) karşısına çık; ters düş",
+        "tr": "(rakip olarak) karşısına çıkmak; ters düşmek",
         "ex": "",
         "syn": ""
       }
@@ -50907,12 +50906,12 @@
     "similar": [
       {
         "pv": "stand against",
-        "tr": "-e karşı aday ol/dur",
+        "tr": "-e karşı aday olmak/durmak",
         "diff": "Stand against İngiliz İngilizcesinde bir seçimde rakip olarak çıkmaktır; run against Amerikan İngilizcesinde aynı anlamı taşır."
       },
       {
         "pv": "compete with",
-        "tr": "-le yarış",
+        "tr": "-le yarışmak",
         "diff": "Compete with genel rekabettir; run against özellikle seçim/yarışta birinin karşısına rakip olarak çıkmaktır."
       }
     ],
@@ -50975,7 +50974,7 @@
     "tr_hi": "karşı savunma",
     "en_full": "The castle walls were built to defend against hostile invaders.",
     "en_prompt": "The castle walls were built to ___ ___ hostile invaders.",
-    "answer_sense": "-e karşı savun, koru",
+    "answer_sense": "-e karşı savunmak, korumak",
     "answer_syn": "",
     "distractor_verbs": [
       "bake",
@@ -50993,7 +50992,7 @@
     ],
     "senses": [
       {
-        "tr": "-e karşı savun, koru",
+        "tr": "-e karşı savunmak, korumak",
         "ex": "",
         "syn": ""
       }
@@ -51013,12 +51012,12 @@
     "similar": [
       {
         "pv": "protect against",
-        "tr": "-e karşı koru",
+        "tr": "-e karşı korumak",
         "diff": "Protect against zararın kişiye/şeye ulaşmasını engellemektir; defend against gelen bir saldırıyı aktif olarak savuşturmaktır."
       },
       {
         "pv": "fend off",
-        "tr": "savuştur, def et",
+        "tr": "savuşturmak, defetmek",
         "diff": "Fend off yaklaşan saldırıyı anlık olarak geri püskürtmektir; defend against genel ve sürekli bir savunma sağlamaktır."
       }
     ],
@@ -51081,7 +51080,7 @@
     "tr_hi": "karşı koruyacaktır",
     "en_full": "Proper sunblock will protect against harmful ultraviolet rays.",
     "en_prompt": "Proper sunblock will ___ ___ harmful ultraviolet rays.",
-    "answer_sense": "-e karşı koru, muhafaza et",
+    "answer_sense": "-e karşı korumak, muhafaza etmek",
     "answer_syn": "",
     "distractor_verbs": [
       "count",
@@ -51099,7 +51098,7 @@
     ],
     "senses": [
       {
-        "tr": "-e karşı koru, muhafaza et",
+        "tr": "-e karşı korumak, muhafaza etmek",
         "ex": "",
         "syn": ""
       }
@@ -51114,12 +51113,12 @@
     "similar": [
       {
         "pv": "guard against",
-        "tr": "-e karşı tedbir al",
+        "tr": "-e karşı tedbir almak",
         "diff": "Guard against olası tehlikeye karşı önceden önlem almaktır; protect against fiilen zarardan korumaktır."
       },
       {
         "pv": "shield from",
-        "tr": "-den koru, siper ol",
+        "tr": "-den korumak, siper olmak",
         "diff": "Shield from bir şeyi araya girip örterek korumaktır; protect against genel olarak zarara karşı korumaktır."
       }
     ],
@@ -53949,7 +53948,7 @@
     "tr_hi": "lafı dolandırıp durdu",
     "en_full": "He kept beating around the bush during the interview.",
     "en_prompt": "He kept ___ ___ the bush during the interview.",
-    "answer_sense": "lafı dolandır, döndürüp dur",
+    "answer_sense": "lafı dolandırmak, döndürüp durmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baking",
@@ -53970,7 +53969,7 @@
     ],
     "senses": [
       {
-        "tr": "lafı dolandır, döndürüp dur",
+        "tr": "lafı dolandırmak, döndürüp durmak",
         "ex": "",
         "syn": ""
       }
@@ -54064,7 +54063,7 @@
     "tr_hi": "taşıyıp durdu",
     "en_full": "She carted around the heavy books all afternoon.",
     "en_prompt": "She ___ ___ the heavy books all afternoon.",
-    "answer_sense": "(bir yük gibi) taşıyıp dur, sürükle",
+    "answer_sense": "(bir yük gibi) taşıyıp durmak, sürüklemek",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -54083,7 +54082,7 @@
     ],
     "senses": [
       {
-        "tr": "(bir yük gibi) taşıyıp dur, sürükle",
+        "tr": "(bir yük gibi) taşıyıp durmak, sürüklemek",
         "ex": "",
         "syn": ""
       }
@@ -54169,7 +54168,7 @@
     "tr_hi": "söylenti dolaştı",
     "en_full": "A lot of rumors floated around after the meeting.",
     "en_prompt": "A lot of rumors ___ ___ after the meeting.",
-    "answer_sense": "ortalıkta dolaş, (söylenti) gez",
+    "answer_sense": "ortalıkta dolaşmak, (söylenti) gezmek",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -54187,7 +54186,7 @@
     ],
     "senses": [
       {
-        "tr": "ortalıkta dolaş, (söylenti) gez",
+        "tr": "ortalıkta dolaşmak, (söylenti) gezmek",
         "ex": "",
         "syn": ""
       }
@@ -54270,7 +54269,7 @@
     "tr_hi": "gürültülü şakalaşmayı",
     "en_full": "The children were told to stop horsing around in the room.",
     "en_prompt": "The children were told to stop ___ ___ in the room.",
-    "answer_sense": "gürültülü şakalaş, hoyratça oyna",
+    "answer_sense": "gürültülü şakalaşmak, hoyratça oynamak",
     "answer_syn": "",
     "distractor_verbs": [
       "baking",
@@ -54289,7 +54288,7 @@
     ],
     "senses": [
       {
-        "tr": "gürültülü şakalaş, hoyratça oyna",
+        "tr": "gürültülü şakalaşmak, hoyratça oynamak",
         "ex": "",
         "syn": ""
       }
@@ -54383,7 +54382,7 @@
     "tr_hi": "gezinip sürterek",
     "en_full": "He spent the whole summer knocking around the coast.",
     "en_prompt": "He spent the whole summer ___ ___ the coast.",
-    "answer_sense": "(bir yerlerde) sürt, gezin; hırpala",
+    "answer_sense": "(bir yerlerde) sürtmek, gezinmek; hırpalamak",
     "answer_syn": "",
     "distractor_verbs": [
       "pushing",
@@ -54401,7 +54400,7 @@
     ],
     "senses": [
       {
-        "tr": "(bir yerlerde) sürt, gezin; hırpala",
+        "tr": "(bir yerlerde) sürtmek, gezinmek; hırpalamak",
         "ex": "",
         "syn": ""
       }
@@ -54495,7 +54494,7 @@
     "tr_hi": "Süklüm püklüm dolaşmayı",
     "en_full": "Stop moping around and do something constructive today.",
     "en_prompt": "Stop ___ ___ and do something constructive today.",
-    "answer_sense": "süklüm püklüm dolaş, mızmızlan",
+    "answer_sense": "süklüm püklüm dolaşmak, mızmızlanmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baking",
@@ -54513,7 +54512,7 @@
     ],
     "senses": [
       {
-        "tr": "süklüm püklüm dolaş, mızmızlan",
+        "tr": "süklüm püklüm dolaşmak, mızmızlanmak",
         "ex": "",
         "syn": ""
       }
@@ -54606,7 +54605,7 @@
     "tr_hi": "gizlice araştırma yapan",
     "en_full": "An inquisitive journalist was seen nosing around near the office.",
     "en_prompt": "An inquisitive journalist was seen ___ ___ near the office.",
-    "answer_sense": "burnunu sok, gizlice araştır",
+    "answer_sense": "burnunu sokmak, gizlice araştırmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baking",
@@ -54624,7 +54623,7 @@
     ],
     "senses": [
       {
-        "tr": "burnunu sok, gizlice araştır",
+        "tr": "burnunu sokmak, gizlice araştırmak",
         "ex": "",
         "syn": ""
       }
@@ -54722,7 +54721,7 @@
     "tr_hi": "karıştırmaya",
     "en_full": "She started rooting around in her bag for the missing key.",
     "en_prompt": "She started ___ ___ in her bag for the missing key.",
-    "answer_sense": "eşele, karıştırarak ara",
+    "answer_sense": "eşelemek, karıştırarak aramak",
     "answer_syn": "",
     "distractor_verbs": [
       "baking",
@@ -54740,7 +54739,7 @@
     ],
     "senses": [
       {
-        "tr": "eşele, karıştırarak ara",
+        "tr": "eşelemek, karıştırarak aramak",
         "ex": "",
         "syn": ""
       }
@@ -54829,7 +54828,7 @@
     "tr_hi": "yerini değiştirdi",
     "en_full": "He shifted around the furniture to create more open space.",
     "en_prompt": "He ___ ___ the furniture to create more open space.",
-    "answer_sense": "yerlerini değiştir, oradan oraya al",
+    "answer_sense": "yerlerini değiştirmek, oradan oraya almak",
     "answer_syn": "",
     "distractor_verbs": [
       "painted",
@@ -54848,7 +54847,7 @@
     ],
     "senses": [
       {
-        "tr": "yerlerini değiştir, oradan oraya al",
+        "tr": "yerlerini değiştirmek, oradan oraya almak",
         "ex": "",
         "syn": ""
       }
@@ -54948,7 +54947,7 @@
     "tr_hi": "karıştırmaya",
     "en_full": "The investigator began snooping around the old warehouse.",
     "en_prompt": "The investigator began ___ ___ the old warehouse.",
-    "answer_sense": "sinsice etrafı karıştır, dikizle",
+    "answer_sense": "sinsice etrafı karıştırmak, dikizlemek",
     "answer_syn": "",
     "distractor_verbs": [
       "baking",
@@ -54966,7 +54965,7 @@
     ],
     "senses": [
       {
-        "tr": "sinsice etrafı karıştır, dikizle",
+        "tr": "sinsice etrafı karıştırmak, dikizlemek",
         "ex": "",
         "syn": ""
       }
@@ -55213,11 +55212,6 @@
       },
       {
         "tr": "enerjiyle saldırmak",
-        "ex": "",
-        "syn": ""
-      },
-      {
-        "tr": "girişmek",
         "ex": "",
         "syn": ""
       }
@@ -63207,7 +63201,7 @@
     "tr_hi": "asgariye indirdi",
     "en_full": "The company pared down its operating expenses to survive the crisis.",
     "en_prompt": "The company ___ ___ its operating expenses to survive the crisis.",
-    "answer_sense": "buda(mak), kıs(mak), asgariye indir(mek)",
+    "answer_sense": "budamak, kısmak, asgariye indirmek",
     "answer_syn": "reduce, trim",
     "distractor_verbs": [
       "yawned",
@@ -63225,7 +63219,7 @@
     ],
     "senses": [
       {
-        "tr": "buda(mak), kıs(mak), asgariye indir(mek)",
+        "tr": "budamak, kısmak, asgariye indirmek",
         "ex": "The company pared down its operating expenses to survive the crisis.",
         "syn": "reduce, trim"
       }
@@ -63328,7 +63322,7 @@
     "tr_hi": "üstünü aradı",
     "en_full": "The security officer patted down the suspect before letting him inside.",
     "en_prompt": "The security officer ___ ___ the suspect before letting him inside.",
-    "answer_sense": "(aramak için) üstünü ara(mak), yokla(mak)",
+    "answer_sense": "(aramak için) üstünü aramak, yoklamak",
     "answer_syn": "frisk",
     "distractor_verbs": [
       "shivered",
@@ -63346,7 +63340,7 @@
     ],
     "senses": [
       {
-        "tr": "(aramak için) üstünü ara(mak), yokla(mak)",
+        "tr": "(aramak için) üstünü aramak, yoklamak",
         "ex": "The police officer patted down the suspect for weapons.",
         "syn": "frisk"
       },
@@ -63495,7 +63489,7 @@
     "tr_hi": "sesini kesti",
     "en_full": "The noisy class piped down immediately after the teacher spoke.",
     "en_prompt": "The noisy class ___ ___ immediately after the teacher spoke.",
-    "answer_sense": "sesini kes(mek), sus(mak)",
+    "answer_sense": "sesini kesmek, susmak",
     "answer_syn": "be quiet",
     "distractor_verbs": [
       "let",
@@ -63513,7 +63507,7 @@
     ],
     "senses": [
       {
-        "tr": "sesini kes(mek), sus(mak)",
+        "tr": "sesini kesmek, susmak",
         "ex": "Tell them to pipe down so we can hear the announcement.",
         "syn": "be quiet, shut up"
       }
@@ -63595,7 +63589,7 @@
     "tr_hi": "yatıştı",
     "en_full": "The loud crowd slowly quieted down after the official announcement.",
     "en_prompt": "The loud crowd slowly ___ ___ after the official announcement.",
-    "answer_sense": "sakinleş(mek), sessizleş(mek)",
+    "answer_sense": "sakinleşmek, sessizleşmek",
     "answer_syn": "become calm",
     "distractor_verbs": [
       "shot",
@@ -63613,12 +63607,12 @@
     ],
     "senses": [
       {
-        "tr": "sakinleş(mek), sessizleş(mek)",
+        "tr": "sakinleşmek, sessizleşmek",
         "ex": "The children quieted down when the movie started.",
         "syn": "become quiet, calm down"
       },
       {
-        "tr": "sakinleştir(mek), gürültüsünü kes(mek)",
+        "tr": "sakinleştirmek, gürültüsünü kesmek",
         "ex": "She tried to quiet down the crying baby.",
         "syn": "soothe, silence"
       }
@@ -63706,7 +63700,7 @@
     "tr_hi": "küçülttü",
     "en_full": "The firm scaled down its production targets due to lower demand.",
     "en_prompt": "The firm ___ ___ its production targets due to lower demand.",
-    "answer_sense": "küçült(mek), ölçeğini düşür(mek)",
+    "answer_sense": "küçültmek, ölçeğini düşürmek",
     "answer_syn": "reduce in scale",
     "distractor_verbs": [
       "trembled",
@@ -63724,7 +63718,7 @@
     ],
     "senses": [
       {
-        "tr": "küçült(mek), ölçeğini düşür(mek)",
+        "tr": "küçültmek, ölçeğini düşürmek",
         "ex": "They scaled down their investment plans for next year.",
         "syn": "reduce, downsize"
       }
@@ -63826,7 +63820,7 @@
     "tr_hi": "haraç sızdırdı",
     "en_full": "The corrupt officials shook down local store owners for extra money.",
     "en_prompt": "The corrupt officials ___ ___ local store owners for extra money.",
-    "answer_sense": "haraç sızdır(mak), tehditle para almak",
+    "answer_sense": "haraç sızdırmak, tehditle para almak",
     "answer_syn": "extort money from",
     "distractor_verbs": [
       "baked",
@@ -63844,7 +63838,7 @@
     ],
     "senses": [
       {
-        "tr": "haraç sızdır(mak), tehditle para almak",
+        "tr": "haraç sızdırmak, tehditle para almak",
         "ex": "Gang members shook down shopkeepers for protection money.",
         "syn": "extort, blackmail"
       },
@@ -63977,7 +63971,7 @@
     "tr_hi": "sakinleşti",
     "en_full": "He simmered down after taking a quiet walk outside.",
     "en_prompt": "He ___ ___ after taking a quiet walk outside.",
-    "answer_sense": "(öfke/heyecan) yatış(mak), sakinleş(mek)",
+    "answer_sense": "(öfke/heyecan) yatışmak, sakinleşmek",
     "answer_syn": "calm down",
     "distractor_verbs": [
       "turned",
@@ -63995,7 +63989,7 @@
     ],
     "senses": [
       {
-        "tr": "(öfke/heyecan) yatış(mak), sakinleş(mek)",
+        "tr": "(öfke/heyecan) yatışmak, sakinleşmek",
         "ex": "Give him a few minutes to simmer down before talking to him.",
         "syn": "cool off, calm down"
       }
@@ -64088,7 +64082,7 @@
     "tr_hi": "zayıfladı",
     "en_full": "She slimmed down significantly after adopting a healthy workout routine.",
     "en_prompt": "She ___ ___ significantly after adopting a healthy workout routine.",
-    "answer_sense": "incel(mek), zayıfla(mak)",
+    "answer_sense": "incelmek, zayıflamak",
     "answer_syn": "become slimmer",
     "distractor_verbs": [
       "baked",
@@ -64106,7 +64100,7 @@
     ],
     "senses": [
       {
-        "tr": "incel(mek), zayıfla(mak)",
+        "tr": "incelmek, zayıflamak",
         "ex": "He slimmed down by cutting out junk food.",
         "syn": "lose weight"
       },
@@ -64227,7 +64221,7 @@
     "tr_hi": "görevden çekildi",
     "en_full": "The chief executive officer stepped down after a decade of service.",
     "en_prompt": "The chief executive officer ___ ___ after a decade of service.",
-    "answer_sense": "(görevden/makamdan) çekil(mek), ayrıl(mak)",
+    "answer_sense": "(görevden/makamdan) çekilmek, ayrılmak",
     "answer_syn": "resign",
     "distractor_verbs": [
       "painted",
@@ -64245,7 +64239,7 @@
     ],
     "senses": [
       {
-        "tr": "(görevden/makamdan) çekil(mek), ayrıl(mak)",
+        "tr": "(görevden/makamdan) çekilmek, ayrılmak",
         "ex": "The minister was forced to step down following the scandal.",
         "syn": "resign, stand down"
       }
@@ -64338,7 +64332,7 @@
     "tr_hi": "fiyatını pazarlıkla düşürdü",
     "en_full": "She talked down the price of the vintage carpet after long bargaining.",
     "en_prompt": "She ___ ___ the price of the vintage carpet after long bargaining.",
-    "answer_sense": "(fiyatı) pazarlıkla düşür(mek), kırdırmak",
+    "answer_sense": "(fiyatı) pazarlıkla düşürmek, kırdırmak",
     "answer_syn": "reduce by talking",
     "distractor_verbs": [
       "hesitated",
@@ -64356,7 +64350,7 @@
     ],
     "senses": [
       {
-        "tr": "(fiyatı) pazarlıkla düşür(mek), kırdırmak",
+        "tr": "(fiyatı) pazarlıkla düşürmek, kırdırmak",
         "ex": "He talked down the seller from 500 dollars to 400 dollars.",
         "syn": "haggle down, lower"
       },
@@ -70918,7 +70912,7 @@
     "tr_hi": "geri geri çarptı",
     "en_full": "He accidentally backed into a parked car while leaving the driveway.",
     "en_prompt": "He accidentally ___ ___ a parked car while leaving the driveway.",
-    "answer_sense": "(geri geri) çarp",
+    "answer_sense": "(geri geri) çarpmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -70938,12 +70932,12 @@
     ],
     "senses": [
       {
-        "tr": "(geri geri) çarp",
+        "tr": "(geri geri) çarpmak",
         "ex": "",
         "syn": ""
       },
       {
-        "tr": "farkında olmadan gir",
+        "tr": "farkında olmadan girmek",
         "ex": "",
         "syn": ""
       }
@@ -71036,7 +71030,7 @@
     "tr_hi": "derinlemesine araştırdı",
     "en_full": "The auditor delved into the company's financial history to find the missing funds.",
     "en_prompt": "The auditor ___ ___ the company's financial history to find the missing funds.",
-    "answer_sense": "derinlemesine araştır",
+    "answer_sense": "derinlemesine araştırmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -71057,12 +71051,12 @@
     ],
     "senses": [
       {
-        "tr": "derinlemesine araştır",
+        "tr": "derinlemesine araştırmak",
         "ex": "",
         "syn": ""
       },
       {
-        "tr": "eşele",
+        "tr": "eşelemek",
         "ex": "",
         "syn": ""
       }
@@ -71156,7 +71150,7 @@
     "tr_hi": "birikimine el attı",
     "en_full": "She dipped into her savings to pay for the unexpected medical bills.",
     "en_prompt": "She ___ ___ her savings to pay for the unexpected medical bills.",
-    "answer_sense": "(birikime) el at",
+    "answer_sense": "(birikime) el atmak",
     "answer_syn": "",
     "distractor_verbs": [
       "mailed",
@@ -71177,13 +71171,13 @@
     ],
     "senses": [
       {
-        "tr": "(birikime) el at"
+        "tr": "(birikime) el atmak"
       },
       {
-        "tr": "-e göz at"
+        "tr": "-e göz atmak"
       },
       {
-        "tr": "şöyle bir bak"
+        "tr": "şöyle bir bakmak"
       }
     ],
     "family": [
@@ -71264,7 +71258,7 @@
     "tr_hi": "balıklama daldı",
     "en_full": "After a short break, the team dived into the new project with great enthusiasm.",
     "en_prompt": "After a short break, the team ___ ___ the new project with great enthusiasm.",
-    "answer_sense": "(işe) balıklama dal",
+    "answer_sense": "(işe) balıklama dalmak",
     "answer_syn": "",
     "distractor_verbs": [
       "cooked",
@@ -71284,12 +71278,12 @@
     ],
     "senses": [
       {
-        "tr": "(işe) balıklama dal",
+        "tr": "(işe) balıklama dalmak",
         "ex": "",
         "syn": ""
       },
       {
-        "tr": "hevesle giriş",
+        "tr": "hevesle girişmek",
         "ex": "",
         "syn": ""
       }
@@ -71383,7 +71377,7 @@
     "tr_hi": "girmeyi",
     "en_full": "Both nations agreed to enter into a formal agreement regarding trade relations.",
     "en_prompt": "Both nations agreed to ___ ___ a formal agreement regarding trade relations.",
-    "answer_sense": "(anlaşmaya) gir",
+    "answer_sense": "(anlaşmaya) girmek",
     "answer_syn": "",
     "distractor_verbs": [
       "bake",
@@ -71401,17 +71395,17 @@
     ],
     "senses": [
       {
-        "tr": "(anlaşmaya) gir",
+        "tr": "(anlaşmaya) girmek",
         "ex": "",
         "syn": ""
       },
       {
-        "tr": "taraf ol",
+        "tr": "taraf olmak",
         "ex": "",
         "syn": ""
       },
       {
-        "tr": "-e dahil ol",
+        "tr": "-e dahil olmak",
         "ex": "",
         "syn": ""
       }
@@ -71494,7 +71488,7 @@
     "tr_hi": "tam bir sessizliğe gömüldü",
     "en_full": "After a long argument, the room lapsed into complete silence.",
     "en_prompt": "After a long argument, the room ___ ___ complete silence.",
-    "answer_sense": "(kötü hâle) düş",
+    "answer_sense": "(kötü hâle) düşmek",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -71513,17 +71507,17 @@
     ],
     "senses": [
       {
-        "tr": "(kötü hâle) düş",
+        "tr": "(kötü hâle) düşmek",
         "ex": "",
         "syn": ""
       },
       {
-        "tr": "kay",
+        "tr": "kaymak",
         "ex": "",
         "syn": ""
       },
       {
-        "tr": "(sessizliğe) gömül",
+        "tr": "(sessizliğe) gömülmek",
         "ex": "",
         "syn": ""
       }
@@ -71606,7 +71600,7 @@
     "tr_hi": "açıklamasına dalıverdi",
     "en_full": "Without any hesitation, the professor launched into a detailed explanation of the theory.",
     "en_prompt": "Without any hesitation, the professor ___ ___ a detailed explanation of the theory.",
-    "answer_sense": "(coşkuyla) -e giriş",
+    "answer_sense": "(coşkuyla) -e girişmek",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -71626,12 +71620,12 @@
     ],
     "senses": [
       {
-        "tr": "(coşkuyla) -e giriş",
+        "tr": "(coşkuyla) -e girişmek",
         "ex": "",
         "syn": ""
       },
       {
-        "tr": "dalıver",
+        "tr": "dalıvermek",
         "ex": "",
         "syn": ""
       }
@@ -71721,7 +71715,7 @@
     "tr_hi": "ekonomik krize gömüldü",
     "en_full": "The entire nation plunged into an economic crisis following the market crash.",
     "en_prompt": "The entire nation ___ ___ an economic crisis following the market crash.",
-    "answer_sense": "-e dal",
+    "answer_sense": "-e dalmak",
     "answer_syn": "",
     "distractor_verbs": [
       "sang",
@@ -71740,17 +71734,17 @@
     ],
     "senses": [
       {
-        "tr": "-e dal",
+        "tr": "-e dalmak",
         "ex": "",
         "syn": ""
       },
       {
-        "tr": "atla",
+        "tr": "atlamak",
         "ex": "",
         "syn": ""
       },
       {
-        "tr": "(karanlığa) göm",
+        "tr": "(karanlığa) gömmek",
         "ex": "",
         "syn": ""
       }
@@ -71833,7 +71827,7 @@
     "tr_hi": "fazla anlam yüklememelisin",
     "en_full": "You shouldn't read into his polite comment; he was only being friendly.",
     "en_prompt": "You shouldn't ___ ___ his polite comment; he was only being friendly.",
-    "answer_sense": "-e olmadık anlam yükle",
+    "answer_sense": "-e olmadık anlam yüklemek",
     "answer_syn": "",
     "distractor_verbs": [
       "bake",
@@ -71851,12 +71845,12 @@
     ],
     "senses": [
       {
-        "tr": "-e olmadık anlam yükle",
+        "tr": "-e olmadık anlam yüklemek",
         "ex": "",
         "syn": ""
       },
       {
-        "tr": "fazla yorumla",
+        "tr": "fazla yorumlamak",
         "ex": "",
         "syn": ""
       }
@@ -71938,7 +71932,7 @@
     "tr_hi": "uykuya daldı",
     "en_full": "Exhausted after work, he sank into a deep sleep on the comfortable sofa.",
     "en_prompt": "Exhausted after work, he ___ ___ a deep sleep on the comfortable sofa.",
-    "answer_sense": "-e göm(ül)",
+    "answer_sense": "-e gömülmek",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -71958,17 +71952,17 @@
     ],
     "senses": [
       {
-        "tr": "-e göm(ül)",
+        "tr": "-e gömülmek",
         "ex": "",
         "syn": ""
       },
       {
-        "tr": "bat",
+        "tr": "batmak",
         "ex": "",
         "syn": ""
       },
       {
-        "tr": "(uykuya) dal",
+        "tr": "(uykuya) dalmak",
         "ex": "",
         "syn": ""
       }
@@ -73708,7 +73702,7 @@
     "tr_hi": "soydular",
     "en_full": "They carefully peeled off the old wallpaper before painting the room.",
     "en_prompt": "They carefully ___ ___ the old wallpaper before painting the room.",
-    "answer_sense": "soy(ul)mak, kabuğunu çıkarmak",
+    "answer_sense": "soymak, soyulmak, kabuğunu çıkarmak",
     "answer_syn": "remove a layer",
     "distractor_verbs": [
       "baked",
@@ -73726,7 +73720,7 @@
     ],
     "senses": [
       {
-        "tr": "soy(ul)mak, kabuğunu çıkarmak",
+        "tr": "soymak, soyulmak, kabuğunu çıkarmak",
         "ex": "She peeled off the label from the glass jar.",
         "syn": "remove layer"
       },
@@ -85102,11 +85096,6 @@
     ],
     "similar": [
       {
-        "pv": "look over",
-        "tr": "gözden geçirmek",
-        "diff": ""
-      },
-      {
         "pv": "bypass",
         "tr": "devre dışı bırakmak / atlamak",
         "diff": ""
@@ -86546,7 +86535,7 @@
     "tr_hi": "atlatmasını sağladı",
     "en_full": "The dedicated doctors brought the patient through the severe illness.",
     "en_prompt": "The dedicated doctors ___ the patient ___ the severe illness.",
-    "answer_sense": "(zor durumdan) çıkar, kurtar, atlat",
+    "answer_sense": "(zor durumdan) çıkarmak, kurtarmak, atlatmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -86565,7 +86554,7 @@
     ],
     "senses": [
       {
-        "tr": "(zor durumdan) çıkar, kurtar, atlat",
+        "tr": "(zor durumdan) çıkarmak, kurtarmak, atlatmak",
         "ex": "",
         "syn": ""
       }
@@ -93460,7 +93449,7 @@
         "answer_sense": "(sorundan/konudan) kaçınmak",
         "answer_syn": "avoid",
         "distractor_verbs": [
-          "run",
+          "paint",
           "drive",
           "bake"
         ],
@@ -94252,7 +94241,7 @@
     "tr_hi": "eleştirilere maruz kaldı",
     "en_full": "The government came in for severe criticism over its economic policies.",
     "en_prompt": "The government ___ ___ severe criticism over its economic policies.",
-    "answer_sense": "(eleştiri/tepki) al, maruz kal",
+    "answer_sense": "(eleştiri/tepki) almak, maruz kalmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -94275,7 +94264,7 @@
     ],
     "senses": [
       {
-        "tr": "(eleştiri/tepki) al, maruz kal",
+        "tr": "(eleştiri/tepki) almak, maruz kalmak",
         "ex": "",
         "syn": ""
       }
@@ -94357,7 +94346,7 @@
     "tr_hi": "farkına varması",
     "en_full": "It took him a while to catch on to their secret plan.",
     "en_prompt": "It took him a while to ___ ___ their secret plan.",
-    "answer_sense": "(numarayı) çak, farkına var",
+    "answer_sense": "(numarayı) çakmak, farkına varmak",
     "answer_syn": "",
     "distractor_verbs": [
       "bake",
@@ -94381,7 +94370,7 @@
     ],
     "senses": [
       {
-        "tr": "(numarayı) çak, farkına var",
+        "tr": "(numarayı) çakmak, farkına varmak",
         "ex": "",
         "syn": ""
       }
@@ -94463,7 +94452,7 @@
     "tr_hi": "yaltaklanmaya",
     "en_full": "He tried to cozy up to the boss to get a promotion.",
     "en_prompt": "He tried to ___ ___ the boss to get a promotion.",
-    "answer_sense": "(çıkar için) yanaş, yaltaklan",
+    "answer_sense": "(çıkar için) yanaşmak, yaltaklanmak",
     "answer_syn": "",
     "distractor_verbs": [
       "paint",
@@ -94485,7 +94474,7 @@
     ],
     "senses": [
       {
-        "tr": "(çıkar için) yanaş, yaltaklan",
+        "tr": "(çıkar için) yanaşmak, yaltaklanmak",
         "ex": "",
         "syn": ""
       }
@@ -94569,7 +94558,7 @@
     "tr_hi": "dâhil olmak",
     "en_full": "Several investors wanted to get in on the lucrative deal.",
     "en_prompt": "Several investors wanted to ___ ___ the lucrative deal.",
-    "answer_sense": "(işe/fırsata) dâhil ol, ortak ol",
+    "answer_sense": "(işe/fırsata) dâhil olmak, ortak olmak",
     "answer_syn": "",
     "distractor_verbs": [
       "bake",
@@ -94590,7 +94579,7 @@
     ],
     "senses": [
       {
-        "tr": "(işe/fırsata) dâhil ol, ortak ol",
+        "tr": "(işe/fırsata) dâhil olmak, ortak olmak",
         "ex": "",
         "syn": ""
       }
@@ -94673,7 +94662,7 @@
     "tr_hi": "yaramazlık yaparlar",
     "en_full": "The children usually get up to mischief when left unsupervised.",
     "en_prompt": "The children usually ___ ___ mischief when left unsupervised.",
-    "answer_sense": "(yaramazlık) et, karıştır; -e ulaş",
+    "answer_sense": "(yaramazlık) etmek, karıştırmak; -e ulaşmak",
     "answer_syn": "",
     "distractor_verbs": [
       "bake",
@@ -94691,7 +94680,7 @@
     ],
     "senses": [
       {
-        "tr": "(yaramazlık) et, karıştır; -e ulaş",
+        "tr": "(yaramazlık) etmek, karıştırmak; -e ulaşmak",
         "ex": "",
         "syn": ""
       }
@@ -94774,7 +94763,7 @@
     "tr_hi": "vazgeçmeyi",
     "en_full": "She refused to give up on her dream of becoming a doctor.",
     "en_prompt": "She refused to ___ ___ her dream of becoming a doctor.",
-    "answer_sense": "-den umudu kes, vazgeç",
+    "answer_sense": "-den umudu kesmek, vazgeçmek",
     "answer_syn": "",
     "distractor_verbs": [
       "bake",
@@ -94796,7 +94785,7 @@
     ],
     "senses": [
       {
-        "tr": "-den umudu kes, vazgeç",
+        "tr": "-den umudu kesmek, vazgeçmek",
         "ex": "",
         "syn": ""
       }
@@ -94880,7 +94869,7 @@
     "tr_hi": "sert tepki gösterdi",
     "en_full": "The mayor hit out at the press for spreading false rumors.",
     "en_prompt": "The mayor ___ ___ the press for spreading false rumors.",
-    "answer_sense": "-e sert çık, ağır eleştir",
+    "answer_sense": "-e sert çıkmak, ağır eleştirmek",
     "answer_syn": "",
     "distractor_verbs": [
       "cooked",
@@ -94901,7 +94890,7 @@
     ],
     "senses": [
       {
-        "tr": "-e sert çık, ağır eleştir",
+        "tr": "-e sert çıkmak, ağır eleştirmek",
         "ex": "",
         "syn": ""
       }
@@ -94988,7 +94977,7 @@
     "tr_hi": "bilgi saklama",
     "en_full": "I know you have the answer, so don't hold out on me.",
     "en_prompt": "I know you have the answer, so don't ___ ___ me.",
-    "answer_sense": "(bilgiyi) sakla, esirge",
+    "answer_sense": "(bilgiyi) saklamak, esirgemek",
     "answer_syn": "",
     "distractor_verbs": [
       "bake",
@@ -95009,7 +94998,7 @@
     ],
     "senses": [
       {
-        "tr": "(bilgiyi) sakla, esirge",
+        "tr": "(bilgiyi) saklamak, esirgemek",
         "ex": "",
         "syn": ""
       }
@@ -95092,7 +95081,7 @@
     "tr_hi": "söylentiye sarıldı",
     "en_full": "The media quickly latched on to the rumor and made it headline news.",
     "en_prompt": "The media quickly ___ ___ the rumor and made it headline news.",
-    "answer_sense": "-e yapış, sarıl; (fikri) kap",
+    "answer_sense": "-e yapışmak, sarılmak; (fikri) kapmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -95114,7 +95103,7 @@
     ],
     "senses": [
       {
-        "tr": "-e yapış, sarıl; (fikri) kap",
+        "tr": "-e yapışmak, sarılmak; (fikri) kapmak",
         "ex": "",
         "syn": ""
       }
@@ -95192,7 +95181,7 @@
     "tr_hi": "alıp kaçtılar",
     "en_full": "The thieves made away with thousands of dollars in jewelry.",
     "en_prompt": "The thieves ___ ___ thousands of dollars in jewelry.",
-    "answer_sense": "-i alıp kaç, aşır",
+    "answer_sense": "-i alıp kaçmak, aşırmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -95212,7 +95201,7 @@
     ],
     "senses": [
       {
-        "tr": "-i alıp kaç, aşır",
+        "tr": "-i alıp kaçmak, aşırmak",
         "ex": "",
         "syn": ""
       }
@@ -95304,7 +95293,7 @@
     "tr_hi": "buluştuk",
     "en_full": "We met up with our old classmates at the cafe yesterday.",
     "en_prompt": "We ___ ___ our old classmates at the cafe yesterday.",
-    "answer_sense": "(biriyle) buluş, bir araya gel",
+    "answer_sense": "(biriyle) buluşmak, bir araya gelmek",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -95324,7 +95313,7 @@
     ],
     "senses": [
       {
-        "tr": "(biriyle) buluş, bir araya gel",
+        "tr": "(biriyle) buluşmak, bir araya gelmek",
         "ex": "",
         "syn": ""
       }
@@ -95413,7 +95402,7 @@
     "tr_hi": "talebinde bulundu",
     "en_full": "He put in for a transfer to the head office last week.",
     "en_prompt": "He ___ ___ a transfer to the head office last week.",
-    "answer_sense": "(izin/işe) başvur, talepte bulun",
+    "answer_sense": "(izin/işe) başvurmak, talepte bulunmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -95433,7 +95422,7 @@
     ],
     "senses": [
       {
-        "tr": "(izin/işe) başvur, talepte bulun",
+        "tr": "(izin/işe) başvurmak, talepte bulunmak",
         "ex": "",
         "syn": ""
       }
@@ -95514,7 +95503,7 @@
     "tr_hi": "iletişime geçti",
     "en_full": "The company reached out to local charities for collaboration.",
     "en_prompt": "The company ___ ___ local charities for collaboration.",
-    "answer_sense": "-e el uzat, temas kur, ulaş",
+    "answer_sense": "-e el uzatmak, temas kurmak, ulaşmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -95533,7 +95522,7 @@
     ],
     "senses": [
       {
-        "tr": "-e el uzat, temas kur, ulaş",
+        "tr": "-e el uzatmak, temas kurmak, ulaşmak",
         "ex": "",
         "syn": ""
       }
@@ -95616,7 +95605,7 @@
     "tr_hi": "tüm takıma bulaştı",
     "en_full": "His positive attitude rubbed off on the entire team during the project.",
     "en_prompt": "His positive attitude ___ ___ the entire team during the project.",
-    "answer_sense": "(huy/özellik) -e geç, bulaş, sıçra",
+    "answer_sense": "(huy/özellik) -e geçmek, bulaşmak, sıçramak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -95635,7 +95624,7 @@
     ],
     "senses": [
       {
-        "tr": "(huy/özellik) -e geç, bulaş, sıçra",
+        "tr": "(huy/özellik) -e geçmek, bulaşmak, sıçramak",
         "ex": "",
         "syn": ""
       }
@@ -95718,7 +95707,7 @@
     "tr_hi": "alıp kaçtı",
     "en_full": "The thief ran off with the expensive jewelry from the display case.",
     "en_prompt": "The thief ___ ___ the expensive jewelry from the display case.",
-    "answer_sense": "-i alıp kaç; -le kaç",
+    "answer_sense": "-i alıp kaçmak; -le kaçmak",
     "answer_syn": "",
     "distractor_verbs": [
       "mailed",
@@ -95737,7 +95726,7 @@
     ],
     "senses": [
       {
-        "tr": "-i alıp kaç; -le kaç",
+        "tr": "-i alıp kaçmak; -le kaçmak",
         "ex": "",
         "syn": ""
       }
@@ -95834,7 +95823,7 @@
     "tr_hi": "yiğitçe yüzleşti",
     "en_full": "The management squared up to the financial crisis with bold decisions.",
     "en_prompt": "The management ___ ___ the financial crisis with bold decisions.",
-    "answer_sense": "(sorunla) yiğitçe yüzleş; kapış",
+    "answer_sense": "(sorunla) yiğitçe yüzleşmek; kapışmak",
     "answer_syn": "",
     "distractor_verbs": [
       "painted",
@@ -95853,7 +95842,7 @@
     ],
     "senses": [
       {
-        "tr": "(sorunla) yiğitçe yüzleş; kapış",
+        "tr": "(sorunla) yiğitçe yüzleşmek; kapışmak",
         "ex": "",
         "syn": ""
       }
@@ -95936,7 +95925,7 @@
     "tr_hi": "zorbaya karşı durdu",
     "en_full": "She stood up to the aggressive bully and demanded respect.",
     "en_prompt": "She ___ ___ the aggressive bully and demanded respect.",
-    "answer_sense": "-e karşı dur, boyun eğme; dayan",
+    "answer_sense": "-e karşı durmak, boyun eğmemek; dayanmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -95955,7 +95944,7 @@
     ],
     "senses": [
       {
-        "tr": "-e karşı dur, boyun eğme; dayan",
+        "tr": "-e karşı durmak, boyun eğmemek; dayanmak",
         "ex": "",
         "syn": ""
       }
@@ -96038,7 +96027,7 @@
     "tr_hi": "takılmaya başladı",
     "en_full": "He took up with a dubious crowd after dropping out of university.",
     "en_prompt": "He ___ ___ a dubious crowd after dropping out of university.",
-    "answer_sense": "(biriyle) düşüp kalk, ahbap ol",
+    "answer_sense": "(biriyle) düşüp kalkmak, ahbap olmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -96057,7 +96046,7 @@
     ],
     "senses": [
       {
-        "tr": "(biriyle) düşüp kalk, ahbap ol",
+        "tr": "(biriyle) düşüp kalkmak, ahbap olmak",
         "ex": "",
         "syn": ""
       }
@@ -96141,7 +96130,7 @@
     "tr_hi": "örtüştü",
     "en_full": "The results of the study tied in with previous scientific findings.",
     "en_prompt": "The results of the study ___ ___ previous scientific findings.",
-    "answer_sense": "-le bağdaş, örtüş, uyuş",
+    "answer_sense": "-le bağdaşmak, örtüşmek, uyuşmak",
     "answer_syn": "",
     "distractor_verbs": [
       "walked",
@@ -96159,7 +96148,7 @@
     ],
     "senses": [
       {
-        "tr": "-le bağdaş, örtüş, uyuş",
+        "tr": "-le bağdaşmak, örtüşmek, uyuşmak",
         "ex": "",
         "syn": ""
       }
@@ -96248,7 +96237,7 @@
     "tr_hi": "koşacak seviyeye geldi",
     "en_full": "He gradually worked up to running ten kilometers every day.",
     "en_prompt": "He gradually ___ ___ running ten kilometers every day.",
-    "answer_sense": "(yavaş yavaş) -e hazırlan, doğru ilerle",
+    "answer_sense": "(yavaş yavaş) -e hazırlanmak, doğru ilerlemek",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -96267,7 +96256,7 @@
     ],
     "senses": [
       {
-        "tr": "(yavaş yavaş) -e hazırlan, doğru ilerle",
+        "tr": "(yavaş yavaş) -e hazırlanmak, doğru ilerlemek",
         "ex": "",
         "syn": ""
       }
@@ -96350,7 +96339,7 @@
     "tr_hi": "kıvırarak sıyrıldı",
     "en_full": "He wriggled out of going to the family gathering by pretending to be ill.",
     "en_prompt": "He ___ ___ going to the family gathering by pretending to be ill.",
-    "answer_sense": "(kıvırarak) -den sıyrıl, yırt",
+    "answer_sense": "(kıvırarak) -den sıyrılmak, yırtmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -96369,7 +96358,7 @@
     ],
     "senses": [
       {
-        "tr": "(kıvırarak) -den sıyrıl, yırt",
+        "tr": "(kıvırarak) -den sıyrılmak, yırtmak",
         "ex": "",
         "syn": ""
       }
@@ -96453,7 +96442,7 @@
     "tr_hi": "önemli bir miktara ulaştı",
     "en_full": "All these small extra expenses added up to a substantial amount at the end of the month.",
     "en_prompt": "All these small extra expenses ___ ___ a substantial amount at the end of the month.",
-    "answer_sense": "(toplamda) -e var, anlamına gel",
+    "answer_sense": "(toplamda) -e varmak, anlamına gelmek",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -96472,7 +96461,7 @@
     ],
     "senses": [
       {
-        "tr": "(toplamda) -e var, anlamına gel",
+        "tr": "(toplamda) -e varmak, anlamına gelmek",
         "ex": "",
         "syn": ""
       }
@@ -96554,7 +96543,7 @@
     "tr_hi": "tehditkâr bir şekilde yaklaştı",
     "en_full": "The dark storm clouds bore down on the small coastal village.",
     "en_prompt": "The dark storm clouds ___ ___ the small coastal village.",
-    "answer_sense": "-in üstüne yürü, abanarak yaklaş",
+    "answer_sense": "-in üstüne yürümek, abanarak yaklaşmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -96572,7 +96561,7 @@
     ],
     "senses": [
       {
-        "tr": "-in üstüne yürü, abanarak yaklaş",
+        "tr": "-in üstüne yürümek, abanarak yaklaşmak",
         "ex": "",
         "syn": ""
       }
@@ -96656,7 +96645,7 @@
     "tr_hi": "ana siyasi partiden ayrıldı",
     "en_full": "A small faction broke away from the main political party to form a new group.",
     "en_prompt": "A small faction ___ ___ the main political party to form a new group.",
-    "answer_sense": "-den kop, ayrıl, sıyrıl",
+    "answer_sense": "-den kopmak, ayrılmak, sıyrılmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -96675,7 +96664,7 @@
     ],
     "senses": [
       {
-        "tr": "-den kop, ayrıl, sıyrıl",
+        "tr": "-den kopmak, ayrılmak, sıyrılmak",
         "ex": "",
         "syn": ""
       }
@@ -96759,7 +96748,7 @@
     "tr_hi": "hapishaneden kaçtı",
     "en_full": "Three dangerous convicts broke out of the maximum security prison last night.",
     "en_prompt": "Three dangerous convicts ___ ___ the maximum security prison last night.",
-    "answer_sense": "(kalıptan/hapisten) kır, kaç, çık",
+    "answer_sense": "(kalıptan/hapisten) kırmak, kaçmak, çıkmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -96778,7 +96767,7 @@
     ],
     "senses": [
       {
-        "tr": "(kalıptan/hapisten) kır, kaç, çık",
+        "tr": "(kalıptan/hapisten) kırmak, kaçmak, çıkmak",
         "ex": "",
         "syn": ""
       }
@@ -96868,7 +96857,7 @@
     "tr_hi": "sert tedbirler aldı",
     "en_full": "The government clamped down on illegal financial transactions across the country.",
     "en_prompt": "The government ___ ___ illegal financial transactions across the country.",
-    "answer_sense": "-e karşı sertleş, yasak getir",
+    "answer_sense": "-e karşı sertleşmek, yasak getirmek",
     "answer_syn": "",
     "distractor_verbs": [
       "ironed",
@@ -96887,7 +96876,7 @@
     ],
     "senses": [
       {
-        "tr": "-e karşı sertleş, yasak getir",
+        "tr": "-e karşı sertleşmek, yasak getirmek",
         "ex": "",
         "syn": ""
       }
@@ -96971,7 +96960,7 @@
     "tr_hi": "çemberi yavaşça daralttı",
     "en_full": "Detectives gradually closed in on the suspect after weeks of surveillance.",
     "en_prompt": "Detectives gradually ___ ___ the suspect after weeks of surveillance.",
-    "answer_sense": "-e yaklaş, çemberi daralt",
+    "answer_sense": "-e yaklaşmak, çemberi daraltmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -96990,7 +96979,7 @@
     ],
     "senses": [
       {
-        "tr": "-e yaklaş, çemberi daralt",
+        "tr": "-e yaklaşmak, çemberi daraltmak",
         "ex": "",
         "syn": ""
       }
@@ -97073,7 +97062,7 @@
     "tr_hi": "ortaya attı",
     "en_full": "During the meeting, she suddenly came out with a completely unexpected proposal.",
     "en_prompt": "During the meeting, she suddenly ___ ___ a completely unexpected proposal.",
-    "answer_sense": "(birden) söyleyiver, ağzından kaçır",
+    "answer_sense": "(birden) söyleyivermek, ağzından kaçırmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -97091,7 +97080,7 @@
     ],
     "senses": [
       {
-        "tr": "(birden) söyleyiver, ağzından kaçır",
+        "tr": "(birden) söyleyivermek, ağzından kaçırmak",
         "ex": "",
         "syn": ""
       }
@@ -97274,7 +97263,7 @@
     "tr_hi": "yan çizdi",
     "en_full": "He copped out of organizing the event at the very last minute.",
     "en_prompt": "He ___ ___ organizing the event at the very last minute.",
-    "answer_sense": "(sorumluluktan) kaytar, kaç",
+    "answer_sense": "(sorumluluktan) kaytarmak, kaçmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -97293,7 +97282,7 @@
     ],
     "senses": [
       {
-        "tr": "(sorumluluktan) kaytar, kaç",
+        "tr": "(sorumluluktan) kaytarmak, kaçmak",
         "ex": "",
         "syn": ""
       }
@@ -97380,7 +97369,7 @@
     "tr_hi": "habersiz uğradık",
     "en_full": "We dropped in on our old neighbors while passing through town.",
     "en_prompt": "We ___ ___ our old neighbors while passing through town.",
-    "answer_sense": "(habersiz) -e uğra, ziyaret et",
+    "answer_sense": "(habersiz) -e uğramak, ziyaret etmek",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -97402,7 +97391,7 @@
     ],
     "senses": [
       {
-        "tr": "(habersiz) -e uğra, ziyaret et",
+        "tr": "(habersiz) -e uğramak, ziyaret etmek",
         "ex": "",
         "syn": ""
       }
@@ -97485,7 +97474,7 @@
     "tr_hi": "grubuna katıldı",
     "en_full": "He fell in with a group of local artists during his stay in Paris.",
     "en_prompt": "He ___ ___ a group of local artists during his stay in Paris.",
-    "answer_sense": "(gruba) katıl, uy; (fikre) razı ol",
+    "answer_sense": "(gruba) katılmak, uymak; (fikre) razı olmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -97506,7 +97495,7 @@
     ],
     "senses": [
       {
-        "tr": "(gruba) katıl, uy; (fikre) razı ol",
+        "tr": "(gruba) katılmak, uymak; (fikre) razı olmak",
         "ex": "",
         "syn": ""
       }
@@ -97589,7 +97578,7 @@
     "tr_hi": "yerine vekâlet etti",
     "en_full": "The vice president filled in for the president at the international summit.",
     "en_prompt": "The vice president ___ ___ the president at the international summit.",
-    "answer_sense": "(birinin) yerine bak, vekâlet et",
+    "answer_sense": "(birinin) yerine bakmak, vekâlet etmek",
     "answer_syn": "",
     "distractor_verbs": [
       "mailed",
@@ -97609,7 +97598,7 @@
     ],
     "senses": [
       {
-        "tr": "(birinin) yerine bak, vekâlet et",
+        "tr": "(birinin) yerine bakmak, vekâlet etmek",
         "ex": "",
         "syn": ""
       }
@@ -97692,7 +97681,7 @@
     "tr_hi": "uyguladı",
     "en_full": "The company followed through on its promise to increase employee benefits.",
     "en_prompt": "The company ___ ___ its promise to increase employee benefits.",
-    "answer_sense": "(sözü/planı) sonuna götür, uygula",
+    "answer_sense": "(sözü/planı) sonuna götürmek, uygulamak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -97712,7 +97701,7 @@
     ],
     "senses": [
       {
-        "tr": "(sözü/planı) sonuna götür, uygula",
+        "tr": "(sözü/planı) sonuna götürmek, uygulamak",
         "ex": "",
         "syn": ""
       }
@@ -97795,7 +97784,7 @@
     "tr_hi": "ahbap olmayı",
     "en_full": "He managed to get in with the influential board members very quickly.",
     "en_prompt": "He managed to ___ ___ the influential board members very quickly.",
-    "answer_sense": "(biriyle) araya gir, ahbap ol",
+    "answer_sense": "(biriyle) araya girmek, ahbap olmak",
     "answer_syn": "",
     "distractor_verbs": [
       "bake",
@@ -97815,7 +97804,7 @@
     ],
     "senses": [
       {
-        "tr": "(biriyle) araya gir, ahbap ol",
+        "tr": "(biriyle) araya girmek, ahbap olmak",
         "ex": "",
         "syn": ""
       }
@@ -97898,7 +97887,7 @@
     "tr_hi": "zevk alıyor",
     "en_full": "He really gets off on solving complex mathematical puzzles.",
     "en_prompt": "He really ___ ___ solving complex mathematical puzzles.",
-    "answer_sense": "-den zevk al, keyif duy",
+    "answer_sense": "-den zevk almak, keyif duymak",
     "answer_syn": "",
     "distractor_verbs": [
       "bakes",
@@ -97917,7 +97906,7 @@
     ],
     "senses": [
       {
-        "tr": "-den zevk al, keyif duy",
+        "tr": "-den zevk almak, keyif duymak",
         "ex": "",
         "syn": ""
       }
@@ -98000,7 +97989,7 @@
     "tr_hi": "takılır",
     "en_full": "She usually hangs out with her classmates at the local cafe after school.",
     "en_prompt": "She usually ___ ___ her classmates at the local cafe after school.",
-    "answer_sense": "(biriyle) takıl, vakit geçir",
+    "answer_sense": "(biriyle) takılmak, vakit geçirmek",
     "answer_syn": "",
     "distractor_verbs": [
       "bakes",
@@ -98020,7 +98009,7 @@
     ],
     "senses": [
       {
-        "tr": "(biriyle) takıl, vakit geçir",
+        "tr": "(biriyle) takılmak, vakit geçirmek",
         "ex": "",
         "syn": ""
       }
@@ -98103,7 +98092,7 @@
     "tr_hi": "hemen kaynaştı",
     "en_full": "The two new colleagues hit it off with each other right from their first meeting.",
     "en_prompt": "The two new colleagues ___ ___ each other right from their first meeting.",
-    "answer_sense": "(biriyle) hemen kaynaş, anlaş",
+    "answer_sense": "(biriyle) hemen kaynaşmak, anlaşmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -98123,7 +98112,7 @@
     ],
     "senses": [
       {
-        "tr": "(biriyle) hemen kaynaş, anlaş",
+        "tr": "(biriyle) hemen kaynaşmak, anlaşmak",
         "ex": "",
         "syn": ""
       }
@@ -98205,7 +98194,7 @@
     "tr_hi": "kilitlendi",
     "en_full": "The detective quickly homed in on the most crucial piece of evidence.",
     "en_prompt": "The detective quickly ___ ___ the most crucial piece of evidence.",
-    "answer_sense": "-e kilitlen, doğrudan yönel",
+    "answer_sense": "-e kilitlenmek, doğrudan yönelmek",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -98225,7 +98214,7 @@
     ],
     "senses": [
       {
-        "tr": "-e kilitlen, doğrudan yönel",
+        "tr": "-e kilitlenmek, doğrudan yönelmek",
         "ex": "",
         "syn": ""
       }
@@ -98308,7 +98297,7 @@
     "tr_hi": "iş birliği yaptı",
     "en_full": "Our local firm hooked up with a global tech giant to develop the software.",
     "en_prompt": "Our local firm ___ ___ a global tech giant to develop the software.",
-    "answer_sense": "(biriyle) buluş, iş birliği yap",
+    "answer_sense": "(biriyle) buluşmak, iş birliği yapmak",
     "answer_syn": "",
     "distractor_verbs": [
       "baked",
@@ -98328,7 +98317,7 @@
     ],
     "senses": [
       {
-        "tr": "(biriyle) buluş, iş birliği yap",
+        "tr": "(biriyle) buluşmak, iş birliği yapmak",
         "ex": "",
         "syn": ""
       }
@@ -100958,11 +100947,6 @@
       }
     ],
     "family": [
-      {
-        "pv": "freshen",
-        "tr": "tazelemek",
-        "ex": "The breeze freshened the air in the room."
-      },
       {
         "pv": "clean up",
         "tr": "temizlemek",
@@ -110689,7 +110673,7 @@
     "family": [
       {
         "pv": "look out",
-        "tr": "dikkat et!",
+        "tr": "dikkat etmek",
         "ex": ""
       },
       {
