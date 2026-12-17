@@ -1,1 +1,1533 @@
-
+{
+ "surum": 1,
+ "alanlar": [
+  {
+   "id": "yds",
+   "ad": "YDS / YDT"
+  },
+  {
+   "id": "saglik",
+   "ad": "YÖKDİL Sağlık"
+  },
+  {
+   "id": "fen",
+   "ad": "YÖKDİL Fen"
+  },
+  {
+   "id": "sosyal",
+   "ad": "YÖKDİL Sosyal"
+  }
+ ],
+ "gruplar": [
+  {
+   "id": "gramer",
+   "ad": "Gramer"
+  },
+  {
+   "id": "kelime",
+   "ad": "Kelime"
+  },
+  {
+   "id": "okuma",
+   "ad": "Okuma"
+  },
+  {
+   "id": "soru",
+   "ad": "Soru Tipleri"
+  },
+  {
+   "id": "taktik",
+   "ad": "Taktik"
+  }
+ ],
+ "listeler": [
+  {
+   "id": "gramer",
+   "ad": "Gramer Sorularını İki İpucuyla Çöz",
+   "grup": "gramer",
+   "hedef": [
+    "sinav"
+   ],
+   "alanlar": [
+    "yds",
+    "saglik",
+    "fen",
+    "sosyal"
+   ],
+   "renk": "#3B6FD4",
+   "videolar": [
+    {
+     "id": "v34QZ09bmSs",
+     "baslik": "Gramer: Zaman Uyumu: İki İpucu, Tek Doğru Şık",
+     "sure": 724,
+     "tarih": "2026-12-16"
+    },
+    {
+     "id": "hpAS5syB3_w",
+     "baslik": "Gramer: Özne ile fiil uyumu: İki İpucu, Tek Doğru Şık",
+     "sure": 781,
+     "tarih": "2026-12-16"
+    },
+    {
+     "id": "Z0P3gGk9Jpc",
+     "baslik": "Gramer: Edilgen çatı ve geçişsiz fiiller: İki İpucu, Tek Doğru Şık",
+     "sure": 788,
+     "tarih": "2026-12-16"
+    },
+    {
+     "id": "vvzWAcq4bxE",
+     "baslik": "Gramer: Sürekli ve gelecek biçimler: İki İpucu, Tek Doğru Şık",
+     "sure": 759,
+     "tarih": "2026-12-16"
+    },
+    {
+     "id": "IlK9InRw2kA",
+     "baslik": "Gramer: Fiilden sonra gelen biçim: İki İpucu, Tek Doğru Şık",
+     "sure": 773,
+     "tarih": "2026-12-16"
+    },
+    {
+     "id": "fp4L_3Kp6oE",
+     "baslik": "Gramer: Edatlar: İki İpucu, Tek Doğru Şık",
+     "sure": 775,
+     "tarih": "2026-12-16"
+    },
+    {
+     "id": "S9gJLkUZD8w",
+     "baslik": "Gramer: Sıfat, zarf ve karşılaştırma: İki İpucu, Tek Doğru Şık",
+     "sure": 751,
+     "tarih": "2026-12-16"
+    },
+    {
+     "id": "GNLzJ0OfLXc",
+     "baslik": "Gramer: İsim yan cümleleri: İki İpucu, Tek Doğru Şık",
+     "sure": 663,
+     "tarih": "2026-12-16"
+    },
+    {
+     "id": "L9oAlTFFhOQ",
+     "baslik": "Gramer: Dolaylı anlatım ve zaman kayması: İki İpucu, Tek Doğru Şık",
+     "sure": 777,
+     "tarih": "2026-12-16"
+    },
+    {
+     "id": "esd3RZbRbR0",
+     "baslik": "Gramer: Belirteçler ve sayılabilirlik: İki İpucu, Tek Doğru Şık",
+     "sure": 719,
+     "tarih": "2026-12-16"
+    },
+    {
+     "id": "mEGpCsgXyxo",
+     "baslik": "Gramer: Zamirler ve dönüşlü yapılar: İki İpucu, Tek Doğru Şık",
+     "sure": 730,
+     "tarih": "2026-12-16"
+    },
+    {
+     "id": "N1Usln1PUGQ",
+     "baslik": "Gramer: Karma tekrar: İki İpucu, Tek Doğru Şık",
+     "sure": 719,
+     "tarih": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "ceviri",
+   "ad": "İngilizceden Türkçeye Çeviri",
+   "grup": "soru",
+   "hedef": [
+    "sinav"
+   ],
+   "alanlar": [
+    "yds",
+    "saglik",
+    "fen",
+    "sosyal"
+   ],
+   "renk": "#0E9F8E",
+   "videolar": [
+    {
+     "id": "T9pJX5bPzDc",
+     "baslik": "Çeviri EN-TR: Bağlaç Yönü: Although, Whereas, Despite",
+     "sure": 669,
+     "tarih": "2026-12-16"
+    },
+    {
+     "id": "uEQSh91_36c",
+     "baslik": "Çeviri EN-TR: Koşul ve Devrik Koşul: Had, Were it not for",
+     "sure": 600,
+     "tarih": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "cumle",
+   "ad": "Cümle Tamamlama",
+   "grup": "soru",
+   "hedef": [
+    "sinav"
+   ],
+   "alanlar": [
+    "yds",
+    "saglik",
+    "fen",
+    "sosyal"
+   ],
+   "renk": "#E07A1F",
+   "videolar": [
+    {
+     "id": "QmFKMC-YbNE",
+     "baslik": "Cümle Tamamlama: Bağlaç Yönü: Zıtlık, Sebep, Karşılaştırma, Amaç",
+     "sure": 511,
+     "tarih": "2026-12-16"
+    },
+    {
+     "id": "aB0KqFNFmHA",
+     "baslik": "Cümle Tamamlama: Koşul Tipleri: If Bölümüne Bak, Ana Cümleyi Bul",
+     "sure": 565,
+     "tarih": "2026-12-16"
+    },
+    {
+     "id": "It32RKJ_2yA",
+     "baslik": "Cümle Tamamlama: Devrik Koşul ve Wish: Had, Were, Should",
+     "sure": 533,
+     "tarih": "2026-12-16"
+    },
+    {
+     "id": "AxKRq-PUGsY",
+     "baslik": "Cümle Tamamlama: Devrik Yapı: Hardly, No Sooner, Only When",
+     "sure": 485,
+     "tarih": "2026-12-16"
+    },
+    {
+     "id": "qaf0LkNIXCk",
+     "baslik": "Cümle Tamamlama: Zaman Bağlaçları ve Ortaçlar: Özneyi Bul",
+     "sure": 517,
+     "tarih": "2026-12-16"
+    },
+    {
+     "id": "LgJ8Hkf5lHQ",
+     "baslik": "Cümle Tamamlama: Despite mi Even Though mu? Edat mı Bağlaç mı",
+     "sure": 492,
+     "tarih": "2026-12-16"
+    },
+    {
+     "id": "SmZ6MZJbedQ",
+     "baslik": "Cümle Tamamlama: Çift Yapılar: Neither Nor, Not Only, So That",
+     "sure": 471,
+     "tarih": "2026-12-16"
+    },
+    {
+     "id": "LMBfwriIpUE",
+     "baslik": "Cümle Tamamlama: İlgi Cümleleri: Who, Whose, Whom, Where, Which",
+     "sure": 454,
+     "tarih": "2026-12-16"
+    },
+    {
+     "id": "cHQw1s6wRo4",
+     "baslik": "Cümle Tamamlama: Modal Çıkarım, Edilgen ve Ettirgen Yapılar",
+     "sure": 469,
+     "tarih": "2026-12-16"
+    },
+    {
+     "id": "IuHVDuXpLy0",
+     "baslik": "Cümle Tamamlama: Ödün Yapıları: However, Whatever, No Matter",
+     "sure": 458,
+     "tarih": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "akisi",
+   "ad": "Akışı Bozan Cümle",
+   "grup": "soru",
+   "hedef": [
+    "sinav"
+   ],
+   "alanlar": [
+    "yds",
+    "saglik",
+    "fen",
+    "sosyal"
+   ],
+   "renk": "#C2415D",
+   "videolar": [
+    {
+     "id": "LEwQPAXzSyE",
+     "baslik": "Akışı Bozan Cümle: Bağları Çiz, Şüpheliyi Çıkar",
+     "sure": 658,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "zk6BiLANOgI",
+     "baslik": "Akışı Bozan Cümle: Zaman Kaymasını Yakala",
+     "sure": 704,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "vtODFcBMD5Q",
+     "baslik": "Akışı Bozan Cümle: Sebep ve Sonuç Tuzakları",
+     "sure": 677,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "T5W5_WTbzaM",
+     "baslik": "Akışı Bozan Cümle: Örnek Gibi Duran Cümle",
+     "sure": 632,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "8HXQ9Pv-gDA",
+     "baslik": "Akışı Bozan Cümle: Ters Yön Tuzağı",
+     "sure": 626,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "Y1CKSo8I2ME",
+     "baslik": "Akışı Bozan Cümle: Gönderim Zincirini Takip Et",
+     "sure": 667,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "A-kNfK07pUk",
+     "baslik": "Akışı Bozan Cümle: Kapsam Kayması",
+     "sure": 640,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "PumRXKSdPfg",
+     "baslik": "Akışı Bozan Cümle: Başta ve Sonda Bozan Cümle",
+     "sure": 620,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "pEtHbUyuO1Y",
+     "baslik": "Akışı Bozan Cümle: Genel İddia ve Gereksiz Ayrıntı",
+     "sure": 638,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "_2_WO-Yu3Ng",
+     "baslik": "Akışı Bozan Cümle: Karma Tekrar: Tüm Tuzaklar",
+     "sure": 675,
+     "tarih": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "paragraf",
+   "ad": "Paragraf Tamamlama",
+   "grup": "soru",
+   "hedef": [
+    "sinav"
+   ],
+   "alanlar": [
+    "yds",
+    "saglik",
+    "fen",
+    "sosyal"
+   ],
+   "renk": "#7B4FC9",
+   "videolar": [
+    {
+     "id": "WuHyDnsbguY",
+     "baslik": "İşaret Kelimesi Boşluğu Açar: Paragraf Tamamlama Tekniği",
+     "sure": 609,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "rXH5XP1WLVY",
+     "baslik": "Boşlukta Sebep mi Sonuç mu Var?: Paragraf Tamamlama",
+     "sure": 653,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "RWmVaRAfKOw",
+     "baslik": "Karşıtlık İşaretleri Boşluğu Nasıl Belirler?: Paragraf Tamamlama",
+     "sure": 638,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "NngwYG0tMYE",
+     "baslik": "Ek Bilgi ve Vurgu İşaretleri: Paragraf Tamamlama",
+     "sure": 634,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "LTGwjcvExek",
+     "baslik": "Benzerlik, Açıklama ve Özet İşaretleri: Paragraf Tamamlama",
+     "sure": 661,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "l6O-0jh4N6Q",
+     "baslik": "Zaman ve Sıra İşaretleri: Önce Ne Oldu?: Paragraf Tamamlama",
+     "sure": 691,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "zhimh4r7llk",
+     "baslik": "İşaret Kelime Yoksa: Gönderim Sözcükleri: Paragraf Tamamlama",
+     "sure": 625,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "69gV7sajdVE",
+     "baslik": "İşaret Kelimesi Yoksa Cümlenin Görevine Bak: Paragraf Tamamlama",
+     "sure": 611,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "RmbFpripmGw",
+     "baslik": "Boşluk Başta mı, Sonda mı? İpucu Nerede?: Paragraf Tamamlama",
+     "sure": 625,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "c-cIBwDM1MY",
+     "baslik": "Karma Tekrar: Bütün İpuçları Bir Arada: Paragraf Tamamlama",
+     "sure": 688,
+     "tarih": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "iskelet",
+   "ad": "Okuma İskeleti",
+   "grup": "okuma",
+   "hedef": [
+    "sinav"
+   ],
+   "alanlar": [
+    "yds",
+    "saglik",
+    "fen",
+    "sosyal"
+   ],
+   "renk": "#2F8F4E",
+   "videolar": [
+    {
+     "id": "Ysib7r7_RAQ",
+     "baslik": "Bu Paragrafı Sadece Fiillerden Anla: İşaret Kelimelerle İngilizce Okuma",
+     "sure": 564,
+     "tarih": "2026-12-13"
+    },
+    {
+     "id": "KZlmm7hsfg0",
+     "baslik": "Bu Paragrafı Sadece Fiillerden Anla (Bölüm 2): İşaret Kelimelerle İngilizce Okuma",
+     "sure": 562,
+     "tarih": "2026-12-13"
+    },
+    {
+     "id": "DPgWftZXsM4",
+     "baslik": "Bu Paragrafı Sadece Fiillerden Anla (Bölüm 3): İşaret Kelimelerle İngilizce Okuma",
+     "sure": 546,
+     "tarih": "2026-12-13"
+    },
+    {
+     "id": "qaFVoor9KGA",
+     "baslik": "Bu Paragrafı Sadece Fiillerden Anla (Bölüm 4): İşaret Kelimelerle İngilizce Okuma",
+     "sure": 560,
+     "tarih": "2026-12-13"
+    },
+    {
+     "id": "fgRMlFEvvy8",
+     "baslik": "Bu Paragrafı Sadece Fiillerden Anla (Bölüm 5): İşaret Kelimelerle İngilizce Okuma",
+     "sure": 534,
+     "tarih": "2026-12-13"
+    },
+    {
+     "id": "JapjDxCcw5o",
+     "baslik": "Bu Paragrafı Sadece Fiillerden Anla (Bölüm 6): İşaret Kelimelerle İngilizce Okuma",
+     "sure": 555,
+     "tarih": "2026-12-13"
+    },
+    {
+     "id": "XEgeUZ8PCfM",
+     "baslik": "Bu Paragrafı Sadece Fiillerden Anla (Bölüm 7): İşaret Kelimelerle İngilizce Okuma",
+     "sure": 549,
+     "tarih": "2026-12-13"
+    },
+    {
+     "id": "5hW-KP7x-HU",
+     "baslik": "Bu Paragrafı Sadece Fiillerden Anla (Bölüm 8): İşaret Kelimelerle İngilizce Okuma",
+     "sure": 549,
+     "tarih": "2026-12-13"
+    },
+    {
+     "id": "Ft3SLpEHtuQ",
+     "baslik": "Bu Paragrafı Sadece Fiillerden Anla (Bölüm 9): İşaret Kelimelerle İngilizce Okuma",
+     "sure": 581,
+     "tarih": "2026-12-13"
+    },
+    {
+     "id": "VA8vTIJ2rSw",
+     "baslik": "Bu Paragrafı Sadece Fiillerden Anla (Bölüm 10): İşaret Kelimelerle İngilizce Okuma",
+     "sure": 560,
+     "tarih": "2026-12-13"
+    }
+   ]
+  },
+  {
+   "id": "tabela-yds",
+   "ad": "Tabela Okuma",
+   "grup": "okuma",
+   "hedef": [
+    "sinav"
+   ],
+   "alanlar": [
+    "yds"
+   ],
+   "renk": "#1F7AB8",
+   "videolar": [
+    {
+     "id": "6zrMj0k12Hg",
+     "baslik": "Bağlaçlar Yol Tabelasıdır: 8 Bağlaç Ailesi, Tek Kural",
+     "sure": 745,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "Ajy1t_G59qY",
+     "baslik": "Bağlaçları Tabela Gibi Oku: Düz Ok ve Varış Bayrağı",
+     "sure": 899,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "kEAyZvmbmZ8",
+     "baslik": "Bağlaçları Tabela Gibi Oku: U Dönüşü",
+     "sure": 917,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "oxK_oG_L26o",
+     "baslik": "Bağlaçları Tabela Gibi Oku: Yol Ver (Ödün)",
+     "sure": 891,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "hSMd1zWatu0",
+     "baslik": "Bağlaçları Tabela Gibi Oku: Terazi ve Yan Sokak",
+     "sure": 971,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "zsdCitnz6-M",
+     "baslik": "Bağlaçları Tabela Gibi Oku: Ünlem",
+     "sure": 943,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "K0UryzVkw5Q",
+     "baslik": "Bağlaçları Tabela Gibi Oku: Çift Yönlü ve Karışık",
+     "sure": 910,
+     "tarih": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "tabela-saglik",
+   "ad": "Tabela Okuma",
+   "grup": "okuma",
+   "hedef": [
+    "sinav"
+   ],
+   "alanlar": [
+    "saglik"
+   ],
+   "renk": "#1F7AB8",
+   "videolar": [
+    {
+     "id": "7zhzZfps-e8",
+     "baslik": "Bağlaçlar Yol Tabelasıdır: 8 Bağlaç Ailesi, Tek Kural",
+     "sure": 745,
+     "tarih": "2026-12-14"
+    },
+    {
+     "id": "z8GCWIUHU0c",
+     "baslik": "Bağlaçları Tabela Gibi Oku: Düz Ok ve Varış Bayrağı",
+     "sure": 888,
+     "tarih": "2026-12-14"
+    },
+    {
+     "id": "ZGYMLoSkYiY",
+     "baslik": "Bağlaçları Tabela Gibi Oku: U Dönüşü",
+     "sure": 869,
+     "tarih": "2026-12-14"
+    },
+    {
+     "id": "-AdUPfpP4fU",
+     "baslik": "Bağlaçları Tabela Gibi Oku: Yol Ver (Ödün)",
+     "sure": 918,
+     "tarih": "2026-12-14"
+    },
+    {
+     "id": "74ESAvr6Wz8",
+     "baslik": "Bağlaçları Tabela Gibi Oku: Terazi ve Yan Sokak",
+     "sure": 935,
+     "tarih": "2026-12-14"
+    },
+    {
+     "id": "Q5gZKkmZyVo",
+     "baslik": "Bağlaçları Tabela Gibi Oku: Ünlem",
+     "sure": 967,
+     "tarih": "2026-12-14"
+    },
+    {
+     "id": "9lP-Y1YTK0g",
+     "baslik": "Bağlaçları Tabela Gibi Oku: Çift Yönlü ve Karışık",
+     "sure": 1008,
+     "tarih": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "tabela-fen",
+   "ad": "Tabela Okuma",
+   "grup": "okuma",
+   "hedef": [
+    "sinav"
+   ],
+   "alanlar": [
+    "fen"
+   ],
+   "renk": "#1F7AB8",
+   "videolar": [
+    {
+     "id": "R8rD4k3v1Cs",
+     "baslik": "Bağlaçlar Yol Tabelasıdır: 8 Bağlaç Ailesi, Tek Kural",
+     "sure": 745,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "ojqZa9kQSHw",
+     "baslik": "Bağlaçları Tabela Gibi Oku: Düz Ok ve Varış Bayrağı",
+     "sure": 979,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "SbzLthX_bVw",
+     "baslik": "Bağlaçları Tabela Gibi Oku: U Dönüşü",
+     "sure": 871,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "r0N1bx9ynDA",
+     "baslik": "Bağlaçları Tabela Gibi Oku: Yol Ver (Ödün)",
+     "sure": 856,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "rM63wptYZFk",
+     "baslik": "Bağlaçları Tabela Gibi Oku: Terazi ve Yan Sokak",
+     "sure": 997,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "WbKfBfT2a3o",
+     "baslik": "Bağlaçları Tabela Gibi Oku: Ünlem",
+     "sure": 929,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "g8x3BuyHkFk",
+     "baslik": "Bağlaçları Tabela Gibi Oku: Çift Yönlü ve Karışık",
+     "sure": 882,
+     "tarih": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "tabela-sosyal",
+   "ad": "Tabela Okuma",
+   "grup": "okuma",
+   "hedef": [
+    "sinav"
+   ],
+   "alanlar": [
+    "sosyal"
+   ],
+   "renk": "#1F7AB8",
+   "videolar": [
+    {
+     "id": "FQLrP7wysj0",
+     "baslik": "Bağlaçlar Yol Tabelasıdır: 8 Bağlaç Ailesi, Tek Kural",
+     "sure": 745,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "wk0XuTGBF20",
+     "baslik": "Bağlaçları Tabela Gibi Oku: Düz Ok ve Varış Bayrağı",
+     "sure": 941,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "zxmHqAEKREc",
+     "baslik": "Bağlaçları Tabela Gibi Oku: U Dönüşü",
+     "sure": 894,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "O6nW1KH4fII",
+     "baslik": "Bağlaçları Tabela Gibi Oku: Yol Ver (Ödün)",
+     "sure": 891,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "gJ54Ish62H4",
+     "baslik": "Bağlaçları Tabela Gibi Oku: Terazi ve Yan Sokak",
+     "sure": 962,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "_jPli7fF51Y",
+     "baslik": "Bağlaçları Tabela Gibi Oku: Ünlem",
+     "sure": 965,
+     "tarih": "2026-12-15"
+    },
+    {
+     "id": "dyIgDxn6MSw",
+     "baslik": "Bağlaçları Tabela Gibi Oku: Çift Yönlü ve Karışık",
+     "sure": 896,
+     "tarih": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "kelime",
+   "ad": "Kelime Grupları",
+   "grup": "kelime",
+   "hedef": [
+    "sinav"
+   ],
+   "alanlar": [
+    "yds",
+    "saglik",
+    "fen",
+    "sosyal"
+   ],
+   "renk": "#D4A017",
+   "videolar": [
+    {
+     "id": "umMiWK4eVUs",
+     "baslik": "YDS Kelime Grubu 1: Farklı / Çeşitli (various, diverse, varied, different)",
+     "sure": 422,
+     "tarih": "2026-12-10"
+    },
+    {
+     "id": "pxDzxvCU4_w",
+     "baslik": "YDS Kelime Grubu 2: Azalış (reduce, decrease, decline, mitigate)",
+     "sure": 318,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "p5LNBdTg7TQ",
+     "baslik": "YDS Kelime Grubu 3: Uyum Sağlamak (abide by, adapt to, accommodate)",
+     "sure": 319,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "aPNdm2ZKDVU",
+     "baslik": "YDS Kelime Grubu 4: Yaklaşık / Neredeyse (about, roughly, almost, virtually)",
+     "sure": 295,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "bzB5gmO2x20",
+     "baslik": "YDS Kelime Grubu 5: Ani / Derhal (abrupt, sudden, immediate, promptly)",
+     "sure": 279,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "xHE59NWIrMg",
+     "baslik": "YDS Kelime Grubu 6: Eksiklik (lack, shortage, scarcity, deficiency, deficit)",
+     "sure": 265,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "9mfj_4C_1mo",
+     "baslik": "YDS Kelime Grubu 7: Tamamen / İyice (completely, absolutely, thoroughly, wholly)",
+     "sure": 265,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "cLB0vHVLfLg",
+     "baslik": "YDS Kelime Grubu 8: Bol / Kıt (abundant, ample, scarce, rare, limited)",
+     "sure": 254,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "ZBjS145wwLE",
+     "baslik": "YDS Kelime Grubu 9: Kabul Etmek (accept, admit, concede, confess, acknowledge)",
+     "sure": 257,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "GTrIDDwWE5Y",
+     "baslik": "YDS Kelime Grubu 10: Başarmak / Yerine Getirmek (achieve, attain, fulfil)",
+     "sure": 255,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "qnK2ztbLmwg",
+     "baslik": "YDS Kelime Grubu 11: Oluşmak / Oluşturmak (consist of, comprise)",
+     "sure": 302,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "uOrhTTvvlYw",
+     "baslik": "YDS Kelime Grubu 12: Toplamak / Biriktirmek (collect, gather, compile, accumulate)",
+     "sure": 293,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "TGM_TN9RTno",
+     "baslik": "YDS Kelime Grubu 13: Kesin / Doğru (accurate, exact, precise, reliable)",
+     "sure": 245,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "2ObpRx-buww",
+     "baslik": "YDS Kelime Grubu 14: Elde Etmek (obtain, secure, earn, gain, acquire, forgo)",
+     "sure": 286,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "Y5R7_XWanB0",
+     "baslik": "YDS Kelime Grubu 15: Dayanıklı (durable, sturdy, robust, resilient, tough)",
+     "sure": 292,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "OZLHQ2J8I9c",
+     "baslik": "YDS Kelime Grubu 16: Başa Çıkmak (address, tackle, confront, cope with)",
+     "sure": 266,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "EIfc6NahETg",
+     "baslik": "YDS Kelime Grubu 17: Yeterli (adequate, ample, enough, sufficient)",
+     "sure": 217,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "8308pGhiDJw",
+     "baslik": "YDS Kelime Grubu 18: Değiştirmek (replace, adjust, alter, modify, revise)",
+     "sure": 286,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "Ht5WGVP0tUY",
+     "baslik": "kYDS Kelime Grubu 19: Bebek, Yavru, Ergen (infant, newborn, offspring, juvenile)",
+     "sure": 225,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "xUQ2Dc606sk",
+     "baslik": "YDS Kelime Grubu 20: Gelişmek (thrive, flourish, prosper, enhance, boost)",
+     "sure": 283,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "xeDcmsrZOMo",
+     "baslik": "YDS Kelime Grubu 21: Yararlı / Değerli (beneficial, essential, invaluable)",
+     "sure": 276,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "jiu5UvY4YMs",
+     "baslik": "YDS Kelime Grubu 22: Zararlı (harmful, detrimental, hazardous, adverse, averse)",
+     "sure": 259,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "G-mGcD6FRos",
+     "baslik": "YDS Kelime Grubu 23: Desteklemek / Teşvik Etmek (encourage, recommend, foster)",
+     "sure": 286,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "8fPhtgTiIUY",
+     "baslik": "keYDS Kelime Grubu 24: Etkilemek (affect, effect, influence, impact)",
+     "sure": 240,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "ZvofoijIPBY",
+     "baslik": "YDS Kelime Grubu 25: Hastalık (disease, illness, ailment, condition, disorder)",
+     "sure": 239,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "z5vkfCWa4KM",
+     "baslik": "YDS Kelime Grubu 26: Benzer (similar, alike, akin to, comparable, equivalent to)",
+     "sure": 261,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "BWMHxW1YnrM",
+     "baslik": "YDS Kelime Grubu 27: İddia Etmek (allege, claim, assert, argue, contend, maintain)",
+     "sure": 271,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "kHM-hSUd5G8",
+     "baslik": "YDS Kelime Grubu 28: Hafifletmek (alleviate, relieve, ease, soothe, mitigate)",
+     "sure": 229,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "ujW9uzyWzSg",
+     "baslik": "YDS Kelime Grubu 29: Belirsiz (ambiguous, vague, unclear, uncertain, obscure)",
+     "sure": 268,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "fFU_nsLuXXw",
+     "baslik": "YDS Kelime Grubu 30: İncelemek (analyse, examine, inspect, investigate, monitor)",
+     "sure": 262,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "gw3gjfwYAzE",
+     "baslik": "YDS Kelime Grubu 31: Tahmin etmek (anticipate, envisage, estimate, expect)",
+     "sure": 294,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "aQxeB0LeKG0",
+     "baslik": "YDS Kelime Grubu 32: Yazarın tutumu (critical of, supportive of, biased)",
+     "sure": 300,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "2y8SEw0h--A",
+     "baslik": "YDS Kelime Grubu 33: Açık / belirgin (apparent, clear, evident, explicit)",
+     "sure": 278,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "lDMkloa_-3w",
+     "baslik": "YDS Kelime Grubu 34: Muhtemelen (apparently, likely, possible, possibly)",
+     "sure": 312,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "JyvVC1YosQI",
+     "baslik": "YDS Kelime Grubu 35: Uygun / ilgili (applicable, appropriate, fitting, pertinent)",
+     "sure": 284,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "b-7Ew-m5ynk",
+     "baslik": "YDS Kelime Grubu 36: Uygulamak / yürürlüğe koymak (apply, carry, enforce)",
+     "sure": 288,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "54iWEZMHZKw",
+     "baslik": "YDS Kelime Grubu 37: Değerlendirmek (appraise, assess, determine, estimate)",
+     "sure": 267,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "J5MyzPDlCVU",
+     "baslik": "YDS Kelime Grubu 38: Yol / yöntem / araç (approach, channel, means, medium)",
+     "sure": 294,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "kyUs7cq0xM0",
+     "baslik": "YDS Kelime Grubu 39: Eğilimli / yatkın (apt, inclined, liable, likely, prone)",
+     "sure": 268,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "QZZGE7IjX74",
+     "baslik": "YDS Kelime Grubu 40: Zor / zahmetli (arduous, challenging, complex, complicated)",
+     "sure": 304,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "S70ds5KdQZ0",
+     "baslik": "YDS Kelime Grubu 41: Kaynaklanmak (arise, come, derive, develop, emerge, occur)",
+     "sure": 304,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "qad4_UiqLPQ",
+     "baslik": "YDS Kelime Grubu 42: Belirlemek / saptamak (ascertain, detect, determine)",
+     "sure": 269,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "FynkdEqYdYw",
+     "baslik": "YDS Kelime Grubu 43: Peşinden koşmak / çabalamak (aspire, chase, hope, long)",
+     "sure": 263,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "W_1TCNcF_lI",
+     "baslik": "YDS Kelime Grubu 44: Sonunda (eventually, finally, fundamentally, ultimately)",
+     "sure": 278,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "RInahVqsdvY",
+     "baslik": "YDS Kelime Grubu 45: Son zamanlarda / şu sıralar (currently, lately, now)",
+     "sure": 259,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "DsIFA5OJgWk",
+     "baslik": "YDS Kelime Grubu 46: Artış (increase, rise, raise, grow, soar, surge)",
+     "sure": 284,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "B3ftLgEXy5g",
+     "baslik": "YDS Kelime Grubu 47: Doğrulamak / kanıtlamak (back, check, confirm, corroborate)",
+     "sure": 278,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "g4iJl4Tw21I",
+     "baslik": "YDS Kelime Grubu 48: Engellemek / önlemek (prevent, hinder, hamper, impede, deter)",
+     "sure": 329,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "KyWw_5ZP8II",
+     "baslik": "YDS Kelime Grubu 49: Engel / sakınca (barrier, obstacle, hindrance, impediment)",
+     "sure": 299,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "AfOXSTi-reM",
+     "baslik": "YDS Kelime Grubu 50: Katlanmak / dayanmak (bear, endure, put, resist, survive)",
+     "sure": 263,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "u3hgsoKQYt4",
+     "baslik": "YDS Kelime Grubu 51: Başlamak / başlatmak (begin, commence, embark, initiate)",
+     "sure": 294,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "yVbqD3ys2eU",
+     "baslik": "YDS Kelime Grubu 52: Sahip olmak (boast, enjoy, have, own, possess)",
+     "sure": 261,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "d_13Hckkl2g",
+     "baslik": "YDS Kelime Grubu 53: Hassas / savunmasız (breakable, delicate, fragile, prone)",
+     "sure": 261,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "VoLrXiXA8IA",
+     "baslik": "YDS Kelime Grubu 54: Geçici / kalıcı (brief, chronic, durable, irreversible)",
+     "sure": 307,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "DUtW8nKgf_M",
+     "baslik": "YDS Kelime Grubu 55: Neden olmak (bring, cause, give, induce, lead, provoke)",
+     "sure": 282,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "MGDbUddvdxQ",
+     "baslik": "YDS Kelime Grubu 56: Gerektirmek (need, require, demand, call, entail, involve)",
+     "sure": 320,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "wNrCi66NuXs",
+     "baslik": "YDS Kelime Grubu 57: Durdurmak / sona erdirmek (cancel, cease, end, halt, stop)",
+     "sure": 261,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "lQx18V_0tVw",
+     "baslik": "YDS Kelime Grubu 58: Yürütmek / gerçekleştirmek (carry, conduct, perform)",
+     "sure": 272,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "45-GZV64aek",
+     "baslik": "YDS Kelime Grubu 59: Hastalığa yakalanmak / geçirmek (catch, come, contract)",
+     "sure": 283,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "3MyK7v1u8Ss",
+     "baslik": "YDS Kelime Grubu 60: Kaçınılmaz (certain, inescapable, inevitable, unavoidable)",
+     "sure": 244,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "aG5TSRXlYAA",
+     "baslik": "YDS Kelime Grubu 61: Özgü / kendine has (characteristic, distinctive, peculiar)",
+     "sure": 279,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "lNEAwxY0uf0",
+     "baslik": "YDS Kelime Grubu 62: Sınırlamak (check, confine, control, curb, cut, limit)",
+     "sure": 276,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "w26O0251j3A",
+     "baslik": "YDS Kelime Grubu 63: Yaymak (circulate, disseminate, distribute, hand, spread)",
+     "sure": 264,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "dgtAszDmiUg",
+     "baslik": "YDS Kelime Grubu 64: Açıklamak (clarify, demonstrate, elucidate, explain)",
+     "sure": 252,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "mPoy0OUggFE",
+     "baslik": "YDS Kelime Grubu 65: Yaygın (common, extensive, frequent, prevailing, prevalent)",
+     "sure": 275,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "OzTDjhWJzHU",
+     "baslik": "YDS Kelime Grubu 66: Tutarlı / uyumlu (compatible, consistent, commensurate)",
+     "sure": 289,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "DAqtDp_9yPA",
+     "baslik": "YDS Kelime Grubu 67: Bağımlı / bağlı (conditional, contingent, dependent, reliant)",
+     "sure": 251,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "56_TAyiQwVk",
+     "baslik": "YDS Kelime Grubu 68: Anlaşmazlık (conflict, controversy, debate, disagreement)",
+     "sure": 290,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "o_Ir6Y6DDwY",
+     "baslik": "YDS Kelime Grubu 69: Önemli / vazgeçilmez (considerable, significant, crucial)",
+     "sure": 293,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "nqqWzc8uEXg",
+     "baslik": "YDS Kelime Grubu 70: Tüketmek (consume, deplete, drain, exhaust, run, use)",
+     "sure": 269,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "VdgA2FsEpF4",
+     "baslik": "YDS Kelime Grubu 71: Yeni (contemporary, current, innovative, modern, new, novel)",
+     "sure": 305,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "RU0N-uNa1gE",
+     "baslik": "YDS Kelime Grubu 72: Sürdürmek / korumak (remain, maintain, preserve, retain)",
+     "sure": 266,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "hsaCqHAvhdg",
+     "baslik": "YDS Kelime Grubu 73: Reddetmek / çürütmek (contradict, decline, deny, dismiss)",
+     "sure": 309,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "m981LzxhoxI",
+     "baslik": "YDS Kelime Grubu 74: Üretmek (create, generate, produce, yield, manufacture)",
+     "sure": 273,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "g5isosCvRko",
+     "baslik": "YDS Kelime Grubu 75: Tehlike (danger, hazard, jeopardy, peril, risk, threat)",
+     "sure": 240,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "JFnJHwPzJ7Y",
+     "baslik": "YDS Kelime Grubu 76: Kasten (deliberately, intentionally, knowingly, wilfully)",
+     "sure": 299,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "XwwB3q-7T3A",
+     "baslik": "YDS Kelime Grubu 77: Yok etmek (abolish, demolish, destroy, devastate, eliminate)",
+     "sure": 285,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "h7liIjKJuX8",
+     "baslik": "YDS Kelime Grubu 78: Göstermek (show, reveal, display, depict, portray, indicate)",
+     "sure": 296,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "rRTQfY4CrC0",
+     "baslik": "YDS Kelime Grubu 79: Ayırt etmek (detect, differentiate, discern, distinguish)",
+     "sure": 262,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "7A4TVPQV54k",
+     "baslik": "YDS Kelime Grubu 80: Ortaya çıkarmak (disclose, discover, divulge, expose)",
+     "sure": 291,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "AJgqlMfOGCI",
+     "baslik": "YDS Kelime Grubu 81: Sakinler (dwellers, inhabitants, locals, population)",
+     "sure": 278,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "e24UK6sN53A",
+     "baslik": "YDS Kelime Grubu 82: Önceki (earlier, former, preceding, previous, prior)",
+     "sure": 248,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "6h5CxN-36fw",
+     "baslik": "YDS Kelime Grubu 83: Vurgulamak (emphasize, highlight, point, stress, underline)",
+     "sure": 266,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "9SeR0GUSchY",
+     "baslik": "YDS Kelime Grubu 84: Hatalı (erroneous, faulty, flawed, inaccurate, incorrect)",
+     "sure": 278,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "HvLhicSUYPQ",
+     "baslik": "YDS Kelime Grubu 85: Sadece (exclusively, just, merely, only, purely, simply)",
+     "sure": 258,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "gocjgmRsd6w",
+     "baslik": "YDS Kelime Grubu 86: Yoğun (acute, extreme, intense, severe, strong)",
+     "sure": 280,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "cM_aoDmYTsg",
+     "baslik": "YDS Kelime Grubu 87: Hızlı (fast, promptly, quickly, rapidly, swiftly)",
+     "sure": 245,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "3qBHpU0coVA",
+     "baslik": "YDS Kelime Grubu 88: Uygulanabilir (feasible, possible, practical, profitable)",
+     "sure": 273,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "bi7UroN_cWE",
+     "baslik": "YDS Kelime Grubu 89: Nadiren (hardly, rarely, scarcely, seldom)",
+     "sure": 256,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "4YfrkaJ_jMo",
+     "baslik": "YDS Kelime Grubu 90: Gözlemlemek / izlemek (monitor, observe, track, watch)",
+     "sure": 256,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "Nv9JqkPl7Cg",
+     "baslik": "YDS Kelime Grubu 91: Maliyet ve ceza (incur, offset)",
+     "sure": 258,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "fUw8VikmQOM",
+     "baslik": "YDS Kelime Taktiği 92: Bilmediğin kelimeyi tanım ve örnek ipucundan çöz",
+     "sure": 265,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "tvhOHFUfQFs",
+     "baslik": "YDS Kelime Taktiği 93: Sayıya bak, değişim zarfı ve respectively",
+     "sure": 262,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "4yLYGEw1Alo",
+     "baslik": "YDS Kelime Taktiği 94: Sıfat + isim uyumu ve nesnesiz fiil (heavy rain, collapse, exist)",
+     "sure": 248,
+     "tarih": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "taktik",
+   "ad": "Taktik Kampı",
+   "grup": "taktik",
+   "hedef": [
+    "sinav"
+   ],
+   "alanlar": [
+    "yds",
+    "saglik",
+    "fen",
+    "sosyal"
+   ],
+   "renk": "#B3361C",
+   "videolar": [
+    {
+     "id": "Cur6nj2huiQ",
+     "baslik": "YDS Kelime Sorusu: Şıklara Bakmadan Önce Kendi Cevabını Kur",
+     "sure": 264,
+     "tarih": "2026-11-27"
+    },
+    {
+     "id": "EHyVo7ApbIw",
+     "baslik": "YDS Gramer Taktiği: Boşluğun Komşularına Bak",
+     "sure": 541,
+     "tarih": "2026-11-27"
+    },
+    {
+     "id": "dd_mOsQqGBU",
+     "baslik": "YDS Uzun Cümle Taktiği: Fiilleri ve Bağlaçları Say",
+     "sure": 591,
+     "tarih": "2026-11-30"
+    },
+    {
+     "id": "gMWrn-wxLQQ",
+     "baslik": "YDS Şık Eleme Taktiği: Önce Yapıyla Ele, Sonra Farka Bak",
+     "sure": 511,
+     "tarih": "2026-11-30"
+    },
+    {
+     "id": "7S-RhEfpWwU",
+     "baslik": "YDS Participle Clause: Gizli Özneyi Bul (V-ing / V3)",
+     "sure": 470,
+     "tarih": "2026-11-30"
+    },
+    {
+     "id": "cZj9hnED9ps",
+     "baslik": "YDS Active mi Passive mi? Önce Nesneye Bak",
+     "sure": 461,
+     "tarih": "2026-11-30"
+    },
+    {
+     "id": "DCag8vZ_HIQ",
+     "baslik": "YDS Tense Soruları: Zaman İşaretini ve Olay Sırasını Bul",
+     "sure": 423,
+     "tarih": "2026-11-30"
+    },
+    {
+     "id": "3VRuFtqt0AU",
+     "baslik": "YDS If Clause ve Modal Soruları: Yargının Zamanını Ayır",
+     "sure": 459,
+     "tarih": "2026-11-30"
+    },
+    {
+     "id": "ZWdkEjfyeGE",
+     "baslik": "YDS Bağlaçlar: Anlam Ailesi ve Edat mı Bağlaç mı",
+     "sure": 498,
+     "tarih": "2026-11-30"
+    },
+    {
+     "id": "MjALOGQLgtY",
+     "baslik": "YDS Relative Clause ve Noun Clause: Sözcüğün Görevini Bul",
+     "sure": 421,
+     "tarih": "2026-11-30"
+    },
+    {
+     "id": "XSGbjj-6IK8",
+     "baslik": "YDS Cümle Tamamlama: Zıtlık Bağlaçlarında Yönü İzle",
+     "sure": 473,
+     "tarih": "2026-11-30"
+    },
+    {
+     "id": "5UAyqy70_uc",
+     "baslik": "YDS Cümle Tamamlama: Tekrara Değil Mantık Bağına Bak",
+     "sure": 482,
+     "tarih": "2026-11-30"
+    },
+    {
+     "id": "HCreZRbeWok",
+     "baslik": "YDS Okuma Soruları: Metnin Kanıtladığı Kadarını Seç",
+     "sure": 474,
+     "tarih": "2026-11-30"
+    },
+    {
+     "id": "TrU_nZ77Ox4",
+     "baslik": "YDS Okuma Tuzağı: Derece ve Kesinlik Sözcüklerini Koru",
+     "sure": 513,
+     "tarih": "2026-11-30"
+    },
+    {
+     "id": "cQOTHmvPnKg",
+     "baslik": "YDS Çeviri Soruları: Yüklemi, Bağlacı ve Küçük Sözcükleri Eşle",
+     "sure": 446,
+     "tarih": "2026-11-30"
+    },
+    {
+     "id": "15EwEMGtZFw",
+     "baslik": "YDS Paragraf Tamamlama: Zamiri ve Göndermeyi Eşle",
+     "sure": 520,
+     "tarih": "2026-11-30"
+    },
+    {
+     "id": "cDcpt7eb1us",
+     "baslik": "YDS Paragraf Tamamlama: Boşluğu İki Yandan Sıkıştır",
+     "sure": 504,
+     "tarih": "2026-11-30"
+    },
+    {
+     "id": "z6Aix4aS-H8",
+     "baslik": "YDS Anlam Akışını Bozan Cümle Nasıl Bulunur?",
+     "sure": 448,
+     "tarih": "2026-11-30"
+    },
+    {
+     "id": "jA4cuzqTBqk",
+     "baslik": "YDS Cloze Test Taktiği: Cümle Yetmiyorsa Paragrafa Çık",
+     "sure": 429,
+     "tarih": "2026-11-30"
+    },
+    {
+     "id": "lIVdNOYGv6o",
+     "baslik": "YDS Okuma: Soru Tipini Tanı, Neyi Arayacağını Bil",
+     "sure": 449,
+     "tarih": "2026-11-30"
+    },
+    {
+     "id": "4FyVm-OedaQ",
+     "baslik": "YDS Olumsuz Soru Kökü: EXCEPT ve NOT MENTIONED Tuzağı",
+     "sure": 444,
+     "tarih": "2026-11-30"
+    },
+    {
+     "id": "LpPIWd5nFEI",
+     "baslik": "YDS Yakın Anlam Sorusu: Öğeleri Say, Yönü Koru",
+     "sure": 272,
+     "tarih": "2026-11-30"
+    },
+    {
+     "id": "OlLH-VhlIJY",
+     "baslik": "YDS Şık Eleme: İkiz Şıklar Birlikte Gider",
+     "sure": 216,
+     "tarih": "2026-11-30"
+    },
+    {
+     "id": "FADDVIZcgLQ",
+     "baslik": "YDS Paragraf Tamamlama: Eski Görüş, Dönüş, Yeni Bulgu",
+     "sure": 273,
+     "tarih": "2026-11-30"
+    },
+    {
+     "id": "vYjNdoxEYX4",
+     "baslik": "YDS Çeviri Sorusu: Niteleyiciyi Sahibine Bağla",
+     "sure": 270,
+     "tarih": "2026-11-30"
+    },
+    {
+     "id": "fQ99IwR_icA",
+     "baslik": "No sooner … than, Hardly … when, Not until: Devrik Yapı",
+     "sure": 146,
+     "tarih": "2026-11-30"
+    },
+    {
+     "id": "IiJC-gTXHjI",
+     "baslik": "Only Başa Gelince Devrik Nerede? Not only, Under no circumstances",
+     "sure": 146,
+     "tarih": "2026-11-30"
+    },
+    {
+     "id": "oZv-NyvVEks",
+     "baslik": "Gizli If: Should, Were, Had ile Başlayan Koşul",
+     "sure": 163,
+     "tarih": "2026-11-30"
+    },
+    {
+     "id": "ZJwraEw2GS0",
+     "baslik": "suggest, insist, it is essential that + Yalın Fiil",
+     "sure": 141,
+     "tarih": "2026-11-30"
+    },
+    {
+     "id": "9RqxPq1Ucm8",
+     "baslik": "is said to, is believed to: to V1 mi, to have V3 mü?",
+     "sure": 137,
+     "tarih": "2026-11-30"
+    },
+    {
+     "id": "yVhSMYcc3q8",
+     "baslik": "few, a few, little, the number of: Miktar Soruları",
+     "sure": 129,
+     "tarih": "2026-11-30"
+    },
+    {
+     "id": "ASFrKaiUljs",
+     "baslik": "Özne–Yüklem Uyumu: Uzun Öznede Baş İsmi Bul",
+     "sure": 134,
+     "tarih": "2026-11-30"
+    },
+    {
+     "id": "uBWC8o_C20M",
+     "baslik": "Paralel Yapı: both … and, neither … nor",
+     "sure": 138,
+     "tarih": "2026-11-30"
+    },
+    {
+     "id": "BNQXOshlqek",
+     "baslik": "YDS Gramer Taktiği 34: as if, as though, wish, if only (gerçek dışı durumlar)",
+     "sure": 286,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "I3GCdURAzzw",
+     "baslik": "YDS Gramer Taktiği 35: would rather, it is high time, prefer",
+     "sure": 263,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "HM6MTPeCmec",
+     "baslik": "YDS Gramer Taktiği 36: remember, forget, regret, stop (Ving mi, to V mi?)",
+     "sure": 284,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "5vFheaixjhU",
+     "baslik": "YDS Gramer Taktiği 37: if anything, let alone, not that, ödünleme (Strange as it may seem)",
+     "sure": 284,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "M54toM-aXes",
+     "baslik": "YDS Gramer Taktiği 38: of all, not so as to, all the more for being, as do",
+     "sure": 282,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "MuEgox8ZQbU",
+     "baslik": "YDS Gramer Taktiği 39: It was that, All did was, What little, be they or",
+     "sure": 259,
+     "tarih": "2026-12-11"
+    },
+    {
+     "id": "npAWeEjrhDE",
+     "baslik": "YDS Okuma Taktiği 40: Yazarın tutumu ve tonu (author's attitude, tone)",
+     "sure": 315,
+     "tarih": "2026-12-11"
+    }
+   ]
+  }
+ ]
+}
