@@ -156,6 +156,131 @@
      "baslik": "Çeviri EN-TR: Koşul ve Devrik Koşul: Had, Were it not for",
      "sure": 600,
      "tarih": "2026-12-16"
+    },
+    {
+     "id": "WarmHhasH9A",
+     "baslik": "Çeviri EN-TR: Devrik Yapı: Hardly, No Sooner, Not Until",
+     "sure": 609,
+     "tarih": "2026-12-17"
+    },
+    {
+     "id": "74lUnY77DDQ",
+     "baslik": "Çeviri EN-TR: İlgi Cümleleri: Whose, Whom, Which",
+     "sure": 599,
+     "tarih": "2026-12-17"
+    },
+    {
+     "id": "6iI2K0YMFdU",
+     "baslik": "Çeviri EN-TR: Zaman Bağlaçları: By the Time, Until, Once",
+     "sure": 615,
+     "tarih": "2026-12-17"
+    },
+    {
+     "id": "qwe4Hs3EHLA",
+     "baslik": "Çeviri EN-TR: Modal Çıkarım: Must Have, Can't Have, Should Have",
+     "sure": 567,
+     "tarih": "2026-12-17"
+    },
+    {
+     "id": "bd6fMDisFi0",
+     "baslik": "Çeviri EN-TR: Karşılaştırma: The More ... The Less",
+     "sure": 582,
+     "tarih": "2026-12-17"
+    },
+    {
+     "id": "3lRy3DBXf_8",
+     "baslik": "Çeviri EN-TR: Çift Yapılar: Not Only ... But Also, Neither ... Nor",
+     "sure": 570,
+     "tarih": "2026-12-17"
+    },
+    {
+     "id": "WzEmByheEuM",
+     "baslik": "Çeviri EN-TR: Ortaç ve Edilgen: Having Been, Is Said To",
+     "sure": 626,
+     "tarih": "2026-12-17"
+    },
+    {
+     "id": "WoGRSoZ7eik",
+     "baslik": "Çeviri EN-TR: Dilek ve Ödün: I Wish, However Hard, Owing To",
+     "sure": 595,
+     "tarih": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "ceviri-tr",
+   "ad": "Türkçeden İngilizceye Çeviri",
+   "grup": "soru",
+   "hedef": [
+    "sinav"
+   ],
+   "alanlar": [
+    "yds",
+    "saglik",
+    "fen",
+    "sosyal"
+   ],
+   "renk": "#13A6C4",
+   "videolar": [
+    {
+     "id": "giilAgXa83o",
+     "baslik": "Çeviri TR-EN: Bağlaç Yönü: Although, Whereas, Despite",
+     "sure": 478,
+     "tarih": "2026-12-17"
+    },
+    {
+     "id": "kC5aAMQPv_k",
+     "baslik": "Çeviri TR-EN: Niceleyici ve Olumsuzluk: No, Not Every, Fewer Than Half",
+     "sure": 630,
+     "tarih": "2026-12-17"
+    },
+    {
+     "id": "8AJJ-o3g20Y",
+     "baslik": "Çeviri TR-EN: Neden-Sonuç ve Bağımlılık: Because, Explains, Depends On",
+     "sure": 613,
+     "tarih": "2026-12-17"
+    },
+    {
+     "id": "p87srkeFF08",
+     "baslik": "Çeviri TR-EN: Özne, Nesne ve Çatı: Each, In Total, Rather Than",
+     "sure": 568,
+     "tarih": "2026-12-17"
+    },
+    {
+     "id": "-1ny4Kdn6Zo",
+     "baslik": "Çeviri TR-EN: Derece ve Karşılaştırma: Much Earlier, Not Enough, One of the Most",
+     "sure": 565,
+     "tarih": "2026-12-17"
+    },
+    {
+     "id": "iaElSp5fyFI",
+     "baslik": "Çeviri TR-EN: Zaman ve Olay Sırası: Only After, Weeks After, Until",
+     "sure": 600,
+     "tarih": "2026-12-17"
+    },
+    {
+     "id": "uEjLvBTTbdg",
+     "baslik": "Çeviri TR-EN: Dolaylı Soru: Whether, The Extent To Which, Without",
+     "sure": 562,
+     "tarih": "2026-12-17"
+    },
+    {
+     "id": "NGzLa3970zY",
+     "baslik": "Çeviri TR-EN: Çift ve Devrik Yapı: Not Only But Also, No Sooner Than, Had",
+     "sure": 561,
+     "tarih": "2026-12-17"
+    },
+    {
+     "id": "NQE3FFK2GKw",
+     "baslik": "Çeviri TR-EN: Kesinlik ve Kip Çıkarımı: Must Have, Cannot Have, Should Have",
+     "sure": 539,
+     "tarih": "2026-12-17"
+    },
+    {
+     "id": "Hsi_DRuK1N4",
+     "baslik": "Çeviri TR-EN: Dilek ve Zıtlık: I Wish, If Only, Would Rather",
+     "sure": 582,
+     "tarih": "2026-12-17"
     }
    ]
   },
@@ -387,6 +512,237 @@
      "baslik": "Karma Tekrar: Bütün İpuçları Bir Arada: Paragraf Tamamlama",
      "sure": 688,
      "tarih": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "cloze",
+   "ad": "Cloze Test",
+   "grup": "soru",
+   "hedef": [
+    "sinav"
+   ],
+   "alanlar": [
+    "yds",
+    "saglik",
+    "fen",
+    "sosyal"
+   ],
+   "renk": "#6D8F1F",
+   "videolar": [
+    {
+     "id": "v8CI8JS03rA",
+     "baslik": "Cloze Test: Zaman, Edat, İlgi Zamiri, Zıtlık Bağlacı",
+     "sure": 750,
+     "tarih": "2026-12-18"
+    },
+    {
+     "id": "z21P9OtBsP8",
+     "baslik": "Cloze Test: Çatı, Geçiş İfadesi, Zamir, Niceleyici",
+     "sure": 795,
+     "tarih": "2026-12-18"
+    },
+    {
+     "id": "-z0WTcnfPFo",
+     "baslik": "Cloze Test: Kip Fiilleri, Sebep-Sonuç, Karşılaştırma, Devrik Yapı",
+     "sure": 783,
+     "tarih": "2026-12-18"
+    },
+    {
+     "id": "UI0U0pmRyCk",
+     "baslik": "Cloze Test: Devrik Yapı, İlgi Zamiri, Niceleyici, Eşdizim",
+     "sure": 758,
+     "tarih": "2026-12-18"
+    },
+    {
+     "id": "m_W_aSXwjm0",
+     "baslik": "Cloze Test: Zıtlık Bağlacı, Edat, Niceleyici, Devrik Yapı",
+     "sure": 775,
+     "tarih": "2026-12-18"
+    },
+    {
+     "id": "qSbASFX5_mk",
+     "baslik": "Cloze Test: Fiil Kalıpları, Kip Fiilleri, Karşılaştırma, Zamir",
+     "sure": 760,
+     "tarih": "2026-12-18"
+    },
+    {
+     "id": "pHy2FHU07Cg",
+     "baslik": "Cloze Test: Zaman, Zıtlık Bağlacı, Devrik Yapı, İlgi Zamiri",
+     "sure": 711,
+     "tarih": "2026-12-18"
+    },
+    {
+     "id": "_VnDMJQ9bu8",
+     "baslik": "Cloze Test: Çatı, Niceleyici, Sebep-Sonuç, Karşılaştırma",
+     "sure": 715,
+     "tarih": "2026-12-18"
+    },
+    {
+     "id": "3zwi7wTUPhY",
+     "baslik": "Cloze Test: Zaman, Koşul Bağlacı, Kip Fiilleri, Zamir",
+     "sure": 710,
+     "tarih": "2026-12-18"
+    },
+    {
+     "id": "-wo3Yf1-GVA",
+     "baslik": "Cloze Test: Çatı, Zıtlık Bağlacı, Fiil Kalıpları, Sözcük Türü",
+     "sure": 754,
+     "tarih": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "anlamca",
+   "ad": "Anlamca En Yakın Cümle",
+   "grup": "soru",
+   "hedef": [
+    "sinav"
+   ],
+   "alanlar": [
+    "yds",
+    "saglik",
+    "fen",
+    "sosyal"
+   ],
+   "renk": "#A0522D",
+   "videolar": [
+    {
+     "id": "-hRdIEMaktI",
+     "baslik": "Anlamca En Yakın Cümle: Koşul Yapıları: Unless, Provided That, But For, Only If",
+     "sure": 669,
+     "tarih": "2026-12-18"
+    },
+    {
+     "id": "xHp7mTa0-0g",
+     "baslik": "Anlamca En Yakın Cümle: Zıtlık, Sebep-Sonuç, Derece: Despite, Owing To, Not Until",
+     "sure": 687,
+     "tarih": "2026-12-18"
+    },
+    {
+     "id": "MkpLU3t54hk",
+     "baslik": "Anlamca En Yakın Cümle: Çatı ve Aktarma: Is Believed To Have Been, Had Something Done",
+     "sure": 681,
+     "tarih": "2026-12-18"
+    },
+    {
+     "id": "ZxjBGIU-o9Q",
+     "baslik": "Anlamca En Yakın Cümle: Niceleyici ve Olumsuzluk: Scarcely, Hardly, Not Every",
+     "sure": 659,
+     "tarih": "2026-12-18"
+    },
+    {
+     "id": "6Z3cqK19vKg",
+     "baslik": "Anlamca En Yakın Cümle: Yeterlilik ve Aşırılık: Too, Enough, So, Let Alone",
+     "sure": 648,
+     "tarih": "2026-12-18"
+    },
+    {
+     "id": "7mIJ-W7tBJ8",
+     "baslik": "Anlamca En Yakın Cümle: Zaman Bağlaçları: No Sooner, By the Time, Until, Prior To",
+     "sure": 656,
+     "tarih": "2026-12-18"
+    },
+    {
+     "id": "2w3vNRjO6tE",
+     "baslik": "Anlamca En Yakın Cümle: Dolaylı Anlatım ve Tutum Fiilleri: Deny, Insist, Concede",
+     "sure": 710,
+     "tarih": "2026-12-18"
+    },
+    {
+     "id": "FhDVtSSCb6I",
+     "baslik": "Anlamca En Yakın Cümle: Kip ve Kesinlik: Cannot Have, Should Have, May Well",
+     "sure": 640,
+     "tarih": "2026-12-18"
+    },
+    {
+     "id": "wBG9Qm5SaTc",
+     "baslik": "Anlamca En Yakın Cümle: Karşılaştırma Yapıları: The More, Nowhere Near, Far From",
+     "sure": 681,
+     "tarih": "2026-12-18"
+    },
+    {
+     "id": "ZCTRtOAGpjo",
+     "baslik": "Anlamca En Yakın Cümle: Karma Tekrar: Were It Not For, However Hard, Seldom Have",
+     "sure": 731,
+     "tarih": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "diyalog",
+   "ad": "Diyalog Tamamlama",
+   "grup": "soru",
+   "hedef": [
+    "sinav"
+   ],
+   "alanlar": [
+    "yds",
+    "saglik",
+    "fen",
+    "sosyal"
+   ],
+   "renk": "#8E44AD",
+   "videolar": [
+    {
+     "id": "qdFNMtV6Gmk",
+     "baslik": "Diyalog Tamamlama: İtiraz ve Endişe: \"I know, but…\"",
+     "sure": 521,
+     "tarih": "2026-12-18"
+    },
+    {
+     "id": "qtO8AXfBYPg",
+     "baslik": "Diyalog Tamamlama: Evet–Hayır Sorusuna Dolaylı Cevap",
+     "sure": 508,
+     "tarih": "2026-12-18"
+    },
+    {
+     "id": "f3A2Sw7ZW9o",
+     "baslik": "Diyalog Tamamlama: Öneri ve Teklif: Kabul mü, Ret mi?",
+     "sure": 525,
+     "tarih": "2026-12-18"
+    },
+    {
+     "id": "8BgtBKiqzYw",
+     "baslik": "Diyalog Tamamlama: Rica ve İzin",
+     "sure": 520,
+     "tarih": "2026-12-18"
+    },
+    {
+     "id": "hDv__ohUBUU",
+     "baslik": "Diyalog Tamamlama: Şaşırma ve Teyit",
+     "sure": 487,
+     "tarih": "2026-12-18"
+    },
+    {
+     "id": "8xPsdguWu3c",
+     "baslik": "Diyalog Tamamlama: Kısmen Katılma ve Karşı Çıkma",
+     "sure": 491,
+     "tarih": "2026-12-18"
+    },
+    {
+     "id": "v-uof5X-5tk",
+     "baslik": "Diyalog Tamamlama: Zaman İpuçları: already, yet, until then",
+     "sure": 489,
+     "tarih": "2026-12-18"
+    },
+    {
+     "id": "ZvMHLinJgd0",
+     "baslik": "Diyalog Tamamlama: Gerekçe Sorma ve Verme: why, because",
+     "sure": 495,
+     "tarih": "2026-12-18"
+    },
+    {
+     "id": "ev_Pw1vnz-8",
+     "baslik": "Diyalog Tamamlama: Şikâyet, Özür ve Yatıştırma",
+     "sure": 488,
+     "tarih": "2026-12-18"
+    },
+    {
+     "id": "WYHENnLQuFE",
+     "baslik": "Diyalog Tamamlama: Karma: Retorik Soru ve İnce Eleştiri",
+     "sure": 510,
+     "tarih": "2026-12-18"
     }
    ]
   },
