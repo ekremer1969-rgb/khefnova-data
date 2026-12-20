@@ -38,6 +38,10 @@
   {
    "id": "taktik",
    "ad": "Taktik"
+  },
+  {
+   "id": "b1",
+   "ad": "B1 Günlük İngilizce"
   }
  ],
  "listeler": [
@@ -1876,6 +1880,258 @@
      "baslik": "YDS Okuma Taktiği 40: Yazarın tutumu ve tonu (author's attitude, tone)",
      "sure": 315,
      "tarih": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "b1-dinleme",
+   "ad": "İngilizce Dinleme",
+   "grup": "b1",
+   "hedef": [
+    "genel"
+   ],
+   "alanlar": [],
+   "renk": "#2A9D8F",
+   "videolar": [
+    {
+     "id": "0M2B4mIf62o",
+     "baslik": "-ed Sesleri ve Birleşen Kelimeler",
+     "sure": 622,
+     "tarih": "2026-12-20"
+    },
+    {
+     "id": "HdK4JxXOvXQ",
+     "baslik": "Kısaltmalar: I've, She'd, He's",
+     "sure": 584,
+     "tarih": "2026-12-20"
+    },
+    {
+     "id": "n9u-Vb0SvcA",
+     "baslik": "Zayıf Sesler: To, For, Of, Can",
+     "sure": 604,
+     "tarih": "2026-12-20"
+    },
+    {
+     "id": "ozn-_mMvNcY",
+     "baslik": "Gonna, Wanna, Gotta",
+     "sure": 530,
+     "tarih": "2026-12-20"
+    },
+    {
+     "id": "kNq0mrE_KYc",
+     "baslik": "Soru Kalıpları: Did You, Would You",
+     "sure": 591,
+     "tarih": "2026-12-20"
+    },
+    {
+     "id": "Jq-rRIGZGTs",
+     "baslik": "Olumsuz Kısaltmalar: Didn't, Couldn't, Wasn't",
+     "sure": 543,
+     "tarih": "2026-12-20"
+    },
+    {
+     "id": "O9dnywFAhGE",
+     "baslik": "Sayılar, Saatler ve Yıllar: 13 mü 30 mu?",
+     "sure": 578,
+     "tarih": "2026-12-20"
+    },
+    {
+     "id": "iNOitp1Z7Mg",
+     "baslik": "Yutulan Sesler: Last Time, Tell Him",
+     "sure": 583,
+     "tarih": "2026-12-20"
+    },
+    {
+     "id": "XRT01ADaNmM",
+     "baslik": "Vurgu: Aynı Cümle, Farklı Anlam",
+     "sure": 557,
+     "tarih": "2026-12-20"
+    },
+    {
+     "id": "F98d01tbyS8",
+     "baslik": "Phrasal Verb'leri Duymak: Pick Up, Put Off",
+     "sure": 549,
+     "tarih": "2026-12-20"
+    },
+    {
+     "id": "RJBw2ucZNMk",
+     "baslik": "Should've, Would've, Could've",
+     "sure": 521,
+     "tarih": "2026-12-20"
+    },
+    {
+     "id": "LolteNPeGEE",
+     "baslik": "Hızlı Günlük Konuşma: Sesli Mesaj ve Anons",
+     "sure": 594,
+     "tarih": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "b1-en-tr",
+   "ad": "İngilizceden Türkçeye Çeviri",
+   "grup": "b1",
+   "hedef": [
+    "genel"
+   ],
+   "alanlar": [],
+   "renk": "#E76F51",
+   "videolar": [
+    {
+     "id": "uBrF5VTCwO4",
+     "baslik": "Although, Which ve Who: Uzun Cümleyi Çözmek",
+     "sure": 520,
+     "tarih": "2026-12-20"
+    },
+    {
+     "id": "gm4FVf0wPJA",
+     "baslik": "\"It Was Announced That…\" Cümleleri",
+     "sure": 439,
+     "tarih": "2026-12-20"
+    },
+    {
+     "id": "du4UZzRnuKc",
+     "baslik": "Uzun Özne ve Geç Gelen Fiil",
+     "sure": 451,
+     "tarih": "2026-12-20"
+    },
+    {
+     "id": "Lxcab-kf-rA",
+     "baslik": "Neden ve Sonuç Cümleleri",
+     "sure": 483,
+     "tarih": "2026-12-20"
+    },
+    {
+     "id": "WjahOvvilc0",
+     "baslik": "Şart Cümleleri: If, Unless, As Long As",
+     "sure": 459,
+     "tarih": "2026-12-20"
+    },
+    {
+     "id": "T_LpaPjxWjM",
+     "baslik": "Amaç Bildiren Cümleler: In Order To, So That, Too…To",
+     "sure": 452,
+     "tarih": "2026-12-20"
+    },
+    {
+     "id": "znozH5Hh4RA",
+     "baslik": "Zaman Sırası: By The Time, Until, As Soon As, While",
+     "sure": 450,
+     "tarih": "2026-12-20"
+    },
+    {
+     "id": "BM6nV3fAfEk",
+     "baslik": "Karşıtlık: Despite, Whereas, However",
+     "sure": 471,
+     "tarih": "2026-12-20"
+    },
+    {
+     "id": "8yrSqS_y4kw",
+     "baslik": "Başkasının Sözünü Aktarma: Said, Admitted, Insisted That",
+     "sure": 447,
+     "tarih": "2026-12-20"
+    },
+    {
+     "id": "4VzG_gLK7us",
+     "baslik": "Vurgu Cümleleri: What…Was, It Was…Who, The More…The More",
+     "sure": 442,
+     "tarih": "2026-12-20"
+    },
+    {
+     "id": "M4RtCV5uMOM",
+     "baslik": "Sayı Bildiren Öbekler ve Araya Giren Bölümler",
+     "sure": 466,
+     "tarih": "2026-12-20"
+    },
+    {
+     "id": "vnTkDIN8-2w",
+     "baslik": "Karışık Tekrar: Haber Paragrafı ve Kontrol Listesi",
+     "sure": 511,
+     "tarih": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "b1-tr-en",
+   "ad": "Türkçeden İngilizceye Çeviri",
+   "grup": "b1",
+   "hedef": [
+    "genel"
+   ],
+   "alanlar": [],
+   "renk": "#5C6BC0",
+   "videolar": [
+    {
+     "id": "r_EUomHiS8Y",
+     "baslik": "Geç Kalma ve Plan Değiştirme",
+     "sure": 448,
+     "tarih": "2026-12-19"
+    },
+    {
+     "id": "L7mZ0BCYr0g",
+     "baslik": "Alışveriş, İade ve Değişim",
+     "sure": 543,
+     "tarih": "2026-12-19"
+    },
+    {
+     "id": "GsTb292CW8I",
+     "baslik": "Restoran, Rezervasyon ve Sipariş",
+     "sure": 508,
+     "tarih": "2026-12-19"
+    },
+    {
+     "id": "wrglT3hR3LY",
+     "baslik": "İnternet, Telefon ve Fatura Sorunları",
+     "sure": 536,
+     "tarih": "2026-12-19"
+    },
+    {
+     "id": "Ddfdl5ebcHM",
+     "baslik": "Otel, Rezervasyon ve Oda Sorunları",
+     "sure": 532,
+     "tarih": "2026-12-19"
+    },
+    {
+     "id": "aecIrYUL30E",
+     "baslik": "Doktor, Randevu ve İlaç",
+     "sure": 483,
+     "tarih": "2026-12-19"
+    },
+    {
+     "id": "0x_uXUKjM70",
+     "baslik": "Toplantı ve İş E-postaları",
+     "sure": 635,
+     "tarih": "2026-12-19"
+    },
+    {
+     "id": "YBTM3wl-YIg",
+     "baslik": "Komşu, Sızıntı ve Ödünç Alma",
+     "sure": 637,
+     "tarih": "2026-12-19"
+    },
+    {
+     "id": "Id1lWx7zowo",
+     "baslik": "Davet, Plan ve Buluşma",
+     "sure": 654,
+     "tarih": "2026-12-19"
+    },
+    {
+     "id": "aqWHEXoEt44",
+     "baslik": "Yol Sorma, Yol Tarifi ve Ulaşım",
+     "sure": 696,
+     "tarih": "2026-12-19"
+    },
+    {
+     "id": "INkRhiQVB4s",
+     "baslik": "Banka, Kargo ve Şikâyet Mesajları",
+     "sure": 728,
+     "tarih": "2026-12-19"
+    },
+    {
+     "id": "hxX-ikczxnc",
+     "baslik": "Anlamadığını Söylemek ve Görüş Bildirmek",
+     "sure": 676,
+     "tarih": "2026-12-19"
     }
    ]
   }
