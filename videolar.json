@@ -40,8 +40,20 @@
    "ad": "Taktik"
   },
   {
+   "id": "a1",
+   "ad": "A1 Günlük İngilizce"
+  },
+  {
+   "id": "a2",
+   "ad": "A2 Günlük İngilizce"
+  },
+  {
    "id": "b1",
    "ad": "B1 Günlük İngilizce"
+  },
+  {
+   "id": "b2",
+   "ad": "B2 Günlük İngilizce"
   }
  ],
  "listeler": [
@@ -1884,8 +1896,512 @@
    ]
   },
   {
+   "id": "a1-dinleme",
+   "ad": "A1 İngilizce Dinleme",
+   "grup": "a1",
+   "hedef": [
+    "genel"
+   ],
+   "alanlar": [],
+   "renk": "#2A9D8F",
+   "videolar": [
+    {
+     "id": "u7748RLgzPA",
+     "baslik": "Birleşen Kelimeler: Get Up, An Apple",
+     "sure": 368,
+     "tarih": "2026-12-25"
+    },
+    {
+     "id": "Cs_DEmvqaCA",
+     "baslik": "Kısa Biçimler: I'm, He's, We're",
+     "sure": 404,
+     "tarih": "2026-12-25"
+    },
+    {
+     "id": "SPgXh6Z3Hyw",
+     "baslik": "Küçük Kelimeler: A, The, Of, And",
+     "sure": 359,
+     "tarih": "2026-12-25"
+    },
+    {
+     "id": "YuyKV49OdOE",
+     "baslik": "Can mı, Can't mi? Farkı Duy",
+     "sure": 367,
+     "tarih": "2026-12-25"
+    },
+    {
+     "id": "9tRa-llJj-w",
+     "baslik": "Fiilin Sonundaki S: Works, Drives, Washes",
+     "sure": 401,
+     "tarih": "2026-12-25"
+    },
+    {
+     "id": "6UP1MocO0JM",
+     "baslik": "Sayılar, Saatler, Fiyatlar: 13 mü 30 mu?",
+     "sure": 424,
+     "tarih": "2026-12-25"
+    },
+    {
+     "id": "6QPBCUCeawo",
+     "baslik": "Olumsuz Cümleler: Don't, Doesn't, Isn't",
+     "sure": 383,
+     "tarih": "2026-12-25"
+    },
+    {
+     "id": "D9wNkgph-JA",
+     "baslik": "Kısa Sorular: What's, Where's, Do You",
+     "sure": 342,
+     "tarih": "2026-12-25"
+    },
+    {
+     "id": "Fe3WKXcdkgE",
+     "baslik": "Küçük Edatlar: To, For, At, From",
+     "sure": 378,
+     "tarih": "2026-12-25"
+    },
+    {
+     "id": "f33WQV2vATg",
+     "baslik": "Geçmiş Zaman -ed: Washed, Cleaned, Visited",
+     "sure": 382,
+     "tarih": "2026-12-25"
+    },
+    {
+     "id": "br7RYiLNhik",
+     "baslik": "Düşen H: Him, Her, His",
+     "sure": 374,
+     "tarih": "2026-12-25"
+    },
+    {
+     "id": "ijR2kmq7Hss",
+     "baslik": "Gerçek Hayat: Sesli Mesaj ve Mağaza Anonsu",
+     "sure": 402,
+     "tarih": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "a1-en-tr",
+   "ad": "A1 İngilizceden Türkçeye Çeviri",
+   "grup": "a1",
+   "hedef": [
+    "genel"
+   ],
+   "alanlar": [],
+   "renk": "#E76F51",
+   "videolar": [
+    {
+     "id": "nD4ZM4T97mg",
+     "baslik": "\"My Brother Works in a Hotel\" Cümleleri",
+     "sure": 337,
+     "tarih": "2026-12-26"
+    },
+    {
+     "id": "bHjHVqclkcw",
+     "baslik": "Am, Is, Are Nasıl Çevrilir?",
+     "sure": 349,
+     "tarih": "2026-12-26"
+    },
+    {
+     "id": "dZEXcK8T5DU",
+     "baslik": "There Is, There Are Nasıl Çevrilir?",
+     "sure": 338,
+     "tarih": "2026-12-26"
+    },
+    {
+     "id": "7e0mFe7qKjE",
+     "baslik": "\"My Father Is Cooking\" Cümleleri",
+     "sure": 343,
+     "tarih": "2026-12-26"
+    },
+    {
+     "id": "wnOJIP6YZ7E",
+     "baslik": "Can ve Can't Nasıl Çevrilir?",
+     "sure": 338,
+     "tarih": "2026-12-26"
+    },
+    {
+     "id": "X75zU-x43U4",
+     "baslik": "Don't ve Doesn't Nasıl Çevrilir?",
+     "sure": 327,
+     "tarih": "2026-12-26"
+    },
+    {
+     "id": "rwPbgywtRRI",
+     "baslik": "\"Where Does Your Sister Live?\" Soruları",
+     "sure": 345,
+     "tarih": "2026-12-26"
+    },
+    {
+     "id": "XnwnekDxZkQ",
+     "baslik": "And, But, Or, Because Cümleleri",
+     "sure": 382,
+     "tarih": "2026-12-26"
+    },
+    {
+     "id": "VfIGhC3VDlI",
+     "baslik": "In, On, At: Yer ve Zaman",
+     "sure": 341,
+     "tarih": "2026-12-26"
+    },
+    {
+     "id": "ltG5RKEIq-E",
+     "baslik": "'s ve Of: Kimin, Neyin?",
+     "sure": 358,
+     "tarih": "2026-12-26"
+    },
+    {
+     "id": "IKs5htHUD_U",
+     "baslik": "\"I Went, I Found, I Gave\" Cümleleri",
+     "sure": 358,
+     "tarih": "2026-12-26"
+    },
+    {
+     "id": "Y4iFwj1_0r8",
+     "baslik": "Kısa Bir Mesajı Çevir",
+     "sure": 399,
+     "tarih": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "a1-tr-en",
+   "ad": "A1 Türkçeden İngilizceye Çeviri",
+   "grup": "a1",
+   "hedef": [
+    "genel"
+   ],
+   "alanlar": [],
+   "renk": "#5C6BC0",
+   "videolar": [
+    {
+     "id": "Wz_B3DwMqP4",
+     "baslik": "Kendini Tanıtma",
+     "sure": 409,
+     "tarih": "2026-12-23"
+    },
+    {
+     "id": "8IyYbtcmEps",
+     "baslik": "Aile Fotoğrafı",
+     "sure": 440,
+     "tarih": "2026-12-23"
+    },
+    {
+     "id": "quMOo3-oVpU",
+     "baslik": "Günlük Rutin",
+     "sure": 436,
+     "tarih": "2026-12-23"
+    },
+    {
+     "id": "cCIKZyToGFM",
+     "baslik": "Evim, Odalar ve Eşyalar",
+     "sure": 423,
+     "tarih": "2026-12-23"
+    },
+    {
+     "id": "kFzp2_sgjAs",
+     "baslik": "Kafede Sipariş",
+     "sure": 419,
+     "tarih": "2026-12-23"
+    },
+    {
+     "id": "_1uisdiTKyA",
+     "baslik": "Market ve Pazar",
+     "sure": 432,
+     "tarih": "2026-12-23"
+    },
+    {
+     "id": "DGtVqzEYcKo",
+     "baslik": "Hava ve Mevsimler",
+     "sure": 432,
+     "tarih": "2026-12-23"
+    },
+    {
+     "id": "V7pwMk-wOY0",
+     "baslik": "Telefon Konuşması",
+     "sure": 394,
+     "tarih": "2026-12-23"
+    },
+    {
+     "id": "PSaY62B3vV4",
+     "baslik": "Yetenekler ve Zevkler",
+     "sure": 430,
+     "tarih": "2026-12-23"
+    },
+    {
+     "id": "ChzQzwuOcWE",
+     "baslik": "Yol Sorma",
+     "sure": 419,
+     "tarih": "2026-12-23"
+    },
+    {
+     "id": "xQhtN9Z9Vnc",
+     "baslik": "Dün Ne Yaptın",
+     "sure": 436,
+     "tarih": "2026-12-23"
+    },
+    {
+     "id": "WHb4e-Os1rk",
+     "baslik": "Eve Misafir Geldi",
+     "sure": 431,
+     "tarih": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "id": "a2-dinleme",
+   "ad": "A2 İngilizce Dinleme",
+   "grup": "a2",
+   "hedef": [
+    "genel"
+   ],
+   "alanlar": [],
+   "renk": "#2A9D8F",
+   "videolar": [
+    {
+     "id": "7yufefwzraQ",
+     "baslik": "Yumuşak T: Water, Better, Get It",
+     "sure": 398,
+     "tarih": "2026-12-25"
+    },
+    {
+     "id": "N8ygNJaTPsU",
+     "baslik": "Was ve Were: Neden Duyulmuyor?",
+     "sure": 381,
+     "tarih": "2026-12-25"
+    },
+    {
+     "id": "T4wze8hqiOE",
+     "baslik": "Did You, Do You, Would You Farkı",
+     "sure": 365,
+     "tarih": "2026-12-25"
+    },
+    {
+     "id": "zNoOBkJ3G-Q",
+     "baslik": "Gonna ve Wanna Ne Demek?",
+     "sure": 369,
+     "tarih": "2026-12-25"
+    },
+    {
+     "id": "6YmLi0ve8RQ",
+     "baslik": "Will'in Kısa Biçimleri: I'll, It'll, Won't",
+     "sure": 419,
+     "tarih": "2026-12-25"
+    },
+    {
+     "id": "mvuz_6msulg",
+     "baslik": "Have To, Has To, Had To Farkı",
+     "sure": 394,
+     "tarih": "2026-12-25"
+    },
+    {
+     "id": "rpinGXA4Gvg",
+     "baslik": "Aynı Ses Yan Yana: Hot Day, Big Garden",
+     "sure": 408,
+     "tarih": "2026-12-25"
+    },
+    {
+     "id": "4kny19HY0DY",
+     "baslik": "I've, She's, Have You: Kısalan Have",
+     "sure": 397,
+     "tarih": "2026-12-25"
+    },
+    {
+     "id": "vSWenUHiYJY",
+     "baslik": "Karşılaştırma: Than ve As",
+     "sure": 393,
+     "tarih": "2026-12-25"
+    },
+    {
+     "id": "0BBdFxBwZYo",
+     "baslik": "Yutulan Heceler: Comfortable, Vegetable, Every",
+     "sure": 406,
+     "tarih": "2026-12-25"
+    },
+    {
+     "id": "2MwqNDYoBbQ",
+     "baslik": "There Is, Some, Any, Them",
+     "sure": 382,
+     "tarih": "2026-12-25"
+    },
+    {
+     "id": "4Cd-BlPppkk",
+     "baslik": "Gerçek Hayat: Sesli Mesaj ve Uçak Anonsu",
+     "sure": 402,
+     "tarih": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "a2-en-tr",
+   "ad": "A2 İngilizceden Türkçeye Çeviri",
+   "grup": "a2",
+   "hedef": [
+    "genel"
+   ],
+   "alanlar": [],
+   "renk": "#E76F51",
+   "videolar": [
+    {
+     "id": "Zn1vMFjojgQ",
+     "baslik": "Who, Which, That Nasıl Çevrilir?",
+     "sure": 357,
+     "tarih": "2026-12-26"
+    },
+    {
+     "id": "sQCPcXra5x0",
+     "baslik": "While ve When ile Geçmiş",
+     "sure": 326,
+     "tarih": "2026-12-26"
+    },
+    {
+     "id": "0xfyxvb49UE",
+     "baslik": "Have Lived, Has Just Found Nasıl Çevrilir?",
+     "sure": 353,
+     "tarih": "2026-12-26"
+    },
+    {
+     "id": "zurlcCD2FyM",
+     "baslik": "Cheaper Than, The Best, As Big As",
+     "sure": 358,
+     "tarih": "2026-12-26"
+    },
+    {
+     "id": "h1FW_2ydv6o",
+     "baslik": "Going To, Will: Gelecek Zaman",
+     "sure": 364,
+     "tarih": "2026-12-26"
+    },
+    {
+     "id": "VKS_yzVjGmM",
+     "baslik": "If ile Şart Cümleleri",
+     "sure": 332,
+     "tarih": "2026-12-26"
+    },
+    {
+     "id": "aVYfktcsG8w",
+     "baslik": "Must, Have To, Should Farkı",
+     "sure": 347,
+     "tarih": "2026-12-26"
+    },
+    {
+     "id": "ZYXa-yof7Tg",
+     "baslik": "Enjoy Doing, Want To Do Nasıl Çevrilir?",
+     "sure": 362,
+     "tarih": "2026-12-26"
+    },
+    {
+     "id": "rtoKypdFTYc",
+     "baslik": "Is Made, Was Closed: Edilgen Cümleler",
+     "sure": 381,
+     "tarih": "2026-12-26"
+    },
+    {
+     "id": "bx1kmcDRmo4",
+     "baslik": "Too, Enough, So … That Nasıl Çevrilir?",
+     "sure": 345,
+     "tarih": "2026-12-26"
+    },
+    {
+     "id": "tQQVKJMbJCs",
+     "baslik": "Before, After, Until Nasıl Çevrilir?",
+     "sure": 338,
+     "tarih": "2026-12-26"
+    },
+    {
+     "id": "m39k6PXOA8w",
+     "baslik": "Kısa Bir E-postayı Çevir",
+     "sure": 429,
+     "tarih": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "a2-tr-en",
+   "ad": "A2 Türkçeden İngilizceye Çeviri",
+   "grup": "a2",
+   "hedef": [
+    "genel"
+   ],
+   "alanlar": [],
+   "renk": "#5C6BC0",
+   "videolar": [
+    {
+     "id": "zEvIVdproAo",
+     "baslik": "Tanışma ve Aile",
+     "sure": 480,
+     "tarih": "2026-12-22"
+    },
+    {
+     "id": "vmC3qQZ9LZQ",
+     "baslik": "Boş Zaman ve Hobiler",
+     "sure": 489,
+     "tarih": "2026-12-22"
+    },
+    {
+     "id": "Vl47nNTnWvw",
+     "baslik": "Yeni Ev ve Taşınma",
+     "sure": 517,
+     "tarih": "2026-12-22"
+    },
+    {
+     "id": "dj4TFZ6if98",
+     "baslik": "Mutfak ve Yemek",
+     "sure": 482,
+     "tarih": "2026-12-22"
+    },
+    {
+     "id": "qMPm1rBcz38",
+     "baslik": "Kıyafet Alışverişi",
+     "sure": 468,
+     "tarih": "2026-12-22"
+    },
+    {
+     "id": "qv6KsOhlOdw",
+     "baslik": "Hafta Sonu Planı",
+     "sure": 434,
+     "tarih": "2026-12-22"
+    },
+    {
+     "id": "4RlDKrPC_W4",
+     "baslik": "Tatil Anıları",
+     "sure": 502,
+     "tarih": "2026-12-22"
+    },
+    {
+     "id": "3fY0BD9GL0Y",
+     "baslik": "Hastalık ve Sağlık",
+     "sure": 445,
+     "tarih": "2026-12-22"
+    },
+    {
+     "id": "P14ZZb3BfG0",
+     "baslik": "Şehirde Yol ve Ulaşım",
+     "sure": 456,
+     "tarih": "2026-12-22"
+    },
+    {
+     "id": "CgVzD-6wlEY",
+     "baslik": "Kurs ve Sınav",
+     "sure": 468,
+     "tarih": "2026-12-22"
+    },
+    {
+     "id": "IqU_XTVtsOM",
+     "baslik": "Yeni İş ve Ofis",
+     "sure": 456,
+     "tarih": "2026-12-22"
+    },
+    {
+     "id": "p2gazgcEFbY",
+     "baslik": "Doğum Günü ve Parti",
+     "sure": 439,
+     "tarih": "2026-12-22"
+    }
+   ]
+  },
+  {
    "id": "b1-dinleme",
-   "ad": "İngilizce Dinleme",
+   "ad": "B1 İngilizce Dinleme",
    "grup": "b1",
    "hedef": [
     "genel"
@@ -1969,7 +2485,7 @@
   },
   {
    "id": "b1-en-tr",
-   "ad": "İngilizceden Türkçeye Çeviri",
+   "ad": "B1 İngilizceden Türkçeye Çeviri",
    "grup": "b1",
    "hedef": [
     "genel"
@@ -2053,7 +2569,7 @@
   },
   {
    "id": "b1-tr-en",
-   "ad": "Türkçeden İngilizceye Çeviri",
+   "ad": "B1 Türkçeden İngilizceye Çeviri",
    "grup": "b1",
    "hedef": [
     "genel"
@@ -2132,6 +2648,258 @@
      "baslik": "Anlamadığını Söylemek ve Görüş Bildirmek",
      "sure": 676,
      "tarih": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "b2-dinleme",
+   "ad": "B2 İngilizce Dinleme",
+   "grup": "b2",
+   "hedef": [
+    "genel"
+   ],
+   "alanlar": [],
+   "renk": "#2A9D8F",
+   "videolar": [
+    {
+     "id": "AAtQP_NJEVU",
+     "baslik": "Gizli Sesler: The End, Go On, Do It",
+     "sure": 493,
+     "tarih": "2026-12-25"
+    },
+    {
+     "id": "rhzuTA4vaPE",
+     "baslik": "Kaynaşan Sesler: Didn't You, Miss You",
+     "sure": 451,
+     "tarih": "2026-12-25"
+    },
+    {
+     "id": "Z38LYNKHrJM",
+     "baslik": "Kaybolan T ve D: Most People, First Floor",
+     "sure": 490,
+     "tarih": "2026-12-25"
+    },
+    {
+     "id": "QwgZTzrF8hA",
+     "baslik": "Button, Mountain, Certain: Tutulan T",
+     "sure": 464,
+     "tarih": "2026-12-25"
+    },
+    {
+     "id": "fF3532bX4kA",
+     "baslik": "Wouldn't Have, You'd Have: Tek Nefeste",
+     "sure": 435,
+     "tarih": "2026-12-25"
+    },
+    {
+     "id": "64ljWi_ganU",
+     "baslik": "Vurgu Anlamı Nasıl Değiştirir?",
+     "sure": 472,
+     "tarih": "2026-12-25"
+    },
+    {
+     "id": "P3kCP-VOaEM",
+     "baslik": "Üç Parçalı Fiiller: Come Up With, Get Away With",
+     "sure": 483,
+     "tarih": "2026-12-25"
+    },
+    {
+     "id": "B0U8fIhBSUg",
+     "baslik": "Aynı Duyulan Parçalar: A Nice mi, An Ice mı?",
+     "sure": 546,
+     "tarih": "2026-12-25"
+    },
+    {
+     "id": "pMFBSGvs-Yo",
+     "baslik": "Sayılar: Kesirler, Yüzdeler, Ondalıklar",
+     "sure": 486,
+     "tarih": "2026-12-25"
+    },
+    {
+     "id": "B1MtqLw3b3k",
+     "baslik": "You Know, I Mean, Sort Of: Dolgu Sözler",
+     "sure": 487,
+     "tarih": "2026-12-25"
+    },
+    {
+     "id": "LGKk215nDos",
+     "baslik": "Yer Değiştiren Vurgu: Photograph, Photography",
+     "sure": 517,
+     "tarih": "2026-12-25"
+    },
+    {
+     "id": "Ry9jXtQ2bnU",
+     "baslik": "Gerçek Hayat: Haber Bülteni ve Podcast",
+     "sure": 480,
+     "tarih": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "b2-en-tr",
+   "ad": "B2 İngilizceden Türkçeye Çeviri",
+   "grup": "b2",
+   "hedef": [
+    "genel"
+   ],
+   "alanlar": [],
+   "renk": "#E76F51",
+   "videolar": [
+    {
+     "id": "awcl199axfs",
+     "baslik": "\"Having Spent…, She Returned\" Cümleleri",
+     "sure": 460,
+     "tarih": "2026-12-26"
+    },
+    {
+     "id": "Uvzd5hSQiC4",
+     "baslik": "\"Never Had the Club…\" Devrik Cümleler",
+     "sure": 417,
+     "tarih": "2026-12-26"
+    },
+    {
+     "id": "xpgy17fw1jw",
+     "baslik": "Must Have, Can't Have, Should Have Done",
+     "sure": 382,
+     "tarih": "2026-12-26"
+    },
+    {
+     "id": "diCb9CcDNF0",
+     "baslik": "Is Said To, Is Believed To Nasıl Çevrilir?",
+     "sure": 410,
+     "tarih": "2026-12-26"
+    },
+    {
+     "id": "mM2esveJMsQ",
+     "baslik": "In Which, To Whom, Whose Nasıl Çevrilir?",
+     "sure": 402,
+     "tarih": "2026-12-26"
+    },
+    {
+     "id": "O2PwJ8BQeAg",
+     "baslik": "\"Had I Known…\" If Olmadan Şart Cümleleri",
+     "sure": 392,
+     "tarih": "2026-12-26"
+    },
+    {
+     "id": "k49edFtc5XE",
+     "baslik": "What, Whether, That ile Başlayan Cümleler",
+     "sure": 408,
+     "tarih": "2026-12-26"
+    },
+    {
+     "id": "UR1bVoHImZg",
+     "baslik": "No Matter How, However, Much As",
+     "sure": 409,
+     "tarih": "2026-12-26"
+    },
+    {
+     "id": "JsZL0b73nDU",
+     "baslik": "The Fact That, The Decision To",
+     "sure": 439,
+     "tarih": "2026-12-26"
+    },
+    {
+     "id": "v6ahsDwNouI",
+     "baslik": "Not So Much … As: İnce Karşılaştırmalar",
+     "sure": 415,
+     "tarih": "2026-12-26"
+    },
+    {
+     "id": "vSCbEEiX-C4",
+     "baslik": "The Former, Do So, That Of Nasıl Çevrilir?",
+     "sure": 448,
+     "tarih": "2026-12-26"
+    },
+    {
+     "id": "MIsacotAal0",
+     "baslik": "Bir Köşe Yazısını Çevir",
+     "sure": 515,
+     "tarih": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "b2-tr-en",
+   "ad": "B2 Türkçeden İngilizceye Çeviri",
+   "grup": "b2",
+   "hedef": [
+    "genel"
+   ],
+   "alanlar": [],
+   "renk": "#5C6BC0",
+   "videolar": [
+    {
+     "id": "q1fBNpLNTVM",
+     "baslik": "İş Başvurusu ve Mülakat",
+     "sure": 634,
+     "tarih": "2026-12-22"
+    },
+    {
+     "id": "MckskrE63mQ",
+     "baslik": "Kiralık Ev ve Ev Sahibi",
+     "sure": 591,
+     "tarih": "2026-12-22"
+    },
+    {
+     "id": "3Ap3BKQaAJw",
+     "baslik": "Uçuş ve Seyahat Sorunları",
+     "sure": 578,
+     "tarih": "2026-12-22"
+    },
+    {
+     "id": "h5GWOZ08p1w",
+     "baslik": "Uzaktan Çalışma ve Ofis Hayatı",
+     "sure": 631,
+     "tarih": "2026-12-22"
+    },
+    {
+     "id": "vZY8pOWLqaI",
+     "baslik": "Teknoloji ve Hesap Güvenliği",
+     "sure": 539,
+     "tarih": "2026-12-22"
+    },
+    {
+     "id": "X13XC276b9E",
+     "baslik": "Sağlıklı Yaşam ve Spor",
+     "sure": 567,
+     "tarih": "2026-12-22"
+    },
+    {
+     "id": "fI77nbQXvfQ",
+     "baslik": "Para ve Bütçe",
+     "sure": 585,
+     "tarih": "2026-12-22"
+    },
+    {
+     "id": "-T-lmZO7Utc",
+     "baslik": "Kurs ve Öğrenme",
+     "sure": 556,
+     "tarih": "2026-12-22"
+    },
+    {
+     "id": "Yg7YnxdTom8",
+     "baslik": "Trafik ve Küçük Bir Kaza",
+     "sure": 541,
+     "tarih": "2026-12-22"
+    },
+    {
+     "id": "1j4ME82wNm0",
+     "baslik": "Çevre ve Mahalle Hayatı",
+     "sure": 580,
+     "tarih": "2026-12-22"
+    },
+    {
+     "id": "3a7mazNXeUI",
+     "baslik": "Abonelik İptali ve Müşteri Hizmetleri",
+     "sure": 563,
+     "tarih": "2026-12-22"
+    },
+    {
+     "id": "Brc3MXpbnbE",
+     "baslik": "Zor Bir Karar ve Tavsiye",
+     "sure": 558,
+     "tarih": "2026-12-22"
     }
    ]
   }
